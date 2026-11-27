@@ -1,0 +1,215 @@
+{
+  "entryId": "2026-11-27-new-wave-typography",
+  "date": "2026-11-27",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-11-27/new-wave-typography",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "a996fa0d-dcf3-40fc-9fca-0bba7b79e20e",
+    "volume": "017",
+    "capturedAt": "2026-11-04T04:35:11.499Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "sources": [
+    {
+      "title": "Kunsthalle Basel Kunstkredit 76-77",
+      "url": "https://www.moma.org/collection/works/101455",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对作品号 208.2006、1977 年、魏因加特及石版印刷记录。馆藏图像须向指定机构申请复制，本文提供馆藏链接。"
+    },
+    {
+      "title": "Kunstkredit Basel 1980/81",
+      "url": "https://collections.lacma.org/object/207626",
+      "publisher": "Los Angeles County Museum of Art",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对 M.2015.102.10、1981 年及胶版石印，查证魏因加特的排字训练、间距实验与叠网实践。该馆藏图像有摄影版权标记。"
+    },
+    {
+      "title": "Das Schweizer Plakat (The Swiss Poster) 1900-1984",
+      "url": "https://collections.lacma.org/object/207620",
+      "publisher": "Los Angeles County Museum of Art",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对馆方所列 1983 年与叠网、半色调网点、摩尔纹等说明。作品标题所含 1984 年是标题的一部分。以该馆藏所列版本为准，提供馆藏链接。"
+    },
+    {
+      "title": "Insights: April Greiman, Los Angeles",
+      "url": "https://www.walkerart.org/whats-on/insights-april-greiman/",
+      "publisher": "Walker Art Center",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对格雷曼曾在巴塞尔随魏因加特等人学习，以及她与美国新浪潮设计和早期电脑图形实验的关系。"
+    },
+    {
+      "title": "Graphic Design in America, exhibition poster and billboard",
+      "url": "https://a-g-i.org/design/graphic-design-in-america",
+      "publisher": "Alliance Graphique Internationale",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对 1989 年沃克艺术中心委托、格雷曼设计及印刷海报与广告牌两个载体。该项目有单列广告牌夜景记录。"
+    },
+    {
+      "title": "Graphic Design in America",
+      "url": "https://collection-open.posterhouse.org/poster/graphic-design-in-america-2/",
+      "publisher": "Poster House",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "作品号 PH.2025.1546，核对同项目的纸本海报、1989 年和像素化旗面设计。仅作设计与版本对照，本站展示的是工作室发布的广告牌照片。"
+    },
+    {
+      "title": "about",
+      "url": "https://www.aprilgreiman.com/about",
+      "publisher": "April Greiman / Made in Space",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "作者履历确认 1989 年展览海报与广告牌设计，官网确认 Made in Space 是格雷曼的设计工作室。"
+    },
+    {
+      "title": "File:Graphic Design in America-billboard.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Graphic_Design_in_America-billboard.jpg",
+      "publisher": "MadeInSpace.la / Wikimedia Commons",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "工作室上传并以权利人身份按 CC BY-SA 4.0 发布自己的完整广告牌照片扫描。下载原文件 SHA-1 与文件页一致，核对街景、版面与同项目资料。"
+    }
+  ],
+  "images": [
+    {
+      "repositoryPath": "public/images/entries/2026-11-27-new-wave-typography-billboard.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graphic_Design_in_America-billboard.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Graphic_Design_in_America-billboard.jpg",
+      "workRecordUrl": "https://a-g-i.org/design/graphic-design-in-america",
+      "identity": "April Greiman 为 Walker Art Center 1989 年展览设计的广告牌，夜间安装远景，工作室发布的照片扫描。",
+      "width": 3200,
+      "height": 2441,
+      "bytes": 2585394,
+      "sha256": "646ebed230262ca77109fd3773740359a3c8d7f0fe73183003a9c6c9240a69ab",
+      "original": {
+        "filename": "billboard-original.jpg",
+        "width": 5699,
+        "height": 4348,
+        "bytes": 18109238,
+        "sha1": "09bc4fb975251d4758b14ea35c074b12bf5e929e",
+        "sha256": "3659609a6a3ba659380d95e5523627c694acc8fc9fd1bacd67f7b7789774f430"
+      },
+      "rights": "cc_licensed",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "艾普丽尔·格雷曼，《Graphic Design in America》展览广告牌，1989 年。夜景照片扫描由 MadeInSpace.la 发布，经 Wikimedia Commons 获取，CC BY-SA 4.0。网页文件等比缩至 3200 × 2441 像素，保留整幅构图。卡片和亲子局部改变显示范围，沿用同一许可与署名。",
+      "rightsReason": "Commons 文件页由 MadeInSpace.la 以权利人身份发布并标明 Own work 和 CC BY-SA 4.0。作者本人履历确认她设计该展览广告牌，官网确认工作室归属。AGI 将夜景广告牌单独列入同项目。许可依据为设计者工作室发布的这一文件。",
+      "visuallyInspected": true,
+      "originalFileUnmodified": false,
+      "webProcessing": "等比缩小并编码为 JPEG，保留全图构图，未作裁切或调色。本站实图保持 CC BY-SA 4.0，页面局部使用同一网页图像。",
+      "detailPixels": [
+        1100,
+        250,
+        2070,
+        1000
+      ]
+    }
+  ],
+  "editorialNotes": "保留 Vol.017 的三件魏因加特海报及其官方链接。新增选题原文已点名的格雷曼的 1989 年广告牌，作为巴塞尔实验排版在电脑图像时代延伸的实例。核对工作室照片与海报馆藏的载体差异。亲子正文解读实拍中实际可见的版面。",
+  "categoryDistributionBefore": {
+    "product_design": 5,
+    "fashion_craft": 4,
+    "world_painting": 7,
+    "graphic_design": 5,
+    "eastern_art": 4,
+    "digital_art": 1,
+    "architecture": 3
+  },
+  "categoryDistributionAfter": {
+    "product_design": 5,
+    "fashion_craft": 4,
+    "world_painting": 7,
+    "graphic_design": 6,
+    "eastern_art": 4,
+    "digital_art": 1,
+    "architecture": 3
+  },
+  "newFiles": [
+    "src/data/entries/2026-11-27-new-wave-typography.json",
+    "public/images/entries/2026-11-27-new-wave-typography-billboard.jpg",
+    "docs/evidence/2026-11-27-new-wave-typography.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-11-27-new-wave-typography.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "unitTests": 23,
+    "endToEndTests": 26,
+    "visualReview": {
+      "checks": [
+        {
+          "edition": "adult",
+          "width": 390,
+          "actualSize": [
+            3200,
+            2441
+          ]
+        },
+        {
+          "edition": "family",
+          "width": 390,
+          "actualSize": [
+            3200,
+            2441
+          ]
+        },
+        {
+          "edition": "adult",
+          "width": 1440,
+          "actualSize": [
+            3200,
+            2441
+          ]
+        },
+        {
+          "edition": "family",
+          "width": 1440,
+          "actualSize": [
+            3200,
+            2441
+          ]
+        }
+      ],
+      "screenshotsActuallyViewed": [
+        "390-adult-works.png",
+        "1440-adult-works.png",
+        "390-family-detail.png",
+        "1440-family-detail.png",
+        "390-family-full.png",
+        "1440-family-full.png"
+      ]
+    }
+  }
+}

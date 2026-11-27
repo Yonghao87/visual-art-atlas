@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-27-new-wave-typography",
+  "date": "2026-11-27",
+  "status": "published",
+  "title": "新浪潮字体设计｜让文字与图像一起改变阅读路线",
+  "subtitle": "从魏因加特的巴塞尔印刷实验到格雷曼的电脑图形",
+  "topicType": "design_method",
+  "category": "graphic_design",
+  "period": "1960 年代末至 1980 年代，配图实例为 1989 年",
+  "regions": [
+    "瑞士",
+    "美国"
+  ],
+  "tags": [
+    "新浪潮字体设计",
+    "实验排版",
+    "海报",
+    "半色调网点",
+    "像素",
+    "信息层级"
+  ],
+  "summary": "新浪潮设计师用文字的大小、间距和图像的颗粒改变观看顺序。本文以巴塞尔印刷实验和一块 1989 年的展览广告牌为例，观察复杂版面怎样保留清晰的信息入口。",
+  "style_summary": "新浪潮字体设计｜让文字与图像一起改变阅读路线-尺度跳变，局部错位，图文叠层，显露印刷网点，像素边缘，分区阅读",
+  "context": "巴塞尔的排字实验\n魏因加特接受过排字训练，后来在巴塞尔的设计教育中发展版面实验。字号、字距和印刷网点成为构图材料。把两套网点叠起来时，图像可能出现较大的干涉纹路，称为摩尔纹。LACMA 对其作品的研究指出，他会让这类纹路在版面上直接可见。[1–3]\n\n三件海报怎样安排变化\n1977 年巴塞尔展览海报可从 MoMA 馆藏记录观看，研究文字与图像如何分层。1981 年的《Kunstkredit Basel 1980/81》用橙红底和黄色斜纹大字形成强弱层级。LACMA 所记 1983 年版《Das Schweizer Plakat》则提供观察叠网、图文重叠和空间层次的案例。[1–3]\n\n从印刷网点到电脑图像\n格雷曼在巴塞尔随魏因加特等人学习，后来在美国将排版、影像和早期电脑图形结合。1989 年她为沃克艺术中心的《Graphic Design in America》展览设计纸本海报与广告牌。Poster House 的纸本记录明确指出像素化旗面的处理。本文配图来自工作室公开授权的另一载体，是夜间安装场景的照片扫描。[4–8]\n\n一块广告牌的两个阅读方向\n实拍中，牌面左侧的场馆文字和日期各有黑底信息块，黄色底面给它们划定区域。右侧红白条纹变成块状阶梯，白色大标题沿横向穿过图案。黑框信息可以逐行读，旗面与标题把目光带向右侧。照片下方的车灯和周围夜色属于现场，牌面的部分高光也影响文字的辨认。[5][8]\n\n字的形态和信息一起工作\n远处先看到明暗和色块，靠近才更容易分辨字与块状边缘。把印刷网点和电脑像素放在同一篇里，可以看清同一项设计选择在两种媒介中的表现：让观众同时看到图像和图像形成的颗粒结构。[2–6]",
+  "visualFeatures": [
+    {
+      "key": "typography",
+      "label": "字号与字距",
+      "description": "字号、字距与方向都能改变阅读入口。魏因加特的 1981 年海报把斜纹嵌进放大的字形。格雷曼的广告牌保留块状的场馆文字，并用另一组大字横过图像。"
+    },
+    {
+      "key": "texture",
+      "label": "网点与方块边缘",
+      "description": "半色调用点的疏密或大小表现明暗。魏因加特让放大的点和叠网纹理进入构图。格雷曼项目的旗面呈现块状像素边缘，提示读者注意电脑图像怎样组成。"
+    },
+    {
+      "key": "composition",
+      "label": "分区与叠层",
+      "description": "夜景画面中，左侧小黑框、右边长幅图像与横向大字形成阅读层级。旗面经过文字所在的区域时，观看在图案与字形之间切换。"
+    },
+    {
+      "key": "color",
+      "label": "色块区分信息",
+      "description": "牌面以黄色托住左侧黑底白字，构成独立信息区。旗面的蓝、红和白在右侧展开，较亮的颜色同周围夜色拉开距离。"
+    }
+  ],
+  "people": [
+    {
+      "name": "沃尔夫冈·魏因加特 Wolfgang Weingart",
+      "role": "排字师、平面设计师与巴塞尔设计教育者，研究半色调和叠网在版面中的作用。"
+    },
+    {
+      "name": "艾普丽尔·格雷曼 April Greiman",
+      "role": "曾在巴塞尔学习的美国设计师，将文字、摄影与电脑图像结合。"
+    }
+  ],
+  "works": [
+    {
+      "id": "greiman-billboard",
+      "title": "《Graphic Design in America》展览广告牌（夜间实拍）",
+      "creator": "艾普丽尔·格雷曼 April Greiman",
+      "year": "1989",
+      "sourceUrl": "https://a-g-i.org/design/graphic-design-in-america",
+      "image": {
+        "src": "/images/entries/2026-11-27-new-wave-typography-billboard.jpg",
+        "alt": "夜色中一块横长广告牌。左侧黑框内白字分行排列，右侧蓝底白星与红白条纹在方块状边缘处断开，底部横排大字穿过旗面。",
+        "credit": "艾普丽尔·格雷曼，《Graphic Design in America》展览广告牌，1989 年。夜景照片扫描由 MadeInSpace.la 发布，经 Wikimedia Commons 获取，CC BY-SA 4.0。网页文件等比缩至 3200 × 2441 像素，保留整幅构图。卡片和亲子局部改变显示范围，沿用同一许可与署名。",
+        "rights": "cc_licensed",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graphic_Design_in_America-billboard.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "kunsthalle-basel-1977",
+      "title": "《Kunsthalle Basel Kunstkredit 76-77》",
+      "creator": "沃尔夫冈·魏因加特 Wolfgang Weingart",
+      "year": "1977",
+      "sourceUrl": "https://www.moma.org/collection/works/101455",
+      "image": null
+    },
+    {
+      "id": "kunstkredit-1981",
+      "title": "《Kunstkredit Basel 1980/81》",
+      "creator": "沃尔夫冈·魏因加特 Wolfgang Weingart",
+      "year": "1981",
+      "sourceUrl": "https://collections.lacma.org/object/207626",
+      "image": null
+    },
+    {
+      "id": "swiss-poster-1983",
+      "title": "《Das Schweizer Plakat (The Swiss Poster) 1900-1984》",
+      "creator": "沃尔夫冈·魏因加特 Wolfgang Weingart",
+      "year": "1983",
+      "sourceUrl": "https://collections.lacma.org/object/207620",
+      "image": null
+    }
+  ],
+  "comparison": {
+    "target": "瑞士国际主义排版",
+    "description": "两种实践都需要处理信息层级与阅读路径。国际主义风格常用清晰的对齐与间距建立秩序。新浪潮实验把偏移、遮叠和变化的字距也纳入这套组织工作。"
+  },
+  "applications": [
+    "做远距活动海报时，先固定主标题、日期与场馆的位置，再检验图像叠层是否遮住识别所需的笔画。",
+    "用可见的印刷点或像素区分图像和文字的质感，在同一版面同时检查远看结构和近看纹理。",
+    "使用同一照片制作两种裁切，仅改变颗粒尺度和标题间距，比较不同屏幕上的阅读起点。"
+  ],
+  "experiment": "为一场虚构的社区放映做两张同尺寸海报。固定日期、地点和字体，分别尝试对齐布局与一处图文叠压。先缩到手机卡片大小看主标题，再放大检查必要信息和颗粒边缘。",
+  "nextTopics": [
+    "比较《Design Quarterly》第 133 期折页与纸本海报中的电脑图像",
+    "比较半色调网点、扫描颗粒与像素方块的可见结构"
+  ],
+  "relatedIds": [
+    "2026-11-13-futurist-typography",
+    "2026-10-06-bauhaus",
+    "2026-10-28-ulm-design"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-11-27-new-wave-typography-billboard.jpg",
+    "alt": "夜色中一块横长广告牌。左侧黑框内白字分行排列，右侧蓝底白星与红白条纹在方块状边缘处断开，底部横排大字穿过旗面。",
+    "credit": "艾普丽尔·格雷曼，《Graphic Design in America》展览广告牌，1989 年。夜景照片扫描由 MadeInSpace.la 发布，经 Wikimedia Commons 获取，CC BY-SA 4.0。网页文件等比缩至 3200 × 2441 像素，保留整幅构图。卡片和亲子局部改变显示范围，沿用同一许可与署名。",
+    "rights": "cc_licensed",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graphic_Design_in_America-billboard.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sources": [
+    {
+      "title": "Kunsthalle Basel Kunstkredit 76-77",
+      "url": "https://www.moma.org/collection/works/101455",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对作品号 208.2006、1977 年、魏因加特及石版印刷记录。馆藏图像须向指定机构申请复制，本文提供馆藏链接。"
+    },
+    {
+      "title": "Kunstkredit Basel 1980/81",
+      "url": "https://collections.lacma.org/object/207626",
+      "publisher": "Los Angeles County Museum of Art",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对 M.2015.102.10、1981 年及胶版石印，查证魏因加特的排字训练、间距实验与叠网实践。该馆藏图像有摄影版权标记。"
+    },
+    {
+      "title": "Das Schweizer Plakat (The Swiss Poster) 1900-1984",
+      "url": "https://collections.lacma.org/object/207620",
+      "publisher": "Los Angeles County Museum of Art",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对馆方所列 1983 年与叠网、半色调网点、摩尔纹等说明。作品标题所含 1984 年是标题的一部分。以该馆藏所列版本为准，提供馆藏链接。"
+    },
+    {
+      "title": "Insights: April Greiman, Los Angeles",
+      "url": "https://www.walkerart.org/whats-on/insights-april-greiman/",
+      "publisher": "Walker Art Center",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对格雷曼曾在巴塞尔随魏因加特等人学习，以及她与美国新浪潮设计和早期电脑图形实验的关系。"
+    },
+    {
+      "title": "Graphic Design in America, exhibition poster and billboard",
+      "url": "https://a-g-i.org/design/graphic-design-in-america",
+      "publisher": "Alliance Graphique Internationale",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "核对 1989 年沃克艺术中心委托、格雷曼设计及印刷海报与广告牌两个载体。该项目有单列广告牌夜景记录。"
+    },
+    {
+      "title": "Graphic Design in America",
+      "url": "https://collection-open.posterhouse.org/poster/graphic-design-in-america-2/",
+      "publisher": "Poster House",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "作品号 PH.2025.1546，核对同项目的纸本海报、1989 年和像素化旗面设计。仅作设计与版本对照，本站展示的是工作室发布的广告牌照片。"
+    },
+    {
+      "title": "about",
+      "url": "https://www.aprilgreiman.com/about",
+      "publisher": "April Greiman / Made in Space",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "作者履历确认 1989 年展览海报与广告牌设计，官网确认 Made in Space 是格雷曼的设计工作室。"
+    },
+    {
+      "title": "File:Graphic Design in America-billboard.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Graphic_Design_in_America-billboard.jpg",
+      "publisher": "MadeInSpace.la / Wikimedia Commons",
+      "verifiedAt": "2026-11-27",
+      "verificationNote": "工作室上传并以权利人身份按 CC BY-SA 4.0 发布自己的完整广告牌照片扫描。下载原文件 SHA-1 与文件页一致，核对街景、版面与同项目资料。"
+    }
+  ],
+  "children": {
+    "ageRange": "5-7",
+    "title": "新浪潮字体设计｜夜里的广告牌怎样让字和图一起说话",
+    "summary": "海报和广告牌用文字、颜色和图画告诉人们消息。这些东西在画面上怎么摆，叫作排版。设计师格雷曼曾在瑞士学习，后来用电脑做图像。今天看她为一个设计展做的广告牌。",
+    "looking": "先看整张照片。四周是夜色，下面有车灯。横长的广告牌很亮。左边有黄底和黑框，右边是一片有星星和条纹的图案。先看看整块牌子的样子。",
+    "featuredWorkIds": [
+      "greiman-billboard"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "字有自己的位置",
+          "paragraphs": [
+            "左边的白字分成几行，放在黑框里。黑框紧挨着大块黄色。白字和黑底差别很明显，场馆的名字就有了一个容易看见的位置。下面还有一个较矮的小黑框，放的是展览日期。",
+            "右边的标题横着排，字和亮亮的图案靠在一起。这样，同一块大牌子上就有两种摆字的方法。眼睛既能从左边往下看，也能顺着长长的标题向右看。"
+          ]
+        },
+        {
+          "title": "条纹边缘变成了小台阶",
+          "paragraphs": [
+            "靠近看右半边。蓝地上有星星，旁边的红白条带向右伸。有些边缘一格一格，像小台阶。电脑图像可以用许多小方格组成。这些方格叫像素。这里方块的样子也成了画面的一部分。",
+            "回看整块广告牌。那些小台阶连在一起，又成为一大片长长的图案。横排的大字从图案前面经过。离远看时，大色块先抓住目光，靠近才能多看一会儿边缘的形状。"
+          ],
+          "detail": {
+            "workId": "greiman-billboard",
+            "imageWidth": 3200,
+            "imageHeight": 2441,
+            "x": 1100,
+            "y": 250,
+            "width": 2070,
+            "height": 1000,
+            "alt": "广告牌右侧局部，蓝底白星接着红白条带，条带边缘呈方块状，白色标题横过图像。",
+            "caption": "同一张夜景照片的右侧。顺着红白条带看到方方的边缘，再回到整张广告牌看标题从哪里穿过图案。"
+          }
+        },
+        {
+          "title": "把目光带到街上",
+          "paragraphs": [
+            "街上的店牌也常把名字放大，把开门时间写小。大小和位置会帮我们先看到重要的消息。走过招牌时，可以留意文字怎样和旁边的颜色挨在一起。"
+          ]
+        }
+      ],
+      "reflection": "这块广告牌带给你什么感觉？可以用一个词、一个动作或一小段声音表达。"
+    },
+    "takeaway": "文字的大小、位置和周围的颜色，都能帮眼睛找到阅读的起点。",
+    "parentNote": "先看整张夜景，再和孩子看右侧方块状边缘。把局部放回整块广告牌看一次。牌面中有高光，部分字在照片里偏亮，陪读时无需逐字辨认。"
+  },
+  "updatedAt": "2026-11-27T12:32:38+08:00"
+}
