@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-28-metaphysical-painting",
+  "date": "2026-11-28",
+  "status": "published",
+  "title": "形而上绘画｜为什么空荡的广场让人不安？",
+  "subtitle": "从德·基里科的城市广场到卡拉的室内静物",
+  "topicType": "movement",
+  "category": "world_painting",
+  "period": "1910 年代，含十九世纪空间与绘画参照",
+  "regions": [
+    "意大利",
+    "法国"
+  ],
+  "tags": [
+    "形而上绘画",
+    "德·基里科",
+    "卡拉",
+    "空旷广场",
+    "透视",
+    "投影",
+    "象征主义"
+  ],
+  "summary": "德·基里科和卡拉用空地、斜线、阴影和出人意料的物件改变熟悉空间。通过圣十字广场的历史照片和勃克林的《死之岛》，可以追踪这种画法如何形成，又怎样影响观众的目光。",
+  "style_summary": "形而上绘画｜为什么空荡的广场让人不安？-空旷广场，倾斜的透视，硬边投影，孤立雕像，尺度反差，异质物件并置",
+  "context": "从一座真的广场开始\n德·基里科回忆，1910 年秋在佛罗伦萨圣十字广场，阳光照亮了但丁雕像和教堂立面。MoMA 图录将这段回忆与《秋日午后的谜》联系起来，指出画中的空间变得紧凑，哥特式立面和十九世纪纪念像被重新组织成带古典意味的建筑与雕像。对照布罗吉较早拍摄的现场照片，可以认出同一广场的立面、台阶与雕像，同时看清画家改动了哪些关系。[1][2][7]\n\n透视把广场拉深，影子切断路线\n《一天之谜》里，左侧拱廊的重复轮廓把目光引向远处，立在方台上的雕像隔开前景与后方的小人物。地面上清楚的阴影把空地切成几块。建筑、雕像和人各自容易辨认，几组斜线却让人难以用一个稳定的视点把空间拼起来。广场仍有少量人物，大片空地与悬殊尺度让他们显得遥远。[2][3]\n\n把物件放到陌生的位置\n在同年的《爱之歌》中，古典石膏头像、粉红橡胶手套和绿球被摆进同一画面。左后方的火车让场景像在室外，头与手套的摆法又像室内墙上的陈列。1917 年，卡拉与德·基里科在费拉拉交流。《形而上的缪斯》把人形模型和物件安排在室内，墙与地面的折线限定了一个更紧的空间。两组作品都让熟悉物件与陌生的摆放方式同时出现。[4–6]\n\n同样的安静，可以由不同的空间产生\n芝加哥艺术博物馆的研究以勃克林《死之岛》系列说明德·基里科怎样受到幽静风景的启发。纽约大都会所藏第二版中，船上的浅色身影嵌在大片暗色里，岩壁和柏树把视线收向岛中央。对照《一天之谜》，山岩与林木换成了建筑与拱廊，深蓝水面则换成受光的空地。两幅画利用大小悬殊和目光的停留制造寂静，具体的空间布置各有特点。[3][9][11][12]",
+  "visualFeatures": [
+    {
+      "key": "space",
+      "label": "透视与距离",
+      "description": "拱廊给出向远处延伸的方向，地面和墙边的斜线各自拉开距离。小人物远离画面前方的雕像，使空地显得更宽。"
+    },
+    {
+      "key": "lighting",
+      "label": "光与硬边阴影",
+      "description": "广场上的阴影轮廓把地面分隔成明暗两块。《死之岛》的暗水则托出船上的浅色身影，使视线落在狭窄的水道上。"
+    },
+    {
+      "key": "composition",
+      "label": "物件的摆放",
+      "description": "《爱之歌》把头像、手套和球并置在带街景的空间中。物件的体积清楚，位置与比例却打乱了日常的观看经验。"
+    },
+    {
+      "key": "form",
+      "label": "人物与替身",
+      "description": "广场的雕像、墙上的头像和卡拉画中的人形模型都有人的形状。它们与画面中极少出现的行人形成大小和姿态的差异。"
+    }
+  ],
+  "people": [
+    {
+      "name": "乔治·德·基里科 Giorgio de Chirico",
+      "role": "意大利画家，早期形而上绘画以广场、雕像与重新组合的物件著称。"
+    },
+    {
+      "name": "卡洛·卡拉 Carlo Carrà",
+      "role": "意大利画家，1917 年在费拉拉展开形而上绘画实践。"
+    },
+    {
+      "name": "阿诺德·勃克林 Arnold Böcklin",
+      "role": "瑞士画家，其风景画的空间与气氛影响了德·基里科。"
+    }
+  ],
+  "works": [
+    {
+      "id": "santa-croce-brogi",
+      "title": "《圣十字广场与但丁雕像》历史照片",
+      "creator": "贾科莫·布罗吉 Giacomo Brogi",
+      "year": "约 1861 年至 1871 年或更早（馆藏定年）",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-op-het-Piazza-Santa-Croce-in-Florence-met-de-Santa-Croce-en-een-standbeeld-van-Dante-Alighieri-door-Enrico-Pazzi--ec417d0b775dc98bdce56bf7062ed685",
+      "image": {
+        "src": "/images/entries/2026-11-28-metaphysical-painting-santa-croce.jpg",
+        "alt": "佛罗伦萨圣十字广场的棕调历史照片。左前方是高台上的但丁像，后方教堂正面有深色圆窗、三扇尖拱门和浅色石墙。",
+        "credit": "贾科莫·布罗吉，《圣十字广场与但丁雕像》，荷兰国立博物馆，RP-F-2001-7-682-23，公版。由馆藏双页扫描提取右页照片，保留原照片的构图和色调。封面和亲子版共用该文件。",
+        "rights": "public_domain",
+        "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-op-het-Piazza-Santa-Croce-in-Florence-met-de-Santa-Croce-en-een-standbeeld-van-Dante-Alighieri-door-Enrico-Pazzi--ec417d0b775dc98bdce56bf7062ed685",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "id": "enigma-autumn",
+      "title": "《秋日午后的谜》",
+      "creator": "乔治·德·基里科 Giorgio de Chirico",
+      "year": "1910",
+      "sourceUrl": "https://fondazionedechirico.org/de-chirico/",
+      "image": null
+    },
+    {
+      "id": "enigma-day",
+      "title": "《一天之谜》",
+      "creator": "乔治·德·基里科 Giorgio de Chirico",
+      "year": "1914",
+      "sourceUrl": "https://www.moma.org/collection/works/80587",
+      "image": null
+    },
+    {
+      "id": "song-of-love",
+      "title": "《爱之歌》",
+      "creator": "乔治·德·基里科 Giorgio de Chirico",
+      "year": "1914",
+      "sourceUrl": "https://www.moma.org/collection/works/80419",
+      "image": null
+    },
+    {
+      "id": "metaphysical-muse",
+      "title": "《形而上的缪斯》",
+      "creator": "卡洛·卡拉 Carlo Carrà",
+      "year": "1917",
+      "sourceUrl": "https://palazzocitterio.org/collezioni/collezione-on-line/la-musa-metafisica/",
+      "image": null
+    },
+    {
+      "id": "bocklin-island",
+      "title": "《死之岛》第二版",
+      "creator": "阿诺德·勃克林 Arnold Böcklin",
+      "year": "1880",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435683",
+      "image": {
+        "src": "/images/entries/2026-11-28-metaphysical-painting-island.jpg",
+        "alt": "深蓝天空下，红棕色岩石围住成簇的暗色柏树。一艘小船载着站立的白色身影，靠近岩石之间的水道。",
+        "credit": "阿诺德·勃克林，《死之岛》第二版，1880 年。纽约大都会艺术博物馆，Reisinger Fund, 1926，26.90。馆方提供公版作品的 CC0 数字图像。网页保留馆方文件，亲子局部只改变显示范围。",
+        "rights": "public_domain",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/435683",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    }
+  ],
+  "comparison": {
+    "target": "勃克林的象征主义风景",
+    "description": "《死之岛》用暗水、高树和岩壁构成围合场景。德·基里科的广场用拱廊、空地和斜线拉开距离。两处空间都以明暗和尺度安排孤立的视觉焦点。"
+  },
+  "applications": [
+    "做场景插画时，把地平线、重复的门洞和人物尺寸分别当成变量，检查视线进入画面的位置。",
+    "给摄影或舞台空间留出连续的空地，用一块边界清楚的影子决定观众可以很快读到哪些空间关系。",
+    "布置静物时，先保持物件的表面与形状清楚，再改动一个物件的尺寸或位置，观察场景何时开始变得陌生。"
+  ],
+  "experiment": "选一张自己拍的广场或走廊照片作为参照。画两张简单构图，保留门窗的节奏。第一张沿用照片里的距离，第二张拉长投影并移动一个物件。比较眼睛在哪里停下，以及空地给两张画带来的不同感受。",
+  "nextTopics": [
+    "比较德·基里科的广场与卡拉的室内如何安排透视",
+    "追踪勃克林的风景怎样影响二十世纪的舞台式绘画"
+  ],
+  "relatedIds": [
+    "2026-11-12-precisionism",
+    "2026-10-10-cezanne-still-life",
+    "2026-11-18-vanitas"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-11-28-metaphysical-painting-santa-croce.jpg",
+    "alt": "佛罗伦萨圣十字广场的棕调历史照片。左前方是高台上的但丁像，后方教堂正面有深色圆窗、三扇尖拱门和浅色石墙。",
+    "credit": "贾科莫·布罗吉，《圣十字广场与但丁雕像》，荷兰国立博物馆，RP-F-2001-7-682-23，公版。由馆藏双页扫描提取右页照片，保留原照片的构图和色调。封面和亲子版共用该文件。",
+    "rights": "public_domain",
+    "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-op-het-Piazza-Santa-Croce-in-Florence-met-de-Santa-Croce-en-een-standbeeld-van-Dante-Alighieri-door-Enrico-Pazzi--ec417d0b775dc98bdce56bf7062ed685",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "sources": [
+    {
+      "title": "De Chirico",
+      "url": "https://assets.moma.org/documents/moma_catalogue_1879_300298308.pdf",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对 1982 年图录第 11–12 页中画家回忆的圣十字广场、但丁雕像，以及《秋日午后的谜》的空间变化。"
+    },
+    {
+      "title": "Giorgio de Chirico",
+      "url": "https://fondazionedechirico.org/de-chirico/",
+      "publisher": "Fondazione Giorgio e Isa de Chirico",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对《秋日午后的谜》列为 1910 年、布面油画、私人收藏，并核对两件 1914 年 MoMA 作品的身份。"
+    },
+    {
+      "title": "The Enigma of a Day",
+      "url": "https://www.moma.org/collection/works/80587",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对藏品编号 1211.1979、1914 年初、布面油画，并查看广场、雕像和拱廊。馆方标明作品版权，本篇引用馆藏链接。"
+    },
+    {
+      "title": "The Song of Love",
+      "url": "https://www.moma.org/collection/works/80419",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对 950.1979、1914 年、巴黎及橡胶手套、石膏头像、球和火车等构图元素。馆方标明作品版权，本篇引用馆藏链接。"
+    },
+    {
+      "title": "La musa metafisica",
+      "url": "https://palazzocitterio.org/collezioni/collezione-on-line/la-musa-metafisica/",
+      "publisher": "Palazzo Citterio",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对 1917 年、布面油画、馆藏编号 5061 及卡拉对人体模型和空间体积的处理。"
+    },
+    {
+      "title": "Madre e figlio",
+      "url": "https://restituzioni.com/opere/madre-e-figlio/",
+      "publisher": "Restituzioni",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对卡拉和德·基里科在 1917 年费拉拉军医院的交流，以及《形而上的缪斯》属于这段时期。"
+    },
+    {
+      "title": "Gezicht op het Piazza Santa Croce in Florence met de Santa Croce en een standbeeld van Dante Alighieri door Enrico Pazzi",
+      "url": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-op-het-Piazza-Santa-Croce-in-Florence-met-de-Santa-Croce-en-een-standbeeld-van-Dante-Alighieri-door-Enrico-Pazzi--ec417d0b775dc98bdce56bf7062ed685",
+      "publisher": "Rijksmuseum",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对布罗吉、相册 Ricordo di Firenze 的图版 XXI、馆藏编号和公版标记。照片中的雕像为恩里科·帕齐所作。"
+    },
+    {
+      "title": "Information and Data Policy",
+      "url": "https://data.rijksmuseum.nl/policy/information-and-data-policy",
+      "publisher": "Rijksmuseum Data Services",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对馆方关于公版数字图像的再用政策。以该件作品绑定的数字图像标记为准。"
+    },
+    {
+      "title": "Island of the Dead",
+      "url": "https://www.metmuseum.org/art/collection/search/435683",
+      "publisher": "The Metropolitan Museum of Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对 26.90 为 1880 年木板油画，是玛丽·贝尔纳委托的第二版。比对下载图与馆藏作品，核对 Public Domain 标记。"
+    },
+    {
+      "title": "Open Access at The Met",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "publisher": "The Metropolitan Museum of Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对馆方公版作品影像通过 CC0 开放再用。馆藏 API 标记该件为 isPublicDomain。"
+    },
+    {
+      "title": "The Joseph Winterbotham Collection at the Art Institute of Chicago",
+      "url": "https://www.artic.edu/files/5ed2e087-686e-4c69-8c65-98bc51d68e05/AIC_MuseumStudies_20-2_UPDF.pdf",
+      "publisher": "Art Institute of Chicago",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对研究指出勃克林的幽静风景影响德·基里科，文中以《死之岛》系列为例。"
+    },
+    {
+      "title": "Painting in Paris from American Collections",
+      "url": "https://www.moma.org/documents/moma_master-checklist_324917.pdf",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对图录第 23 页对德·基里科早期作品和勃克林关系的论述。图录提及大都会馆藏版本，关于影响的论述指向勃克林的绘画语言。"
+    }
+  ],
+  "children": {
+    "ageRange": "5-7",
+    "title": "形而上绘画｜熟悉的广场，怎么变得像梦？",
+    "summary": "有些画家把熟悉的地方重新摆进画里，让它看上去有点陌生。德·基里科用过这种画法。它有一个长名字，叫形而上绘画。我们从他记得的真实广场看起，再看一幅影响过他的画。",
+    "looking": "先看看整张圣十字广场的老照片。白色的雕像站在左边，高高的教堂在后面。再看勃克林画的整座岛。暗蓝色的天和水包着岛，两边是棕色岩石，中间竖着高高的树。",
+    "featuredWorkIds": [
+      "santa-croce-brogi",
+      "bocklin-island"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "广场上的真实样子",
+          "paragraphs": [
+            "老照片里的雕像刻的是一位叫但丁的诗人。雕像离镜头近，教堂离镜头远。教堂有圆圆的窗、尖尖的门。台阶旁的人在照片里显得很小。",
+            "德·基里科记得这个广场。在《秋日午后的谜》里，他把教堂画成了有柱子的古老建筑，把雕像放进另一种景色。同一处地方，到了画家手里，可以被重新安排。"
+          ]
+        },
+        {
+          "title": "一点白色把眼睛带到小船上",
+          "paragraphs": [
+            "靠近看勃克林的画。船上站着一个浅色身影，周围的水很暗。亮和暗挨在一起，那一点白就很容易被看见。",
+            "回到整幅画，小船变得很小。两边的岩石和后面高高的树把它围在中间。画家用大小和明暗，让我们的眼睛先停在小船上，再跟着它望向岛的深处。"
+          ],
+          "detail": {
+            "workId": "bocklin-island",
+            "imageWidth": 4000,
+            "imageHeight": 2485,
+            "x": 1260,
+            "y": 1690,
+            "width": 1020,
+            "height": 660,
+            "alt": "《死之岛》局部，小船上站着一位白色身影，周围是暗色的水面和岛的入口。",
+            "caption": "同一幅画的小船局部。看清白色身影后，回到整幅画看它与两侧岩石、后方柏树的大小关系。"
+          }
+        },
+        {
+          "title": "回到我们走过的地方",
+          "paragraphs": [
+            "德·基里科也用亮处和暗处来安排目光。他把黑黑的影子拉进广场，让眼睛顺着地面向远处看。走过院子或走廊时，也可以看看光照在哪里，影子又伸到了哪里。"
+          ]
+        }
+      ],
+      "reflection": "看过这座广场和这幅画，你心里的安静是什么样的？可以用一个词、一个手势或一小段声音说给身边的人听。"
+    },
+    "takeaway": "一个亮点、一块影子和一片空地，会改变我们看一个地方的顺序和感受。",
+    "parentNote": "先完整看照片和画，再放大看船，随后回看全幅。孩子愿意继续时，可和他打开《秋日午后的谜》来源，看画家从广场带进了哪些形状。"
+  },
+  "updatedAt": "2026-11-28T12:40:53+08:00"
+}

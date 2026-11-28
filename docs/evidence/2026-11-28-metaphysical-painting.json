@@ -1,0 +1,298 @@
+{
+  "entryId": "2026-11-28-metaphysical-painting",
+  "date": "2026-11-28",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-11-28/metaphysical-painting",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "21d455e0-87d1-4b76-8648-f30a2740f42b",
+    "volume": "009",
+    "capturedAt": "2026-10-27T04:37:19.472Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "sources": [
+    {
+      "title": "De Chirico",
+      "url": "https://assets.moma.org/documents/moma_catalogue_1879_300298308.pdf",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对 1982 年图录第 11–12 页中画家回忆的圣十字广场、但丁雕像，以及《秋日午后的谜》的空间变化。"
+    },
+    {
+      "title": "Giorgio de Chirico",
+      "url": "https://fondazionedechirico.org/de-chirico/",
+      "publisher": "Fondazione Giorgio e Isa de Chirico",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对《秋日午后的谜》列为 1910 年、布面油画、私人收藏，并核对两件 1914 年 MoMA 作品的身份。"
+    },
+    {
+      "title": "The Enigma of a Day",
+      "url": "https://www.moma.org/collection/works/80587",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对藏品编号 1211.1979、1914 年初、布面油画，并查看广场、雕像和拱廊。馆方标明作品版权，本篇引用馆藏链接。"
+    },
+    {
+      "title": "The Song of Love",
+      "url": "https://www.moma.org/collection/works/80419",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对 950.1979、1914 年、巴黎及橡胶手套、石膏头像、球和火车等构图元素。馆方标明作品版权，本篇引用馆藏链接。"
+    },
+    {
+      "title": "La musa metafisica",
+      "url": "https://palazzocitterio.org/collezioni/collezione-on-line/la-musa-metafisica/",
+      "publisher": "Palazzo Citterio",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对 1917 年、布面油画、馆藏编号 5061 及卡拉对人体模型和空间体积的处理。"
+    },
+    {
+      "title": "Madre e figlio",
+      "url": "https://restituzioni.com/opere/madre-e-figlio/",
+      "publisher": "Restituzioni",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对卡拉和德·基里科在 1917 年费拉拉军医院的交流，以及《形而上的缪斯》属于这段时期。"
+    },
+    {
+      "title": "Gezicht op het Piazza Santa Croce in Florence met de Santa Croce en een standbeeld van Dante Alighieri door Enrico Pazzi",
+      "url": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-op-het-Piazza-Santa-Croce-in-Florence-met-de-Santa-Croce-en-een-standbeeld-van-Dante-Alighieri-door-Enrico-Pazzi--ec417d0b775dc98bdce56bf7062ed685",
+      "publisher": "Rijksmuseum",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对布罗吉、相册 Ricordo di Firenze 的图版 XXI、馆藏编号和公版标记。照片中的雕像为恩里科·帕齐所作。"
+    },
+    {
+      "title": "Information and Data Policy",
+      "url": "https://data.rijksmuseum.nl/policy/information-and-data-policy",
+      "publisher": "Rijksmuseum Data Services",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对馆方关于公版数字图像的再用政策。以该件作品绑定的数字图像标记为准。"
+    },
+    {
+      "title": "Island of the Dead",
+      "url": "https://www.metmuseum.org/art/collection/search/435683",
+      "publisher": "The Metropolitan Museum of Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对 26.90 为 1880 年木板油画，是玛丽·贝尔纳委托的第二版。比对下载图与馆藏作品，核对 Public Domain 标记。"
+    },
+    {
+      "title": "Open Access at The Met",
+      "url": "https://www.metmuseum.org/hubs/open-access",
+      "publisher": "The Metropolitan Museum of Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对馆方公版作品影像通过 CC0 开放再用。馆藏 API 标记该件为 isPublicDomain。"
+    },
+    {
+      "title": "The Joseph Winterbotham Collection at the Art Institute of Chicago",
+      "url": "https://www.artic.edu/files/5ed2e087-686e-4c69-8c65-98bc51d68e05/AIC_MuseumStudies_20-2_UPDF.pdf",
+      "publisher": "Art Institute of Chicago",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对研究指出勃克林的幽静风景影响德·基里科，文中以《死之岛》系列为例。"
+    },
+    {
+      "title": "Painting in Paris from American Collections",
+      "url": "https://www.moma.org/documents/moma_master-checklist_324917.pdf",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-11-28",
+      "verificationNote": "核对图录第 23 页对德·基里科早期作品和勃克林关系的论述。图录提及大都会馆藏版本，关于影响的论述指向勃克林的绘画语言。"
+    }
+  ],
+  "images": [
+    {
+      "filename": "2026-11-28-metaphysical-painting-santa-croce.jpg",
+      "width": 2020,
+      "height": 1385,
+      "bytes": 828256,
+      "sha256": "f625eb23c75c2ba333a768103a8835e3c8ab789472e5a3ce5a250a935dc7fa4e",
+      "repositoryPath": "public/images/entries/2026-11-28-metaphysical-painting-santa-croce.jpg",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-op-het-Piazza-Santa-Croce-in-Florence-met-de-Santa-Croce-en-een-standbeeld-van-Dante-Alighieri-door-Enrico-Pazzi--ec417d0b775dc98bdce56bf7062ed685",
+      "workRecordUrl": "https://id.rijksmuseum.nl/200665598",
+      "downloadUrl": "https://iiif.micr.io/pRVYl/full/max/0/default.jpg",
+      "identity": "布罗吉拍摄的圣十字广场和帕齐但丁像，相册 Ricordo di Firenze 的图版 XXI，荷兰国立博物馆 RP-F-2001-7-682-23。",
+      "original": {
+        "filename": "square-original.jpg",
+        "width": 7689,
+        "height": 2928,
+        "bytes": 2552047,
+        "sha256": "a1165d2aad16e5abe9ee4c2d02919a1fec63b71195c21fedd223b750a2244867"
+      },
+      "visuallyInspected": true,
+      "originalFileUnmodified": false,
+      "rights": "public_domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit": "贾科莫·布罗吉，《圣十字广场与但丁雕像》，荷兰国立博物馆，RP-F-2001-7-682-23，公版。由馆藏双页扫描提取右页照片，保留原照片的构图和色调。封面和亲子版共用该文件。",
+      "rightsReason": "馆藏页将作品标为 Public domain，官方数据在对应 IIIF 数字文件下列 Public Domain Mark。馆方信息与数据政策说明该标记允许自由再用。",
+      "webProcessing": "从原始双页扫描截取右页全部照片与极窄页边，坐标 4535,706，范围 2020×1385。保留照片内容和方向，无色彩调整。"
+    },
+    {
+      "filename": "2026-11-28-metaphysical-painting-island.jpg",
+      "width": 4000,
+      "height": 2485,
+      "bytes": 2142420,
+      "sha256": "80a9d15af7077e3dcf262f4325ab0559b177303374db61d48506ba123444747a",
+      "repositoryPath": "public/images/entries/2026-11-28-metaphysical-painting-island.jpg",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/435683",
+      "workRecordUrl": "https://www.metmuseum.org/art/collection/search/435683",
+      "downloadUrl": "https://images.metmuseum.org/CRDImages/ep/original/DP-47457-001.jpg",
+      "identity": "勃克林《死之岛》第二版，1880 年木板油画，纽约大都会艺术博物馆 26.90。",
+      "original": {
+        "filename": "island-original.jpg",
+        "width": 4000,
+        "height": 2485,
+        "bytes": 2142420,
+        "sha256": "80a9d15af7077e3dcf262f4325ab0559b177303374db61d48506ba123444747a"
+      },
+      "visuallyInspected": true,
+      "originalFileUnmodified": true,
+      "rights": "public_domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "阿诺德·勃克林，《死之岛》第二版，1880 年。纽约大都会艺术博物馆，Reisinger Fund, 1926，26.90。馆方提供公版作品的 CC0 数字图像。网页保留馆方文件，亲子局部只改变显示范围。",
+      "rightsReason": "馆藏标记 Public Domain，API 作品 435683 标记 isPublicDomain 为 true 并给出本站使用的原图地址。馆方 Open Access 计划按 CC0 开放此类公版作品图像。",
+      "webProcessing": "保留馆方原始 JPEG，未裁切或调色。亲子局部从同一文件按实际像素显示。",
+      "detailPixels": [
+        1260,
+        1690,
+        1020,
+        660
+      ]
+    }
+  ],
+  "editorialNotes": "配图一为德·基里科自述对应地点的早期历史照片，拍摄时间早于创作。配图二是研究所述影响来源《死之岛》系列的馆藏第二版。保留 Vol.009 的核心作品和官方链接，不复制这些作品的馆藏图像。亲子版结合真实地点和有明暗局部的绘画前史，并说明两件配图与形而上绘画的关系。",
+  "categoryDistributionBefore": {
+    "product_design": 5,
+    "fashion_craft": 4,
+    "world_painting": 7,
+    "eastern_art": 4,
+    "digital_art": 1,
+    "architecture": 3,
+    "graphic_design": 5
+  },
+  "categoryDistributionAfter": {
+    "product_design": 5,
+    "fashion_craft": 4,
+    "world_painting": 8,
+    "eastern_art": 4,
+    "digital_art": 1,
+    "architecture": 3,
+    "graphic_design": 5
+  },
+  "newFiles": [
+    "src/data/entries/2026-11-28-metaphysical-painting.json",
+    "public/images/entries/2026-11-28-metaphysical-painting-santa-croce.jpg",
+    "public/images/entries/2026-11-28-metaphysical-painting-island.jpg",
+    "docs/evidence/2026-11-28-metaphysical-painting.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-11-28-metaphysical-painting.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "unitTests": 23,
+    "endToEndTests": 26,
+    "visualReview": {
+      "checks": [
+        {
+          "edition": "adult",
+          "width": 390,
+          "actualSizes": {
+            "santa-croce-brogi": [
+              2020,
+              1385
+            ],
+            "bocklin-island": [
+              4000,
+              2485
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 390,
+          "actualSizes": {
+            "santa-croce-brogi": [
+              2020,
+              1385
+            ],
+            "bocklin-island": [
+              4000,
+              2485
+            ]
+          }
+        },
+        {
+          "edition": "adult",
+          "width": 1440,
+          "actualSizes": {
+            "santa-croce-brogi": [
+              2020,
+              1385
+            ],
+            "bocklin-island": [
+              4000,
+              2485
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 1440,
+          "actualSizes": {
+            "santa-croce-brogi": [
+              2020,
+              1385
+            ],
+            "bocklin-island": [
+              4000,
+              2485
+            ]
+          }
+        }
+      ],
+      "screenshotsActuallyViewed": [
+        "390-adult-square.png",
+        "1440-adult-square.png",
+        "390-adult-island.png",
+        "1440-adult-island.png",
+        "390-family-detail.png",
+        "1440-family-detail.png",
+        "390-family-full.png",
+        "1440-family-full.png",
+        "390-family-square.png",
+        "1440-family-square.png"
+      ]
+    }
+  }
+}
