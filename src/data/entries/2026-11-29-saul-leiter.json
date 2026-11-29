@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-29-saul-leiter",
+  "date": "2026-11-29",
+  "status": "published",
+  "title": "索尔·莱特｜隔着雨窗看城市",
+  "subtitle": "从前景遮挡、玻璃水痕到雨夜的一点亮色",
+  "topicType": "artist",
+  "category": "graphic_design",
+  "period": "1940 年代末至 1960 年代，附 1899 年版画及 2015 年摄影对照",
+  "regions": [
+    "美国",
+    "法国",
+    "印度"
+  ],
+  "tags": [
+    "彩色摄影",
+    "街头摄影",
+    "玻璃",
+    "遮挡",
+    "色块",
+    "反光",
+    "柔焦"
+  ],
+  "summary": "索尔·莱特用门板、车窗和有水汽的玻璃截取街景，让颜色和不完整的轮廓一起构图。借雨窗实拍和博纳尔版画，可以观察水痕、前景与一点亮色怎样组织一张图。",
+  "style_summary": "索尔·莱特｜隔着雨窗看城市-窄缝取景，前景遮挡，沿窗水痕，柔软轮廓，灰暗中的红与黄",
+  "context": "每天走过的街道，就是取景的地方\n莱特早年画画，1946 年移居纽约，1940 年代末开始用彩色反转片拍摄，同时继续画画和拍黑白照片。2006 年出版的《Early Color》集中呈现他的早期彩色作品。亨利·卡蒂埃-布列松基金会在 2008 年回顾展中特别提到，他欣赏博纳尔和维亚尔，照片里既有鲜明的色点，也有边沿不清楚的色面。[1][2][7]\n\n窗、缝隙和车身怎样改变照片\n《Through Boards》用深蓝和红褐色的横向遮挡覆盖画面大部分，只从一条窄缝露出车和街道。它把观看范围压成一条带。《Snow》同时拍进带水汽的玻璃、反向字形和流下的水线。窗外的人影与黄车叠在这些痕迹后面。《Taxi》中，红车身与黄窗框占据上半部，近处模糊的暗色遮住下半部，乘客抬起的手留在明亮窗框围成的区域里。三幅照片分别用遮挡、玻璃和取景带来不完整的街景。[2–6]\n\n隔着雨窗看两层空间\n米特拉 2015 年的雨天实拍呈现了可直接观察的玻璃效果。较清楚的水滴覆盖整个画面，长水线划过外头柔软的深色人影，红伞从灰蓝色背景里浮出来。这里与《Snow》对照的是近处水痕和远处色块如何叠在一起。莱特照片中的亮色来自车辆，米特拉画面里的亮色来自伞。两张照片都用较小的一处鲜明色彩留住视线。[4][10][11]\n\n从雨窗照片回看博纳尔的石版画\n博纳尔 1899 年刊行的《雨中街道的黄昏》把深褐色的马车和行人缀在暗街上，店窗的黄色落到湿路上，成为几道垂向的亮色。版画里的层次来自墨色与纸面，照片里的层次则可以由玻璃、水和远处的物体一起形成。以这张版画作媒介对照，可以看清莱特的街拍为何也适合从色块、边沿和构图来读。[2][8][9]",
+  "visualFeatures": [
+    {
+      "key": "composition",
+      "label": "遮挡限定视野",
+      "description": "门板、窗框或近处车身占去相当大的面积。狭缝与边缘截断事物，使视线停留在局部街景。"
+    },
+    {
+      "key": "color",
+      "label": "灰暗背景里的鲜色",
+      "description": "《Snow》的黄车与米特拉雨窗里的红伞都只占一小片区域。色差让模糊的形体仍能在灰色背景中被快速注意。"
+    },
+    {
+      "key": "texture",
+      "label": "水珠、水线与表面",
+      "description": "湿玻璃上的颗粒与竖向水线覆盖远处物体，在同一张照片中留下可同时辨认的两层。"
+    },
+    {
+      "key": "space",
+      "label": "清晰度分出前后",
+      "description": "玻璃表面的清晰水痕贴近观看者，玻璃后的轮廓变软。两层在画面上相互覆盖，让眼睛感到距离。"
+    }
+  ],
+  "people": [
+    {
+      "name": "索尔·莱特 Saul Leiter",
+      "role": "美国摄影师及画家，以纽约街头的彩色照片著称。"
+    },
+    {
+      "name": "皮埃尔·博纳尔 Pierre Bonnard",
+      "role": "法国画家与版画家，莱特欣赏的画家之一。"
+    },
+    {
+      "name": "拉贾尔希·米特拉 Rajarshi Mitra",
+      "role": "拍摄《#TinyTale : Pouring rain》的摄影师。"
+    }
+  ],
+  "works": [
+    {
+      "id": "mitra-pouring-rain",
+      "title": "《#TinyTale : Pouring rain》雨窗实拍",
+      "creator": "拉贾尔希·米特拉 Rajarshi Mitra",
+      "year": "2015",
+      "sourceUrl": "https://www.flickr.com/photos/61732052@N02/21304592760/",
+      "image": {
+        "src": "/images/entries/2026-11-29-saul-leiter-pouring-rain.jpg",
+        "alt": "隔着玻璃拍摄的大雨。细密的水滴和竖向水痕在近处可见，玻璃外左侧的一把红伞和伞下深色身影变得模糊。",
+        "credit": "拉贾尔希·米特拉（Rajarshi Mitra），《#TinyTale : Pouring rain》，2015，Flickr 原作经 Wikimedia Commons 获取，CC BY 2.0。网页图像等比缩至 2711 × 3000，保留整幅构图与色彩。封面卡片与亲子局部改变显示范围，沿用同一署名和许可。",
+        "rights": "cc_licensed",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:-TinyTale_Pouring_rain_(21304592760).jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    },
+    {
+      "id": "bonnard-rain",
+      "title": "《雨中街道的黄昏》",
+      "creator": "皮埃尔·博纳尔 Pierre Bonnard",
+      "year": "1899",
+      "sourceUrl": "https://www.clevelandart.org/art/1948.156.11",
+      "image": {
+        "src": "/images/entries/2026-11-29-saul-leiter-bonnard-rain.jpg",
+        "alt": "彩色石版画。巴黎街道上一辆深褐色马车穿过店铺前方，店窗和湿路上有数道短而明亮的黄色光块，右侧可见深色行人。",
+        "credit": "皮埃尔·博纳尔，《雨中街道的黄昏》，1899，克利夫兰艺术博物馆，Gift of the Hanna Fund，1948.156.11。馆方开放图像 CC0，网页图像等比缩至 3000 × 2271，保留印面、纸边和签名。",
+        "rights": "public_domain",
+        "sourceUrl": "https://www.clevelandart.org/art/1948.156.11",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "id": "through-boards",
+      "title": "《Through Boards》",
+      "creator": "索尔·莱特 Saul Leiter",
+      "year": "1957（约 1998 年印制）",
+      "sourceUrl": "https://www.nga.gov/artworks/134759-through-boards",
+      "image": null
+    },
+    {
+      "id": "snow",
+      "title": "《Snow》",
+      "creator": "索尔·莱特 Saul Leiter",
+      "year": "1960（2005 年印制）",
+      "sourceUrl": "https://www.nga.gov/artworks/134760-snow",
+      "image": null
+    },
+    {
+      "id": "taxi",
+      "title": "《Taxi》",
+      "creator": "索尔·莱特 Saul Leiter",
+      "year": "1957",
+      "sourceUrl": "https://www.saulleiterfoundation.org/color",
+      "image": null
+    }
+  ],
+  "comparison": {
+    "target": "博纳尔的彩色石版画",
+    "description": "博纳尔印出暗街上的店窗灯和湿路反光。莱特把玻璃前后叠在镜头里。两种媒介都能用周围大片暗色衬出小范围的亮色。"
+  },
+  "applications": [
+    "拍摄街景时先选一个真实的前景边缘，再尝试挪动机位，让边缘留出宽窄不同的观看范围。",
+    "画城市插画时，可以让少量暖色与较平静的背景并置，先检验焦点，再决定远处要留下多少细节。",
+    "布置电影镜头时，分别观察玻璃水痕和身后景物的清晰度，选择能读出前后两层的一帧。"
+  ],
+  "experiment": "从室内选一扇安全可接近的窗，隔着玻璃拍两张同方向的照片。第一张对准玻璃上的水滴，第二张对准窗外。保持同一块亮色留在画面里，比较近处和远处的清晰度怎样改变目光的停留位置。",
+  "nextTopics": [
+    "比较莱特的彩色街拍与他的黑白街拍怎样安排遮挡",
+    "对照其他彩色街头摄影师使用近处车窗和远处反光的方式"
+  ],
+  "relatedIds": [
+    "2026-11-11-photogram",
+    "2026-10-28-cyanotype",
+    "2026-10-08-impressionism"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-11-29-saul-leiter-pouring-rain.jpg",
+    "alt": "隔着玻璃拍摄的大雨。细密的水滴和竖向水痕在近处可见，玻璃外左侧的一把红伞和伞下深色身影变得模糊。",
+    "credit": "拉贾尔希·米特拉（Rajarshi Mitra），《#TinyTale : Pouring rain》，2015，Flickr 原作经 Wikimedia Commons 获取，CC BY 2.0。网页图像等比缩至 2711 × 3000，保留整幅构图与色彩。封面卡片与亲子局部改变显示范围，沿用同一署名和许可。",
+    "rights": "cc_licensed",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:-TinyTale_Pouring_rain_(21304592760).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "sources": [
+    {
+      "title": "Biography",
+      "url": "https://www.saulleiterfoundation.org/biography",
+      "publisher": "Saul Leiter Foundation",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对莱特 1946 年迁居纽约、1940 年代末开始用彩色反转片、持续绘画及《Early Color》于 2006 年出版。"
+    },
+    {
+      "title": "Saul Leiter",
+      "url": "https://www.henricartierbresson.org/expositions/saul-leiter/",
+      "publisher": "Fondation Henri Cartier-Bresson",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对 2008 年回顾展、《Snow》《Through Boards》的展览图以及策展方对博纳尔、维亚尔和莱特色彩与柔边的联系。"
+    },
+    {
+      "title": "Through Boards",
+      "url": "https://www.nga.gov/artworks/134759-through-boards",
+      "publisher": "National Gallery of Art",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对 1957 年拍摄、约 1998 年印制、2006.119.2 号彩色照片。馆藏用于观察暗色遮挡与街景狭缝。"
+    },
+    {
+      "title": "Snow",
+      "url": "https://www.nga.gov/artworks/134760-snow",
+      "publisher": "National Gallery of Art",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对 1960 年拍摄、2005 年印制、2006.119.1 号彩色照片，并与 Fondation HCB 展览图对照，核对水汽、黄车和反向字形。"
+    },
+    {
+      "title": "Color",
+      "url": "https://www.saulleiterfoundation.org/color",
+      "publisher": "Saul Leiter Foundation",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "以基金会彩色作品页标注的《Taxi》1957 年版本为准。图中黄窗框、红车身、抬起的手及前景模糊部分可见。"
+    },
+    {
+      "title": "Permissions",
+      "url": "https://www.saulleiterfoundation.org/permissions",
+      "publisher": "Saul Leiter Foundation",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对莱特图像再用需基金会书面许可。三件原作在本站以来源链接呈现。"
+    },
+    {
+      "title": "Early Color",
+      "url": "https://steidl.de/Buecher/Early-Color-0410294654.html",
+      "publisher": "Steidl",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对出版方介绍的 2006 年首版，结合索尔·莱特基金会传记确认年代。"
+    },
+    {
+      "title": "Street at Evening in the Rain",
+      "url": "https://www.clevelandart.org/art/1948.156.11",
+      "publisher": "Cleveland Museum of Art",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对 1899 年石版画、馆藏号 1948.156.11、印刷者奥古斯特·克洛与出版者安布鲁瓦兹·沃拉尔，馆方描述暗色中湿街映出店窗的黄色光。"
+    },
+    {
+      "title": "Open Access",
+      "url": "https://www.clevelandart.org/open-access",
+      "publisher": "Cleveland Museum of Art",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对开放图像的 CC0 再用政策，馆藏 API 将所用版画图像标记为 CC0。"
+    },
+    {
+      "title": "#TinyTale : Pouring rain",
+      "url": "https://www.flickr.com/photos/61732052@N02/21304592760/",
+      "publisher": "Rajarshi Mitra / Flickr",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "打开作者原始发布页，核对作品号 21304592760、2015 年、创作者署名及该照片的 CC BY 2.0。"
+    },
+    {
+      "title": "File:-TinyTale Pouring rain (21304592760).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:-TinyTale_Pouring_rain_(21304592760).jpg",
+      "publisher": "Wikimedia Commons",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对作者、Flickr 来源、原文件尺寸与 SHA-1。FlickreviewR 于 2023 年核验此图为 CC BY 2.0。"
+    }
+  ],
+  "children": {
+    "ageRange": "5-7",
+    "title": "索尔·莱特｜下雨时，窗外的颜色变成什么样？",
+    "summary": "索尔·莱特是一位拍照片也画画的艺术家。他拍街道时，会隔着窗子或从缝里看，让眼睛先看到颜色，再慢慢看出街上的东西。我们先用一张雨窗照片体会这种看法，再看一张莱特喜欢的画家博纳尔做的版画。",
+    "looking": "先看整张米特拉的雨窗照片。水从上面往下流，玻璃外的街景灰蓝一片，左边露出一块红。再看博纳尔的整张版画。街上有深色的马车和行人，店里的灯把地面照出几条黄光。",
+    "featuredWorkIds": [
+      "mitra-pouring-rain",
+      "bonnard-rain"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "让街景从窗子后面透出来",
+          "paragraphs": [
+            "隔着玻璃拍照时，窗子和窗外的东西可以一起留在照片里。莱特的《Snow》里，窗上有水汽和往下淌的水线，远处的车还留着一团黄色。",
+            "米特拉也隔着湿玻璃拍照。他的照片里，水痕和那把红伞重叠在一起。靠近相机的玻璃和远处的街景有了两层。"
+          ]
+        },
+        {
+          "title": "水滴清楚，伞的边变软了",
+          "paragraphs": [
+            "放大看左边这一块。细细的水线一条条滑过红伞。水滴的边还能看清，伞下的人影已经变得朦朦胧胧。",
+            "再看整张照片。周围大多是灰蓝和深灰，红色只占一小块。它的边虽然模糊，还是很容易让眼睛停在那里。"
+          ],
+          "detail": {
+            "workId": "mitra-pouring-rain",
+            "imageWidth": 2711,
+            "imageHeight": 3000,
+            "x": 460,
+            "y": 590,
+            "width": 1200,
+            "height": 1150,
+            "alt": "雨窗实拍左侧局部，红伞轮廓隔着水珠变软，长短不同的水痕从伞和深色身影前方垂下。",
+            "caption": "同一张实拍中，近处水滴的边沿较清楚，远处红伞的边沿较软。回看全图能看见这一小块红在灰蓝色背景里的位置。"
+          }
+        },
+        {
+          "title": "版画也能留下湿街上的光",
+          "paragraphs": [
+            "博纳尔用带颜色的油墨，把图案印到纸上。这是版画。看看马车旁边，几条黄光从店铺下方伸到湿漉漉的路上。暗色挨着亮黄，也能让我们先看到光。",
+            "下雨时从家里或车里望出去，可以看看近处的水珠和远处的灯。窗子也会改变熟悉的颜色和形状。"
+          ]
+        }
+      ],
+      "reflection": "这两幅雨景让你想起怎样的雨天？可以用一个词、一个动作或一小段声音来表达。"
+    },
+    "takeaway": "一层雨水能让熟悉的街道变成大片颜色。明亮的小地方会把目光引过去。",
+    "parentNote": "先看整图，再看米特拉照片中的红伞和水线，最后回到整张照片。可从来源打开莱特的《Snow》，比较同样的玻璃前景如何改变窗外。"
+  },
+  "updatedAt": "2026-11-29T12:37:15+08:00"
+}

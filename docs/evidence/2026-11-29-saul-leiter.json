@@ -1,0 +1,295 @@
+{
+  "entryId": "2026-11-29-saul-leiter",
+  "date": "2026-11-29",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-11-29/saul-leiter",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "16675c95-dfa3-4814-a9a1-6dad1c1a68fd",
+    "volume": "018",
+    "capturedAt": "2026-11-04T04:35:11.499Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "sources": [
+    {
+      "title": "Biography",
+      "url": "https://www.saulleiterfoundation.org/biography",
+      "publisher": "Saul Leiter Foundation",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对莱特 1946 年迁居纽约、1940 年代末开始用彩色反转片、持续绘画及《Early Color》于 2006 年出版。"
+    },
+    {
+      "title": "Saul Leiter",
+      "url": "https://www.henricartierbresson.org/expositions/saul-leiter/",
+      "publisher": "Fondation Henri Cartier-Bresson",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对 2008 年回顾展、《Snow》《Through Boards》的展览图以及策展方对博纳尔、维亚尔和莱特色彩与柔边的联系。"
+    },
+    {
+      "title": "Through Boards",
+      "url": "https://www.nga.gov/artworks/134759-through-boards",
+      "publisher": "National Gallery of Art",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对 1957 年拍摄、约 1998 年印制、2006.119.2 号彩色照片。馆藏用于观察暗色遮挡与街景狭缝。"
+    },
+    {
+      "title": "Snow",
+      "url": "https://www.nga.gov/artworks/134760-snow",
+      "publisher": "National Gallery of Art",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对 1960 年拍摄、2005 年印制、2006.119.1 号彩色照片，并与 Fondation HCB 展览图对照，核对水汽、黄车和反向字形。"
+    },
+    {
+      "title": "Color",
+      "url": "https://www.saulleiterfoundation.org/color",
+      "publisher": "Saul Leiter Foundation",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "以基金会彩色作品页标注的《Taxi》1957 年版本为准。图中黄窗框、红车身、抬起的手及前景模糊部分可见。"
+    },
+    {
+      "title": "Permissions",
+      "url": "https://www.saulleiterfoundation.org/permissions",
+      "publisher": "Saul Leiter Foundation",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对莱特图像再用需基金会书面许可。三件原作在本站以来源链接呈现。"
+    },
+    {
+      "title": "Early Color",
+      "url": "https://steidl.de/Buecher/Early-Color-0410294654.html",
+      "publisher": "Steidl",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对出版方介绍的 2006 年首版，结合索尔·莱特基金会传记确认年代。"
+    },
+    {
+      "title": "Street at Evening in the Rain",
+      "url": "https://www.clevelandart.org/art/1948.156.11",
+      "publisher": "Cleveland Museum of Art",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对 1899 年石版画、馆藏号 1948.156.11、印刷者奥古斯特·克洛与出版者安布鲁瓦兹·沃拉尔，馆方描述暗色中湿街映出店窗的黄色光。"
+    },
+    {
+      "title": "Open Access",
+      "url": "https://www.clevelandart.org/open-access",
+      "publisher": "Cleveland Museum of Art",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对开放图像的 CC0 再用政策，馆藏 API 将所用版画图像标记为 CC0。"
+    },
+    {
+      "title": "#TinyTale : Pouring rain",
+      "url": "https://www.flickr.com/photos/61732052@N02/21304592760/",
+      "publisher": "Rajarshi Mitra / Flickr",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "打开作者原始发布页，核对作品号 21304592760、2015 年、创作者署名及该照片的 CC BY 2.0。"
+    },
+    {
+      "title": "File:-TinyTale Pouring rain (21304592760).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:-TinyTale_Pouring_rain_(21304592760).jpg",
+      "publisher": "Wikimedia Commons",
+      "verifiedAt": "2026-11-29",
+      "verificationNote": "核对作者、Flickr 来源、原文件尺寸与 SHA-1。FlickreviewR 于 2023 年核验此图为 CC BY 2.0。"
+    }
+  ],
+  "images": [
+    {
+      "filename": "2026-11-29-saul-leiter-pouring-rain.jpg",
+      "width": 2711,
+      "height": 3000,
+      "bytes": 2875994,
+      "sha1": "65283cb4b07cb72d59c43339b7dd7c4e04529e6c",
+      "sha256": "d0c0a756dcfb3aca7f7edb674744aa9cf647313708c665c33b16f4fae057e30b",
+      "repositoryPath": "public/images/entries/2026-11-29-saul-leiter-pouring-rain.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-TinyTale_Pouring_rain_(21304592760).jpg",
+      "workRecordUrl": "https://www.flickr.com/photos/61732052@N02/21304592760/",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/-TinyTale_Pouring_rain_%2821304592760%29.jpg",
+      "identity": "Rajarshi Mitra 的雨窗摄影，作者发布的 Flickr 影像编号 21304592760，发表于 2015 年。原图红伞与水痕位置和来源网页一致。",
+      "original": {
+        "filename": "mitra-original.jpg",
+        "width": 3434,
+        "height": 3799,
+        "bytes": 9043958,
+        "sha1": "9d2979f2f855cd74975e9dd177fd3944fcc6806b",
+        "sha256": "045582f8c2d143131b581b7a0ffd616c6cdc41e5c47b949e2ea8768ffa9899b0"
+      },
+      "visuallyInspected": true,
+      "originalFileUnmodified": false,
+      "rights": "cc_licensed",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "credit": "拉贾尔希·米特拉（Rajarshi Mitra），《#TinyTale : Pouring rain》，2015，Flickr 原作经 Wikimedia Commons 获取，CC BY 2.0。网页图像等比缩至 2711 × 3000，保留整幅构图与色彩。封面卡片与亲子局部改变显示范围，沿用同一署名和许可。",
+      "rightsReason": "Flickr 原始页面为照片标注 CC BY 2.0。Commons 照片审核在 2023-07-18 确认同一许可。下载文件 SHA-1 与 Commons 记录匹配。所用摄影不依赖画面里可辨识的第三方作品。",
+      "webProcessing": "原图完整构图等比缩至 2711×3000，再编码 JPEG，未裁剪或调整色彩。亲子局部按网页文件真实像素显示。图像与显示局部均沿用 CC BY 2.0。",
+      "detailPixels": [
+        460,
+        590,
+        1200,
+        1150
+      ]
+    },
+    {
+      "filename": "2026-11-29-saul-leiter-bonnard-rain.jpg",
+      "width": 3000,
+      "height": 2271,
+      "bytes": 2944013,
+      "sha1": "38d0a46719d5092b1a324098f30f27ad9f709c0d",
+      "sha256": "a1d8d8954c152cc6aa5c6675518ce611442e8493b59e5d13df6813c7a8a2453e",
+      "repositoryPath": "public/images/entries/2026-11-29-saul-leiter-bonnard-rain.jpg",
+      "sourceUrl": "https://www.clevelandart.org/art/1948.156.11",
+      "workRecordUrl": "https://www.clevelandart.org/art/1948.156.11",
+      "downloadUrl": "https://openaccess-cdn.clevelandart.org/1948.156.11/1948.156.11_print.jpg",
+      "identity": "Cleveland Museum of Art 1948.156.11，Pierre Bonnard《Street at Evening in the Rain》，1899，Bouvet 68，Vollard 出版，Clot 印刷。",
+      "original": {
+        "filename": "bonnard-original.jpg",
+        "width": 3400,
+        "height": 2574,
+        "bytes": 7412812,
+        "sha1": "7f12d9c5bf739dbc02bfda804a198ea073d02132",
+        "sha256": "1594668aae9622e90009455fc2b500d976fe9e3e81b8551e8cc737fe5ffd0561"
+      },
+      "visuallyInspected": true,
+      "originalFileUnmodified": false,
+      "rights": "public_domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "皮埃尔·博纳尔，《雨中街道的黄昏》，1899，克利夫兰艺术博物馆，Gift of the Hanna Fund，1948.156.11。馆方开放图像 CC0，网页图像等比缩至 3000 × 2271，保留印面、纸边和签名。",
+      "rightsReason": "CMA 馆藏页明示允许复制、修改与分发，原始馆藏 API https://openaccess-api.clevelandart.org/api/artworks/1948.156.11 将此对象标为 CC0，并列出下载的 Print JPEG。",
+      "webProcessing": "馆方原始 Print JPEG 等比缩至 3000×2271，保留印面、完整纸边与签名。"
+    }
+  ],
+  "editorialNotes": "承接 Vol.018 的莱特彩色摄影。收录《Through Boards》《Snow》《Taxi》的作品记录，以馆藏实物为版本依据。NGA 和基金会彩色页对 Through Boards 使用 1957 年，基金会长传另标 1958 年，本文采用 NGA 对具体印相的标注。米特拉作品用于观察湿窗拍摄的真实视觉效果，博纳尔的馆藏版画用来观察莱特所欣赏画家的色彩处理。两者均标明自身身份与独立来源。按现有两篇摄影档案的分类实践使用 graphic_design。",
+  "categoryDistributionBefore": {
+    "product_design": 5,
+    "fashion_craft": 4,
+    "world_painting": 8,
+    "eastern_art": 4,
+    "digital_art": 1,
+    "architecture": 3,
+    "graphic_design": 5
+  },
+  "categoryDistributionAfter": {
+    "product_design": 5,
+    "fashion_craft": 4,
+    "world_painting": 8,
+    "eastern_art": 4,
+    "digital_art": 1,
+    "architecture": 3,
+    "graphic_design": 6
+  },
+  "newFiles": [
+    "src/data/entries/2026-11-29-saul-leiter.json",
+    "public/images/entries/2026-11-29-saul-leiter-pouring-rain.jpg",
+    "public/images/entries/2026-11-29-saul-leiter-bonnard-rain.jpg",
+    "docs/evidence/2026-11-29-saul-leiter.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-11-29-saul-leiter.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "unitTests": 23,
+    "endToEndTests": 26,
+    "visualReview": {
+      "checks": [
+        {
+          "edition": "adult",
+          "width": 390,
+          "actualSizes": {
+            "mitra-pouring-rain": [
+              2711,
+              3000
+            ],
+            "bonnard-rain": [
+              3000,
+              2271
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 390,
+          "actualSizes": {
+            "mitra-pouring-rain": [
+              2711,
+              3000
+            ],
+            "bonnard-rain": [
+              3000,
+              2271
+            ]
+          }
+        },
+        {
+          "edition": "adult",
+          "width": 1440,
+          "actualSizes": {
+            "mitra-pouring-rain": [
+              2711,
+              3000
+            ],
+            "bonnard-rain": [
+              3000,
+              2271
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 1440,
+          "actualSizes": {
+            "mitra-pouring-rain": [
+              2711,
+              3000
+            ],
+            "bonnard-rain": [
+              3000,
+              2271
+            ]
+          }
+        }
+      ],
+      "screenshotsActuallyViewed": [
+        "390-adult-print.png",
+        "1440-adult-print.png",
+        "390-adult-photo.png",
+        "1440-adult-photo.png",
+        "390-family-detail.png",
+        "1440-family-detail.png",
+        "390-family-full.png",
+        "1440-family-full.png",
+        "390-family-print.png",
+        "1440-family-print.png"
+      ]
+    }
+  }
+}
