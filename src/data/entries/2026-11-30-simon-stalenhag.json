@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-11-30-simon-stalenhag",
+  "date": "2026-11-30",
+  "status": "published",
+  "title": "西蒙·斯塔伦海格｜当未来机器变成旧日遗迹",
+  "subtitle": "从瑞典乡间的真实风景到数字画里的机械遗迹",
+  "topicType": "artist",
+  "category": "digital_art",
+  "period": "2010 年代至 2020 年，含 1899 年风景绘画参照",
+  "regions": [
+    "瑞典",
+    "美国"
+  ],
+  "tags": [
+    "数字绘画",
+    "环境概念艺术",
+    "复古未来主义",
+    "风景",
+    "机械",
+    "尺度",
+    "自然光"
+  ],
+  "summary": "西蒙·斯塔伦海格将光线、道路与树林画得可信，再把想象的机械放进去。通过三组画册、真实取景地和他提到的瑞典风景画家，观察技术遗迹怎样进入日常景色。",
+  "style_summary": "西蒙·斯塔伦海格｜当未来机器变成旧日遗迹-灰蓝乡野，日常尺度参照，机械遗迹，自然光，材料磨损，油画般的表面",
+  "context": "从真实地点出发\n斯塔伦海格在费林瑟岛长大。在 2014 年的两次访谈里，他明确提到童年观察的乡间环境，也说自己从鲁耶福斯等自然画家那里学习。他有时以实拍照片试排构图、调整色彩并草拟机械，有时直接从空白文档起稿。照片帮他检验道路、房屋和植被的关系，机械的形状与尺度随后进入构图。[1–3]\n\n让想象中的机器服从现场的尺度\n《环形物语》把虚构的研究设施放进梅拉伦湖周围的生活环境。作者在访谈中举过《Fjärrhandske》的例子，图中孩子、警车和机械出现在同一现场。可把普通车辆的大小当作参照，再看机械与道路、人物的比例。机器和原有风景共用看得见的地面、色调与光线，观众就能把它当作画中环境的一部分。[1–4]\n\n用环境留下时间\n《洪水之后》延续前一册的世界，环境与技术遗留物的关系变得更紧密。《电幻国度》把场景转到另一个版本的美国，由公路旅途串起一系列空间。读这些画时，可以留意同一类型的工业设施如何被天空、道路和草地衬出，哪些地方露出断裂与磨损。遗迹的状态与周围环境一起提示时间，而不需要给每件设备标注用途。[3–6]\n\n同一个方法如何进入影像\n2020 年，他为 Duvchi 的《Geronimo》执导音乐影像。斯滕哈姆拉旧采石场是实际取景地，制作团队制作了角色的电脑头部和手部。对照 2014 年航拍，水面、灰白小路与暖褐色岩壁是场地本身已有的颜色和结构。再看鲁耶福斯 1899 年的冬景，近处松枝、羽毛与模糊的远树林建立了不同层次。两件配图分别提供可验证的真实场地和作者明确提到的绘画传统。[1][2][7–13]",
+  "visualFeatures": [
+    {
+      "key": "space",
+      "label": "尺度有参照",
+      "description": "树木、日常车辆与人给观众熟悉的尺寸，机械放在同一空间后，它显得多大才有比较依据。"
+    },
+    {
+      "key": "color",
+      "label": "自然色连贯",
+      "description": "灰蓝天空、灰绿植被、土木色或路面给画面设定整体色调。机械上的颜色可以在同一照明下与周围环境呼应。"
+    },
+    {
+      "key": "texture",
+      "label": "材料与使用痕迹",
+      "description": "岩石裂痕、草地和工业外壳各有不同纹理。画出磨损和表面附着物时，边沿和光线能提示材料经过了怎样的时间。"
+    },
+    {
+      "key": "composition",
+      "label": "环境参与叙事",
+      "description": "用较大篇幅保留地面、天色和路径，机械出现的位置和周边留下的空地都会改变观众的观看顺序。"
+    }
+  ],
+  "people": [
+    {
+      "name": "西蒙·斯塔伦海格 Simon Stålenhag",
+      "role": "瑞典插画家及作者，以数字绘画和图文画册呈现乡村、郊区与想象机械。"
+    },
+    {
+      "name": "布鲁诺·鲁耶福斯 Bruno Liljefors",
+      "role": "瑞典自然风景画家，斯塔伦海格在访谈中列出的早期影响之一。"
+    }
+  ],
+  "works": [
+    {
+      "id": "stenhamra-quarry",
+      "title": "斯滕哈姆拉旧采石场航拍（《Geronimo》取景地）",
+      "creator": "约翰·弗雷德里克松 Johan Fredriksson",
+      "year": "2014",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stenhamra_stenbrott,_flygfoto_2014-09-20.jpg",
+      "image": {
+        "src": "/images/entries/2026-11-30-simon-stalenhag-quarry.jpg",
+        "alt": "瑞典斯滕哈姆拉旧采石场实拍。树林中露出多处灰褐色岩壁，深蓝的积水沿着岩壁展开，浅灰色道路从左边绕过。",
+        "credit": "约翰·弗雷德里克松（Johan Fredriksson），《斯滕哈姆拉采石场航拍》，2014 年 9 月 20 日，Wikimedia Commons，CC BY-SA 3.0。保留 3200 × 2400 原始文件，卡片和亲子局部改变显示范围并沿用同一许可与署名。",
+        "rights": "cc_licensed",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stenhamra_stenbrott,_flygfoto_2014-09-20.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "id": "liljefors-winter",
+      "title": "《冬景中的松鸡》",
+      "creator": "布鲁诺·鲁耶福斯 Bruno Liljefors",
+      "year": "1899",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Capercaillies_in_a_Winter_Landscape_-_A_I_631_-_Finnish_National_Gallery.jpg",
+      "image": {
+        "src": "/images/entries/2026-11-30-simon-stalenhag-winter.jpg",
+        "alt": "冬景油画。深色松鸡停在覆雪的松枝上，近处的羽毛和枝叶细节明显，远处林带在灰蓝天空下变成较浅的细线。",
+        "credit": "布鲁诺·鲁耶福斯，《冬景中的松鸡》，1899，芬兰国家美术馆阿黛浓美术馆，A I 631。馆藏图像经 Wikimedia Commons 获取，CC0。保留 1887 × 1058 原始文件与全幅构图。",
+        "rights": "public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Capercaillies_in_a_Winter_Landscape_-_A_I_631_-_Finnish_National_Gallery.jpg",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "id": "ur-varselklotet",
+      "title": "《环形物语》画册（Tales from the Loop）",
+      "creator": "西蒙·斯塔伦海格 Simon Stålenhag",
+      "year": "2014（瑞典原版）",
+      "sourceUrl": "https://www.salomonssonagency.se/books/ur-varselklotet/",
+      "image": null
+    },
+    {
+      "id": "flodskorden",
+      "title": "《洪水之后》画册（Things from the Flood）",
+      "creator": "西蒙·斯塔伦海格 Simon Stålenhag",
+      "year": "2016（瑞典原版）",
+      "sourceUrl": "https://www.salomonssonagency.se/books/flodskorden/",
+      "image": null
+    },
+    {
+      "id": "passagen",
+      "title": "《电幻国度》画册（The Electric State）",
+      "creator": "西蒙·斯塔伦海格 Simon Stålenhag",
+      "year": "2017（瑞典原版）",
+      "sourceUrl": "https://www.salomonssonagency.se/books/passagen",
+      "image": null
+    },
+    {
+      "id": "geronimo",
+      "title": "《Geronimo》音乐影像",
+      "creator": "西蒙·斯塔伦海格 Simon Stålenhag（导演）",
+      "year": "2020",
+      "sourceUrl": "https://goodbyekansas.com/work/geronimo/",
+      "image": null
+    }
+  ],
+  "comparison": {
+    "target": "鲁耶福斯的自然风景",
+    "description": "鲁耶福斯用羽毛、覆雪的枝叶和变淡的背景把松鸡放进可信的环境。斯塔伦海格也观察环境的颜色与距离，再用这些关系支撑自己设计的机械。"
+  },
+  "applications": [
+    "为概念画选一张自己拍的普通道路或树林，先记录光源、地平线和可作为尺度参照的物体。",
+    "让虚构机械的材质沿用现场的明暗方向，用局部磨损和地面的遮挡表现它已经在这里放了很久。",
+    "给画面保留一段完整的路径，观察机器放在路边、路尽头或林间时，观看的节奏怎样改变。"
+  ],
+  "experiment": "用一张真实的乡间道路或园路照片起稿。在同一个取景里画两版独立设计的机器，分别放在路边和远处。保持树木和路宽，给机器配上与现场一致的光色，对照两版的尺度感和空间关系。",
+  "nextTopics": [
+    "比较斯塔伦海格怎样从乡村照片发展成环境草图",
+    "研究旧工业场地的材料和尺度如何帮助科幻场景成立"
+  ],
+  "relatedIds": [
+    "2026-10-07-digital-painting",
+    "2026-11-12-precisionism",
+    "2026-11-28-metaphysical-painting"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-11-30-simon-stalenhag-quarry.jpg",
+    "alt": "瑞典斯滕哈姆拉旧采石场实拍。树林中露出多处灰褐色岩壁，深蓝的积水沿着岩壁展开，浅灰色道路从左边绕过。",
+    "credit": "约翰·弗雷德里克松（Johan Fredriksson），《斯滕哈姆拉采石场航拍》，2014 年 9 月 20 日，Wikimedia Commons，CC BY-SA 3.0。保留 3200 × 2400 原始文件，卡片和亲子局部改变显示范围并沿用同一许可与署名。",
+    "rights": "cc_licensed",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stenhamra_stenbrott,_flygfoto_2014-09-20.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "sources": [
+    {
+      "title": "Childhood of Tomorrow: the Art of Simon Stålenhag",
+      "url": "https://www.scientificamerican.com/blog/symbiartic/childhood-of-tomorrow-the-art-of-simon-st-229-lenhag/",
+      "publisher": "Scientific American",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对艺术家本人谈数字媒介、斯德哥尔摩近郊的童年环境和鲁耶福斯等影响来源，以及《Fjärrhandske》里的机械与日常车辆。"
+    },
+    {
+      "title": "Simon Stålenhag",
+      "url": "https://wertn.com/2014/01/interview-simon-stalenhag/",
+      "publisher": "wertn.com",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对艺术家自述的费林瑟岛生活、观察风景和利用实拍照片起稿的方法。与 Scientific American 的自述交叉核对。"
+    },
+    {
+      "title": "The Official Simon Stålenhag Website",
+      "url": "https://simonstalenhag.se/",
+      "publisher": "Simon Stålenhag",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对作者三组画册作品画廊及其所列年代。绘画原作从官方画廊观看。"
+    },
+    {
+      "title": "Ur varselklotet",
+      "url": "https://www.salomonssonagency.se/books/ur-varselklotet/",
+      "publisher": "Salomonsson Agency",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对瑞典原版书名、2014 年出版及梅拉伦湖岛屿、虚构研究设施与日常乡居并置的设定。"
+    },
+    {
+      "title": "Flodskörden",
+      "url": "https://www.salomonssonagency.se/books/flodskorden/",
+      "publisher": "Salomonsson Agency",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对瑞典原版书名、2016 年出版、与前作共享的世界以及环境变化。"
+    },
+    {
+      "title": "Passagen",
+      "url": "https://www.salomonssonagency.se/books/passagen",
+      "publisher": "Salomonsson Agency",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对瑞典原版书名、2017 年出版及美国公路叙事与科技遗留物。"
+    },
+    {
+      "title": "Geronimo",
+      "url": "https://goodbyekansas.com/work/geronimo/",
+      "publisher": "Goodbye Kansas Studios",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "视效制作方确认 2020 年影片由斯塔伦海格导演，角色头部、手部与水下场景包含电脑视效。"
+    },
+    {
+      "title": "Ekerös stenbrott hetare än Los Angeles",
+      "url": "https://www.mitti.se/nyheter/ekeros-stenbrott-hetare-an-los-angeles-6.27.3565.ae34174cd6",
+      "publisher": "Mitt i",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对对现场参与者 Duvchi 的采访，确认《Geronimo》在费林瑟岛斯滕哈姆拉旧采石场实地拍摄。"
+    },
+    {
+      "title": "Stenhamra stenhuggarsamhälle",
+      "url": "https://stockholmslansmuseum.se/besoksmal/stenhamra-stenhuggarsamhalle/",
+      "publisher": "Stockholms läns museum",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对该地位于费林瑟岛、为斯德哥尔摩开采铺路用石的历史及现存积水坑。"
+    },
+    {
+      "title": "File:Stenhamra stenbrott, flygfoto 2014-09-20.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stenhamra_stenbrott,_flygfoto_2014-09-20.jpg",
+      "publisher": "Johan Fredriksson / Wikimedia Commons",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对作者自行发布的 2014 年 9 月航拍、位置、3000 像素以上的原图和 CC BY-SA 3.0。"
+    },
+    {
+      "title": "Bruno Liljefors",
+      "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions/bruno-liljefors",
+      "publisher": "Petit Palais",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对馆方对鲁耶福斯的瑞典自然绘画和对动物栖息环境的观察的展览记录。"
+    },
+    {
+      "title": "File:Bruno Liljefors - Capercaillies in a Winter Landscape - A I 631 - Finnish National Gallery.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Capercaillies_in_a_Winter_Landscape_-_A_I_631_-_Finnish_National_Gallery.jpg",
+      "publisher": "Finnish National Gallery / Wikimedia Commons",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对 A I 631 所绑定的数字复刻标为 CC0。下载文件的尺寸和 SHA-1 与文件页一致。"
+    },
+    {
+      "title": "Photographic service",
+      "url": "https://kansallisgalleria.fi/en/photographic-service/",
+      "publisher": "Finnish National Gallery",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对馆方开放图像及 CC0 使用政策。此次以该作品文件的具体标记为准。"
+    }
+  ],
+  "children": {
+    "ageRange": "5-7",
+    "title": "西蒙·斯塔伦海格｜机器人走进熟悉的风景",
+    "summary": "西蒙·斯塔伦海格是瑞典的插画家。他用电脑画画，把想象的机器放进熟悉的风景里。他画过森林、道路和房子，也拍过一部短片，让机器人出现在真的采石场里。",
+    "looking": "先看整张采石场照片。树林中间露出灰灰的岩石，还有深蓝的水。再看鲁耶福斯的整张油画。近处是深色的松鸡和白雪，远处的树林连成一条浅浅的线。",
+    "featuredWorkIds": [
+      "stenhamra-quarry",
+      "liljefors-winter"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "先看机器会出现在哪里",
+          "paragraphs": [
+            "采石场是人们开采石头的地方。这里停工后，坑里积了水。斯塔伦海格在这里拍摄《Geronimo》。他和团队用电脑制作了机器人角色的头和手，再让这些部分和拍下来的画面接在一起。"
+          ]
+        },
+        {
+          "title": "石壁有亮面，水里有倒影",
+          "paragraphs": [
+            "放大看看照片里的水边。岩壁有一道道深线，有的地方泛着暖暖的橙色。水面很暗，还映出岩壁的样子。这些细节能帮助画画的人想清楚，放进去的机器哪里会亮，哪里会暗。",
+            "回看整张照片。树林围着石壁，小路从石壁旁边拐过去。树和路给了我们大小的参照。要画一台大机器，让旁边的树也留在画里，机器有多大就更容易看出来。"
+          ],
+          "detail": {
+            "workId": "stenhamra-quarry",
+            "imageWidth": 3200,
+            "imageHeight": 2400,
+            "x": 1350,
+            "y": 970,
+            "width": 1450,
+            "height": 1150,
+            "alt": "采石场航拍局部，右边暖褐色岩壁映进深蓝水里，左边浅灰色小路顺着岩石拐弯。",
+            "caption": "同一张航拍中的岩壁、积水和小路。回看完整照片，能看出这块岩壁在树林里的位置。"
+          }
+        },
+        {
+          "title": "从松鸡和雪看远近",
+          "paragraphs": [
+            "斯塔伦海格小时候爱看鸟。他喜欢鲁耶福斯这样的风景画家。画里近处的鸟能看清羽毛，远处的鸟只剩深色轮廓。你在窗边向远处望，也会看到树木慢慢变小。近处的细节和远处的颜色，一起把风景拉得很深。"
+          ]
+        }
+      ],
+      "reflection": "如果一台机器出现在这片树林旁，你会觉得这个地方变成了什么样？可以用一个词、一个动作或一小段声音来表达。"
+    },
+    "takeaway": "有了树、道路和真实的光，想象中的机器也能像是站在一个我们认识的地方。",
+    "parentNote": "采石场实拍用于认识真实取景地，油画用于观察斯塔伦海格提到的风景画影响。孩子有兴趣时，可从作品链接与大人一起看《Geronimo》开头的取景和角色。"
+  },
+  "updatedAt": "2026-11-30T12:36:26+08:00"
+}

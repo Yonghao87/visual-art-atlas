@@ -1,0 +1,310 @@
+{
+  "entryId": "2026-11-30-simon-stalenhag",
+  "date": "2026-11-30",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-11-30/simon-stalenhag",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "6cbff5eb-cc44-4e5b-aec3-0bfc75468dc8",
+    "volume": "011",
+    "capturedAt": "2026-10-29T04:29:03.729Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "sources": [
+    {
+      "title": "Childhood of Tomorrow: the Art of Simon Stålenhag",
+      "url": "https://www.scientificamerican.com/blog/symbiartic/childhood-of-tomorrow-the-art-of-simon-st-229-lenhag/",
+      "publisher": "Scientific American",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对艺术家本人谈数字媒介、斯德哥尔摩近郊的童年环境和鲁耶福斯等影响来源，以及《Fjärrhandske》里的机械与日常车辆。"
+    },
+    {
+      "title": "Simon Stålenhag",
+      "url": "https://wertn.com/2014/01/interview-simon-stalenhag/",
+      "publisher": "wertn.com",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对艺术家自述的费林瑟岛生活、观察风景和利用实拍照片起稿的方法。与 Scientific American 的自述交叉核对。"
+    },
+    {
+      "title": "The Official Simon Stålenhag Website",
+      "url": "https://simonstalenhag.se/",
+      "publisher": "Simon Stålenhag",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对作者三组画册作品画廊及其所列年代。绘画原作从官方画廊观看。"
+    },
+    {
+      "title": "Ur varselklotet",
+      "url": "https://www.salomonssonagency.se/books/ur-varselklotet/",
+      "publisher": "Salomonsson Agency",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对瑞典原版书名、2014 年出版及梅拉伦湖岛屿、虚构研究设施与日常乡居并置的设定。"
+    },
+    {
+      "title": "Flodskörden",
+      "url": "https://www.salomonssonagency.se/books/flodskorden/",
+      "publisher": "Salomonsson Agency",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对瑞典原版书名、2016 年出版、与前作共享的世界以及环境变化。"
+    },
+    {
+      "title": "Passagen",
+      "url": "https://www.salomonssonagency.se/books/passagen",
+      "publisher": "Salomonsson Agency",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对瑞典原版书名、2017 年出版及美国公路叙事与科技遗留物。"
+    },
+    {
+      "title": "Geronimo",
+      "url": "https://goodbyekansas.com/work/geronimo/",
+      "publisher": "Goodbye Kansas Studios",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "视效制作方确认 2020 年影片由斯塔伦海格导演，角色头部、手部与水下场景包含电脑视效。"
+    },
+    {
+      "title": "Ekerös stenbrott hetare än Los Angeles",
+      "url": "https://www.mitti.se/nyheter/ekeros-stenbrott-hetare-an-los-angeles-6.27.3565.ae34174cd6",
+      "publisher": "Mitt i",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对对现场参与者 Duvchi 的采访，确认《Geronimo》在费林瑟岛斯滕哈姆拉旧采石场实地拍摄。"
+    },
+    {
+      "title": "Stenhamra stenhuggarsamhälle",
+      "url": "https://stockholmslansmuseum.se/besoksmal/stenhamra-stenhuggarsamhalle/",
+      "publisher": "Stockholms läns museum",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对该地位于费林瑟岛、为斯德哥尔摩开采铺路用石的历史及现存积水坑。"
+    },
+    {
+      "title": "File:Stenhamra stenbrott, flygfoto 2014-09-20.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stenhamra_stenbrott,_flygfoto_2014-09-20.jpg",
+      "publisher": "Johan Fredriksson / Wikimedia Commons",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对作者自行发布的 2014 年 9 月航拍、位置、3000 像素以上的原图和 CC BY-SA 3.0。"
+    },
+    {
+      "title": "Bruno Liljefors",
+      "url": "https://www.petitpalais.paris.fr/en/discover-programme/expositions/bruno-liljefors",
+      "publisher": "Petit Palais",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对馆方对鲁耶福斯的瑞典自然绘画和对动物栖息环境的观察的展览记录。"
+    },
+    {
+      "title": "File:Bruno Liljefors - Capercaillies in a Winter Landscape - A I 631 - Finnish National Gallery.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Capercaillies_in_a_Winter_Landscape_-_A_I_631_-_Finnish_National_Gallery.jpg",
+      "publisher": "Finnish National Gallery / Wikimedia Commons",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对 A I 631 所绑定的数字复刻标为 CC0。下载文件的尺寸和 SHA-1 与文件页一致。"
+    },
+    {
+      "title": "Photographic service",
+      "url": "https://kansallisgalleria.fi/en/photographic-service/",
+      "publisher": "Finnish National Gallery",
+      "verifiedAt": "2026-11-30",
+      "verificationNote": "核对馆方开放图像及 CC0 使用政策。此次以该作品文件的具体标记为准。"
+    }
+  ],
+  "images": [
+    {
+      "filename": "2026-11-30-simon-stalenhag-quarry.jpg",
+      "width": 3200,
+      "height": 2400,
+      "bytes": 2927030,
+      "sha1": "0ab9e5172e5da16f68ebfaca253bdad9129b4f94",
+      "sha256": "e5822779eb2440180fce5b2b264f7e60ddef896d418a90d8457b407f988e6a45",
+      "repositoryPath": "public/images/entries/2026-11-30-simon-stalenhag-quarry.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stenhamra_stenbrott,_flygfoto_2014-09-20.jpg",
+      "workRecordUrl": "https://stockholmslansmuseum.se/besoksmal/stenhamra-stenhuggarsamhalle/",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Stenhamra_stenbrott%2C_flygfoto_2014-09-20.jpg",
+      "identity": "Johan Fredriksson，2014-09-20，斯滕哈姆拉旧采石场，费林瑟岛，地理坐标与文件记录一致。为 2020 年《Geronimo》的实地取景地点。",
+      "original": {
+        "filename": "quarry-original.jpg",
+        "width": 3200,
+        "height": 2400,
+        "bytes": 2927030,
+        "sha1": "0ab9e5172e5da16f68ebfaca253bdad9129b4f94",
+        "sha256": "e5822779eb2440180fce5b2b264f7e60ddef896d418a90d8457b407f988e6a45"
+      },
+      "visuallyInspected": true,
+      "originalFileUnmodified": true,
+      "rights": "cc_licensed",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "约翰·弗雷德里克松（Johan Fredriksson），《斯滕哈姆拉采石场航拍》，2014 年 9 月 20 日，Wikimedia Commons，CC BY-SA 3.0。保留 3200 × 2400 原始文件，卡片和亲子局部改变显示范围并沿用同一许可与署名。",
+      "rightsReason": "文件页注明摄影师本人以 CC BY-SA 3.0 发布该独立航拍。画面主要是采石场岩壁、积水及树林，图中没有可辨识的《Geronimo》剧照或斯塔伦海格艺术作品。",
+      "webProcessing": "使用原始 JPEG。网页卡片及亲子局部改变显示范围，沿用 CC BY-SA 3.0。",
+      "detailPixels": [
+        1350,
+        970,
+        1450,
+        1150
+      ]
+    },
+    {
+      "filename": "2026-11-30-simon-stalenhag-winter.jpg",
+      "width": 1887,
+      "height": 1058,
+      "bytes": 534951,
+      "sha1": "d3f05cb11ef574d49b3a437a1a80c060280710a3",
+      "sha256": "a0ff2332648820630d68284ed414bbbc388154b727f9f71dd30fc46a6c33fe50",
+      "repositoryPath": "public/images/entries/2026-11-30-simon-stalenhag-winter.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Capercaillies_in_a_Winter_Landscape_-_A_I_631_-_Finnish_National_Gallery.jpg",
+      "workRecordUrl": "https://commons.wikimedia.org/wiki/File:Bruno_Liljefors_-_Capercaillies_in_a_Winter_Landscape_-_A_I_631_-_Finnish_National_Gallery.jpg",
+      "institutionalRecordUrl": "https://www.kansallisgalleria.fi/en/object/395546",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Bruno_Liljefors_-_Capercaillies_in_a_Winter_Landscape_-_A_I_631_-_Finnish_National_Gallery.jpg",
+      "identity": "Bruno Liljefors，Capercaillies in a Winter Landscape（Tjädrar i ett vinterlandskap），1899，布面油画，芬兰国家美术馆 A I 631。",
+      "original": {
+        "filename": "winter-original.jpg",
+        "width": 1887,
+        "height": 1058,
+        "bytes": 534951,
+        "sha1": "d3f05cb11ef574d49b3a437a1a80c060280710a3",
+        "sha256": "a0ff2332648820630d68284ed414bbbc388154b727f9f71dd30fc46a6c33fe50"
+      },
+      "visuallyInspected": true,
+      "originalFileUnmodified": true,
+      "rights": "public_domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "布鲁诺·鲁耶福斯，《冬景中的松鸡》，1899，芬兰国家美术馆阿黛浓美术馆，A I 631。馆藏图像经 Wikimedia Commons 获取，CC0。保留 1887 × 1058 原始文件与全幅构图。",
+      "rightsReason": "文件页将原作标为公版、数字复刻标为 CC0，并链接芬兰国家美术馆该馆藏。下载文件 SHA-1 与页面记录一致。",
+      "webProcessing": "保留原始 JPEG，网页完整展示。"
+    }
+  ],
+  "editorialNotes": "延续 Vol.011 三部画册与在乡间环境安置机械的核心问题。由于未取得画册本地托管许可，保留作者及版权经纪方的作品链接。封面是导演作品已核验的真实取景地航拍，拍摄早于该片制作。冬景油画为作者亲自提及的影响来源之一的馆藏实图。没有把实拍或油画冒充斯塔伦海格的数字画。",
+  "categoryDistributionBefore": {
+    "product_design": 5,
+    "fashion_craft": 4,
+    "world_painting": 8,
+    "eastern_art": 4,
+    "digital_art": 1,
+    "architecture": 3,
+    "graphic_design": 6
+  },
+  "categoryDistributionAfter": {
+    "product_design": 5,
+    "fashion_craft": 4,
+    "world_painting": 8,
+    "eastern_art": 4,
+    "digital_art": 2,
+    "architecture": 3,
+    "graphic_design": 6
+  },
+  "newFiles": [
+    "src/data/entries/2026-11-30-simon-stalenhag.json",
+    "public/images/entries/2026-11-30-simon-stalenhag-quarry.jpg",
+    "public/images/entries/2026-11-30-simon-stalenhag-winter.jpg",
+    "docs/evidence/2026-11-30-simon-stalenhag.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-11-30-simon-stalenhag.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "unitTests": 23,
+    "endToEndTests": 26,
+    "visualReview": {
+      "checks": [
+        {
+          "edition": "adult",
+          "width": 390,
+          "actualSizes": {
+            "stenhamra-quarry": [
+              3200,
+              2400
+            ],
+            "liljefors-winter": [
+              1887,
+              1058
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 390,
+          "actualSizes": {
+            "stenhamra-quarry": [
+              3200,
+              2400
+            ],
+            "liljefors-winter": [
+              1887,
+              1058
+            ]
+          }
+        },
+        {
+          "edition": "adult",
+          "width": 1440,
+          "actualSizes": {
+            "stenhamra-quarry": [
+              3200,
+              2400
+            ],
+            "liljefors-winter": [
+              1887,
+              1058
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 1440,
+          "actualSizes": {
+            "stenhamra-quarry": [
+              3200,
+              2400
+            ],
+            "liljefors-winter": [
+              1887,
+              1058
+            ]
+          }
+        }
+      ],
+      "screenshotsActuallyViewed": [
+        "390-adult-print.png",
+        "1440-adult-print.png",
+        "390-adult-photo.png",
+        "1440-adult-photo.png",
+        "390-family-detail.png",
+        "1440-family-detail.png",
+        "390-family-full.png",
+        "1440-family-full.png",
+        "390-family-print.png",
+        "1440-family-print.png"
+      ]
+    }
+  }
+}
