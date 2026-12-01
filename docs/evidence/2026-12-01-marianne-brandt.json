@@ -1,0 +1,241 @@
+{
+  "entryId": "2026-12-01-marianne-brandt",
+  "date": "2026-12-01",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-12-01/brandt",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "12635f95-aba5-46e3-a370-913d8c4b6464",
+    "volume": "033",
+    "capturedAt": "2026-11-11T09:39:25.772Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "handoffReview": "本次直接读取原聊天，Vol.033 消息 ID 与此前持久归档一致，完整原文保存在仓库外。保持源消息所定的布兰特与包豪斯金属器皿主题。源消息中的 MT 49 与 Kandem 仍列馆藏链接。",
+  "taxonomy": {
+    "selected": "fashion_craft",
+    "before": {
+      "product_design": 5,
+      "fashion_craft": 4,
+      "world_painting": 8,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3,
+      "graphic_design": 6
+    },
+    "after": {
+      "product_design": 5,
+      "fashion_craft": 5,
+      "world_painting": 8,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3,
+      "graphic_design": 6
+    }
+  },
+  "sources": [
+    {
+      "title": "Marianne Brandt",
+      "url": "https://bauhauskooperation.de/wissen/das-bauhaus/koepfe/biografien/biografie-detail/person-145",
+      "publisher": "Bauhaus Kooperation",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对 1924 年魏玛包豪斯金属工坊学习、迁往德绍后开展照明试验及 1928–1929 年主持金属工坊。"
+    },
+    {
+      "title": "1924–1929 Bauhaus",
+      "url": "https://mariannebrandt-gesellschaft.de/bauhaus/",
+      "publisher": "Marianne Brandt-Gesellschaft e.V.",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "交叉核对布兰特 1924 年加入包豪斯、早期茶壶 MT 49，以及德绍工坊与照明制造商的合作。"
+    },
+    {
+      "title": "Bauhaus 1919–1933: Workshops for Modernity — Exhibition Checklist",
+      "url": "https://www.moma.org/interactives/exhibitions/2009/bauhaus/assets/pdf/checklist.pdf#page=20",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "第 20 页记录布兰特设计的 1925 年茶炊。该清单所列藏家与本站照片拍摄地点分别记录，未以清单推定照片中器物的馆藏编号或所有权。"
+    },
+    {
+      "title": "Tee-Extraktkännchen MT 49 (HG10256)",
+      "url": "https://objektkatalog.gnm.de/wisski/navigate/32027/view",
+      "publisher": "Germanisches Nationalmuseum",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对 1924 年 MT 49、半球形容器、交叉足托、深滤网及少量手工制作。"
+    },
+    {
+      "title": "Tea Infuser and Strainer",
+      "url": "https://www.metmuseum.org/art/collection/search/491299?high=on",
+      "publisher": "The Metropolitan Museum of Art",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对同类茶浓缩液器具的实际用途与半圆乌木柄。藏品 2000.63a–c 使用银与乌木，该馆图像有明确权利声明，仅作来源链接。"
+    },
+    {
+      "title": "Lampe de bureau Kamdem N° 756",
+      "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cByEk5",
+      "publisher": "Centre Pompidou",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对布兰特与欣·布雷登迪克共同设计的 756 号台灯，以及馆藏记录所列设计和生产资料。"
+    },
+    {
+      "title": "Kandem nr. 756",
+      "url": "https://www.boijmans.nl/collectie/kunstwerken/112456/kandem-nr-756",
+      "publisher": "Museum Boijmans Van Beuningen",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "交叉核对 756 号台灯的两位设计者及 1928 年起的设计记录。"
+    },
+    {
+      "title": "Samovar by Marianne Brandt, 1925, and Tea Glass Holders by Josef Albers — DSC01622",
+      "url": "https://commons.wikimedia.org/wiki/File:Samovar_by_Marianne_Brandt,_1925,_nickel_silver,_ebony,_glass,_and_Tea_glass_holders_by_Josef_Albers,_1925,_chrome-plated_steel_and_ebony_-_Busch-Reisinger_Museum_-_Harvard_University_-_DSC01622.jpg",
+      "publisher": "Daderot / Wikimedia Commons",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对现场照片拍摄于 2019 年 11 月 30 日、布兰特茶炊与旁边两件约瑟夫·阿尔伯斯茶杯托的身份、原图尺寸及摄影者 CC0 声明。"
+    },
+    {
+      "title": "Useful Articles",
+      "url": "https://www.copyright.gov/register/va-useful.html",
+      "publisher": "U.S. Copyright Office",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对实用品的整体结构、机械和实用方面与可分离图像、图案或雕塑表达的权利区别。仅对实拍中可见器物作狭义核对。"
+    }
+  ],
+  "images": [
+    {
+      "filename": "2026-12-01-marianne-brandt-samovar.jpg",
+      "width": 5010,
+      "height": 3421,
+      "object": "玛丽安·布兰特，茶炊，1925。茶炊两侧为约瑟夫·阿尔伯斯设计的玻璃茶杯与杯托。展柜现场照片，哈佛大学布施–赖辛格博物馆。",
+      "identityCheck": "Commons 由拍摄者 Daderot 记录展览地点及器物。MoMA 2009 展品清单独立证实布兰特此类 1925 年茶炊设计，清单中另列藏家名称；未将摄影者的现场记录指定为具备某个馆藏编号或出借来源的个体。与 MT 49 明确分列。",
+      "photographer": "Daderot",
+      "captured": "2019-11-30",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samovar_by_Marianne_Brandt,_1925,_nickel_silver,_ebony,_glass,_and_Tea_glass_holders_by_Josef_Albers,_1925,_chrome-plated_steel_and_ebony_-_Busch-Reisinger_Museum_-_Harvard_University_-_DSC01622.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Samovar_by_Marianne_Brandt,_1925,_nickel_silver,_ebony,_glass,_and_Tea_glass_holders_by_Josef_Albers,_1925,_chrome-plated_steel_and_ebony_-_Busch-Reisinger_Museum_-_Harvard_University_-_DSC01622.jpg",
+      "license": "CC0 1.0（摄影）",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "rightsScope": "CC0 仅适用于 Daderot 所摄照片。茶炊与边上的茶杯托另行核对，其可见内容是容器、握持件、出水件与支撑等实用结构，未见可独立利用的装饰图案或雕刻。器物范围依美国版权局 Useful Articles 说明核对。",
+      "credit": "布兰特《茶炊》，1925 年，旁为约瑟夫·阿尔伯斯设计的茶杯托。Daderot 摄于哈佛大学布施–赖辛格博物馆，2019 年，Wikimedia Commons，CC0 1.0。保留完整原图，封面和亲子局部按页面范围显示。",
+      "sha256": "614d58c7de697ae8ba2b7c46fef9c7abd381148799385fb304fb39b04f2c87e3",
+      "changes": "原始 JPEG 原样保存。详情作品卡和亲子完整图使用全幅。首页卡片和亲子局部按前端显示范围取景，局部仅通过同一原图视窗显示，继续标注原图片来源及许可。",
+      "detail": {
+        "workId": "brandt-samovar",
+        "imageWidth": 5010,
+        "imageHeight": 3421,
+        "x": 1480,
+        "y": 1680,
+        "width": 2050,
+        "height": 1460,
+        "alt": "茶炊下部，短小的出水嘴朝下，透明支脚把壶身托在金属圆环上方。",
+        "caption": "茶炊正面的出水嘴和下方的圆环支架。回看整张照片，可以看到两旁的茶杯与壶身下方留出的高度。"
+      }
+    }
+  ],
+  "linkedOnly": [
+    {
+      "object": "MT 49 茶浓缩液壶",
+      "sourceUrl": "https://objektkatalog.gnm.de/wisski/navigate/32027/view",
+      "reason": "保留馆藏身份和观看入口。Met 所藏版本的官网图标注 ARS。海德堡大学图书馆的 1925 年出版物高清扫描在 IIIF 与 DataCite 元数据中均标为 VG WORT 代管，未用作本地图片。"
+    },
+    {
+      "object": "Kandem 756 号台灯",
+      "sourceUrl": "https://www.centrepompidou.fr/en/ressources/oeuvre/cByEk5",
+      "reason": "用于核对设计者和型号，未取得馆藏照片再利用许可。"
+    }
+  ],
+  "newFiles": [
+    "src/data/entries/2026-12-01-marianne-brandt.json",
+    "public/images/entries/2026-12-01-marianne-brandt-samovar.jpg",
+    "docs/evidence/2026-12-01-marianne-brandt.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-12-01-marianne-brandt.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "unitTests": 23,
+    "endToEndTests": 26,
+    "visualReview": {
+      "checks": [
+        {
+          "edition": "adult",
+          "width": 390,
+          "actualSizes": {
+            "brandt-samovar": [
+              5010,
+              3421
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 390,
+          "actualSizes": {
+            "brandt-samovar": [
+              5010,
+              3421
+            ]
+          }
+        },
+        {
+          "edition": "adult",
+          "width": 1440,
+          "actualSizes": {
+            "brandt-samovar": [
+              5010,
+              3421
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 1440,
+          "actualSizes": {
+            "brandt-samovar": [
+              5010,
+              3421
+            ]
+          }
+        }
+      ],
+      "screenshotsActuallyViewed": [
+        "390-adult-photo.png",
+        "1440-adult-photo.png",
+        "390-family-detail.png",
+        "1440-family-detail.png",
+        "390-family-full.png",
+        "1440-family-full.png"
+      ]
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-01-marianne-brandt",
+  "date": "2026-12-01",
+  "status": "published",
+  "title": "玛丽安·布兰特｜把金属器皿设计成几何雕塑",
+  "subtitle": "从包豪斯茶炊、MT 49 到 Kandem 台灯，看几何形体怎样解释器物的用途。",
+  "topicType": "artist",
+  "category": "fashion_craft",
+  "period": "1920年代",
+  "regions": [
+    "德国"
+  ],
+  "tags": [
+    "包豪斯",
+    "金属工艺",
+    "几何造型",
+    "茶具",
+    "工业设计",
+    "灯具"
+  ],
+  "summary": "布兰特用圆柱、半球、圆环和直线组织壶身、把手和支撑结构。通过一张 1925 年茶炊的展陈实拍，可以看见材料、光线和接水动作怎样共同决定器皿的外观。",
+  "style_summary": "玛丽安·布兰特｜把金属器皿设计成几何雕塑-圆柱与半球体块，细脚和环形底座，深色握持件，金属曲面高光，开敞的接水空间",
+  "children": {
+    "ageRange": "5-7",
+    "title": "布兰特的金属茶炊，怎样给杯子留位置？",
+    "summary": "一起看玛丽安·布兰特设计的一件金属器皿，看看圆形、直线和空出来的地方怎样一起帮人接水。",
+    "looking": "先看整张展柜照片。中间的大器皿是布兰特的茶炊，两边的杯托是另一位设计师约瑟夫·阿尔伯斯做的。先看大茶炊的外形，再看看它和小杯子的高矮。",
+    "featuredWorkIds": [
+      "brandt-samovar"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "认识一件可以接水的器皿",
+          "paragraphs": [
+            "玛丽安·布兰特在包豪斯的金属工坊里学习和工作。工坊是人们动手做东西的地方。她做过茶具，也设计过灯。这张照片里，大大的金属器皿叫茶炊，用它可以给杯子添热水。",
+            "从整张照片看，壶身像一只立起来的大罐子，圆圆的盖上有一小截黑色把手。左右两边各伸出一只弯把手，像一对从罐子上弯出来的耳朵。金属壶身上还有几道亮线，那是光照在会反光的表面上。"
+          ]
+        },
+        {
+          "title": "看清小嘴和透明的脚",
+          "detail": {
+            "workId": "brandt-samovar",
+            "imageWidth": 5010,
+            "imageHeight": 3421,
+            "x": 1480,
+            "y": 1680,
+            "width": 2050,
+            "height": 1460,
+            "alt": "茶炊下部，短小的出水嘴朝下，透明支脚把壶身托在金属圆环上方。",
+            "caption": "茶炊正面的出水嘴和下方的圆环支架。回看整张照片，可以看到两旁的茶杯与壶身下方留出的高度。"
+          },
+          "paragraphs": [
+            "放大看壶的下半部。中间的小嘴朝下，水会从这里落下去。小嘴旁边伸出一截黑色的小柄，手转动它，就能让水流出来。几根直直的脚撑起壶身，下面接着一只贴近桌面的圆环。",
+            "再回看整张照片。小杯子放在两旁，我们能看见它们有多高。想象把其中一只移到小嘴下方，壶身底下就有地方让它接水。把壶托起来的脚和小嘴下的空当，都是这个设计的一部分。"
+          ]
+        },
+        {
+          "title": "回家也能看见这样的设计",
+          "paragraphs": [
+            "大圆罐、小圆盖和底下的圆环一层层排开。隔着透明的脚，还能看到茶炊后面的灰色背景。下一次看家里的水壶或饮水机，可以看看倒水的地方留了多大空间，杯子放进去时是什么样子。"
+          ]
+        }
+      ],
+      "reflection": "从大圆罐一路看到下面的小水嘴，这件茶炊让你有什么感觉？可以用一句话，也可以用手比出你最想记住的形状。"
+    },
+    "takeaway": "形状能让器物看起来有意思，也能帮我们看懂它怎样使用。",
+    "parentNote": "先让孩子看完整实拍，再把画面停在放大图。回看整图时，用手指指出出水口到桌面的距离即可。照片中两侧杯托由阿尔伯斯设计，合照只记录展柜中的陈列。"
+  },
+  "visualFeatures": [
+    {
+      "key": "form",
+      "label": "圆柱与半球",
+      "description": "茶炊以竖直圆柱容纳水，MT 49 以压低的半球容纳茶浓缩液。把两件器物的轮廓并读，可以看到同样简洁的几何起点如何适应不同容量和使用姿势。"
+    },
+    {
+      "key": "composition",
+      "label": "轴线和部件",
+      "description": "茶炊的盖钮、壶身和出水嘴接近同一条竖轴，两侧的弯把手把轮廓拉宽。MT 49 的侧向壶嘴和相对高起的乌木柄，则将注意力转向提壶和倾倒的动作。"
+    },
+    {
+      "key": "space",
+      "label": "壶身下方留空",
+      "description": "从出水口朝下看，支脚和圆环组成开放式底座。壶身的体量集中在上方，下方保留操作空间，同时让视线穿过底部。"
+    },
+    {
+      "key": "material",
+      "label": "亮面、深色和透明件",
+      "description": "茶炊的金属外壳映出亮线和暗影，盖钮及出水嘴的小柄以深色勾出轮廓，透明脚让底部显得通透。看高光的位置可以理解壶身何处转弯。"
+    },
+    {
+      "key": "lighting",
+      "label": "让光揭示曲面",
+      "description": "实物照里竖向高光沿圆柱表面伸展，靠近壶盖处转为短而柔和的横向亮部。观察不同位置的反光，比从照片读出固定的金属颜色更可靠。"
+    }
+  ],
+  "context": "1924 年，玛丽安·布兰特在魏玛包豪斯开始学习，并进入由拉斯洛·莫霍利-纳吉指导的金属工坊。MT 49 茶浓缩液壶属于她的早期设计。它用深滤网和小壶身制备浓茶，饮用时可再加热水。德国国家博物馆记录了少量手工制作的历史。工坊迁往德绍后，布兰特参与灯具试验，并在 1928 至 1929 年间主持金属工坊。她和欣·布雷登迪克合作的 Kandem 台灯为观察工坊设计如何进入工业生产提供了另一条线索。",
+  "people": [
+    {
+      "name": "玛丽安·布兰特 Marianne Brandt",
+      "role": "包豪斯金属工坊设计师，设计茶炊与 MT 49，并参与 Kandem 灯具设计。"
+    },
+    {
+      "name": "欣·布雷登迪克 Hin Bredendieck",
+      "role": "与布兰特合作设计 Kandem 台灯。"
+    },
+    {
+      "name": "约瑟夫·阿尔伯斯 Josef Albers",
+      "role": "展陈照片中两只茶杯托的设计者。"
+    }
+  ],
+  "works": [
+    {
+      "id": "brandt-samovar",
+      "title": "《茶炊》与展柜中的茶杯托",
+      "creator": "茶炊：玛丽安·布兰特。茶杯托：约瑟夫·阿尔伯斯",
+      "year": "1925（器物年代）",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samovar_by_Marianne_Brandt,_1925,_nickel_silver,_ebony,_glass,_and_Tea_glass_holders_by_Josef_Albers,_1925,_chrome-plated_steel_and_ebony_-_Busch-Reisinger_Museum_-_Harvard_University_-_DSC01622.jpg",
+      "image": {
+        "src": "/images/entries/2026-12-01-marianne-brandt-samovar.jpg",
+        "alt": "展柜里，一个圆柱形金属茶炊立在透明支脚和圆环底座上，正面有出水嘴，两侧各有一个玻璃茶杯。",
+        "credit": "布兰特《茶炊》，1925 年，旁为约瑟夫·阿尔伯斯设计的茶杯托。Daderot 摄于哈佛大学布施–赖辛格博物馆，2019 年，Wikimedia Commons，CC0 1.0。保留完整原图，封面和亲子局部按页面范围显示。",
+        "rights": "public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samovar_by_Marianne_Brandt,_1925,_nickel_silver,_ebony,_glass,_and_Tea_glass_holders_by_Josef_Albers,_1925,_chrome-plated_steel_and_ebony_-_Busch-Reisinger_Museum_-_Harvard_University_-_DSC01622.jpg",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "permissionNote": "CC0 仅适用于 Daderot 所摄照片。茶炊与边上的茶杯托另行核对，其可见内容是容器、握持件、出水件与支撑等实用结构，未见可独立利用的装饰图案或雕刻。器物范围依美国版权局 Useful Articles 说明核对。"
+      }
+    },
+    {
+      "id": "mt-49-infuser",
+      "title": "MT 49 茶浓缩液壶（德国国家博物馆 HG10256）",
+      "creator": "玛丽安·布兰特",
+      "year": "1924",
+      "sourceUrl": "https://objektkatalog.gnm.de/wisski/navigate/32027/view",
+      "image": null
+    },
+    {
+      "id": "kandem-756",
+      "title": "Kandem 756 号台灯",
+      "creator": "玛丽安·布兰特、欣·布雷登迪克",
+      "year": "1928（设计）",
+      "sourceUrl": "https://www.centrepompidou.fr/en/ressources/oeuvre/cByEk5",
+      "image": null
+    }
+  ],
+  "comparison": {
+    "target": "茶炊与 MT 49 的出水方式",
+    "description": "茶炊让大容器立在桌面上，把短出水嘴放在前下方。MT 49 则让使用者握住高起的柄，倾斜小壶倒出浓茶。相近的圆弧、深色握持部件和金属表面分别服务于两套动作。"
+  },
+  "applications": [
+    "产品设计：画容器侧视图时，同时画出手掌、杯口和落水线。先确认手指有位置、接水容器能进入，再调整轮廓比例。",
+    "产品摄影：在金属器皿侧面放一块窄白反光板，让高光沿曲面延伸，同时用有间隔的暗部保留壶身和把手的边界。",
+    "器物系列：保留可辨认的深色把手或圆形盖，同时根据容量、倾倒方式和桌面空间改变容器高度与底座。"
+  ],
+  "experiment": "为同一个杯子画三种桌上添水器方案，每种只用圆柱、环、直线和一个弧形握持件。先在侧视图上标出杯口高度与出水方向，再比较不同底部开口能否容纳杯子、擦拭是否方便、把手是否好握。",
+  "nextTopics": [
+    "瓦根费尔德的包豪斯台灯",
+    "金属反射如何揭示曲面",
+    "从工坊样件到工业生产"
+  ],
+  "relatedIds": [
+    "2026-10-06-bauhaus",
+    "2026-10-03-rams"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-12-01-marianne-brandt-samovar.jpg",
+    "alt": "展柜里，一个圆柱形金属茶炊立在透明支脚和圆环底座上，正面有出水嘴，两侧各有一个玻璃茶杯。",
+    "credit": "布兰特《茶炊》，1925 年，旁为约瑟夫·阿尔伯斯设计的茶杯托。Daderot 摄于哈佛大学布施–赖辛格博物馆，2019 年，Wikimedia Commons，CC0 1.0。保留完整原图，封面和亲子局部按页面范围显示。",
+    "rights": "public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samovar_by_Marianne_Brandt,_1925,_nickel_silver,_ebony,_glass,_and_Tea_glass_holders_by_Josef_Albers,_1925,_chrome-plated_steel_and_ebony_-_Busch-Reisinger_Museum_-_Harvard_University_-_DSC01622.jpg",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "permissionNote": "CC0 仅适用于 Daderot 所摄照片。茶炊与边上的茶杯托另行核对，其可见内容是容器、握持件、出水件与支撑等实用结构，未见可独立利用的装饰图案或雕刻。器物范围依美国版权局 Useful Articles 说明核对。"
+  },
+  "sources": [
+    {
+      "title": "Marianne Brandt",
+      "url": "https://bauhauskooperation.de/wissen/das-bauhaus/koepfe/biografien/biografie-detail/person-145",
+      "publisher": "Bauhaus Kooperation",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对 1924 年魏玛包豪斯金属工坊学习、迁往德绍后开展照明试验及 1928–1929 年主持金属工坊。"
+    },
+    {
+      "title": "1924–1929 Bauhaus",
+      "url": "https://mariannebrandt-gesellschaft.de/bauhaus/",
+      "publisher": "Marianne Brandt-Gesellschaft e.V.",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "交叉核对布兰特 1924 年加入包豪斯、早期茶壶 MT 49，以及德绍工坊与照明制造商的合作。"
+    },
+    {
+      "title": "Bauhaus 1919–1933: Workshops for Modernity — Exhibition Checklist",
+      "url": "https://www.moma.org/interactives/exhibitions/2009/bauhaus/assets/pdf/checklist.pdf#page=20",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "第 20 页记录布兰特设计的 1925 年茶炊。该清单所列藏家与本站照片拍摄地点分别记录，未以清单推定照片中器物的馆藏编号或所有权。"
+    },
+    {
+      "title": "Tee-Extraktkännchen MT 49 (HG10256)",
+      "url": "https://objektkatalog.gnm.de/wisski/navigate/32027/view",
+      "publisher": "Germanisches Nationalmuseum",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对 1924 年 MT 49、半球形容器、交叉足托、深滤网及少量手工制作。"
+    },
+    {
+      "title": "Tea Infuser and Strainer",
+      "url": "https://www.metmuseum.org/art/collection/search/491299?high=on",
+      "publisher": "The Metropolitan Museum of Art",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对同类茶浓缩液器具的实际用途与半圆乌木柄。藏品 2000.63a–c 使用银与乌木，该馆图像有明确权利声明，仅作来源链接。"
+    },
+    {
+      "title": "Lampe de bureau Kamdem N° 756",
+      "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cByEk5",
+      "publisher": "Centre Pompidou",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对布兰特与欣·布雷登迪克共同设计的 756 号台灯，以及馆藏记录所列设计和生产资料。"
+    },
+    {
+      "title": "Kandem nr. 756",
+      "url": "https://www.boijmans.nl/collectie/kunstwerken/112456/kandem-nr-756",
+      "publisher": "Museum Boijmans Van Beuningen",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "交叉核对 756 号台灯的两位设计者及 1928 年起的设计记录。"
+    },
+    {
+      "title": "Samovar by Marianne Brandt, 1925, and Tea Glass Holders by Josef Albers — DSC01622",
+      "url": "https://commons.wikimedia.org/wiki/File:Samovar_by_Marianne_Brandt,_1925,_nickel_silver,_ebony,_glass,_and_Tea_glass_holders_by_Josef_Albers,_1925,_chrome-plated_steel_and_ebony_-_Busch-Reisinger_Museum_-_Harvard_University_-_DSC01622.jpg",
+      "publisher": "Daderot / Wikimedia Commons",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对现场照片拍摄于 2019 年 11 月 30 日、布兰特茶炊与旁边两件约瑟夫·阿尔伯斯茶杯托的身份、原图尺寸及摄影者 CC0 声明。"
+    },
+    {
+      "title": "Useful Articles",
+      "url": "https://www.copyright.gov/register/va-useful.html",
+      "publisher": "U.S. Copyright Office",
+      "verifiedAt": "2026-12-01",
+      "verificationNote": "核对实用品的整体结构、机械和实用方面与可分离图像、图案或雕塑表达的权利区别。仅对实拍中可见器物作狭义核对。"
+    }
+  ],
+  "updatedAt": "2026-12-01T04:40:01+00:00"
+}
