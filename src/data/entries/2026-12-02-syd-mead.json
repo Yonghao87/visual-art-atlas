@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-02-syd-mead",
+  "date": "2026-12-02",
+  "status": "published",
+  "title": "西德·米德｜如何把尚未存在的未来，画得像真实世界？",
+  "subtitle": "从纽约双塔和鹞式飞机，看《银翼杀手》的设计如何把现实尺度带进想象。",
+  "topicType": "artist",
+  "category": "product_design",
+  "period": "20 世纪后半叶至 21 世纪初",
+  "regions": [
+    "美国"
+  ],
+  "tags": [
+    "概念设计",
+    "电影美术",
+    "工业设计",
+    "城市景观",
+    "空间尺度",
+    "水粉"
+  ],
+  "summary": "西德·米德把熟悉的街道、交通工具和使用动作带入未来设定，再改变建筑高度、交通层次与物件用途。两张真实参照照片展示了他自述的两条线索：纽约的建筑尺度和鹞式飞机的悬停能力。",
+  "style_summary": "西德·米德｜如何把尚未存在的未来，画得像真实世界？-低视点与高楼，密集立面竖线，分层交通空间，流线车身，硬边与精确高光",
+  "children": {
+    "ageRange": "5-7",
+    "title": "跟西德·米德看高楼，想象一座未来城市",
+    "summary": "用真实高楼和飞行研究照片，看看西德·米德怎样从身边的事物出发，给电影想象车辆和街道。",
+    "looking": "先看两张完整照片。第一张是旧纽约的双塔，拍照的人站得低，镜头向上。第二张拍到一架飞机停在离地不远的空中，背景里有跑道和机库。",
+    "featuredWorkIds": [
+      "korab-twin-towers",
+      "nasa-harrier"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "电影里的世界也需要设计",
+          "paragraphs": [
+            "西德·米德先做过汽车设计，后来为电影画车和街道。电影还没拍的时候，这类画能让人先看到将来的画面。它叫概念图。",
+            "米德说，他想象电影里的高楼时，参考过纽约老世贸中心的双塔和纽约街道的比例。第一张是那两栋真实大楼的老照片。画面下方压着深色的屋顶，两座楼却一直伸到蓝天里。"
+          ]
+        },
+        {
+          "title": "小屋顶让高楼显得更高",
+          "detail": {
+            "workId": "korab-twin-towers",
+            "imageWidth": 1860,
+            "imageHeight": 2781,
+            "x": 360,
+            "y": 1820,
+            "width": 1500,
+            "height": 940,
+            "alt": "小教堂的深蓝屋顶和钟楼剪影叠在两栋银灰色高楼的细竖线前。",
+            "caption": "从同一张老照片放大教堂屋顶和楼墙。两栋高楼之间还留着一条蓝色天空。"
+          },
+          "paragraphs": [
+            "放大看，小教堂的钟楼有一个能透光的开口，后面却是排得很密的银灰竖线。楼墙的竖线很长，把眼睛往上带。两座楼之间那一道蓝色，是从楼缝里看见的天。",
+            "回到整张照片，小教堂只占画面下边一点。我们见过差不多大的房子，就能用它来感受大楼有多高。米德构思未来城市时，也把真实街道和高楼的尺度作为起点，再把楼往上拉高。"
+          ]
+        },
+        {
+          "title": "用跑道看懂飞机悬在空中",
+          "paragraphs": [
+            "米德还用一种能在空中停住的鹞式飞机，来解释他想象中的飞行车。第二张照片拍的是后来用于研究的同系列飞机。它的轮子放下来了，轮子和跑道之间还有一段空。看见这段空，你就能感到飞机没有挨着地。",
+            "平常在街上，也可以站在安全的地方，抬头看招牌、窗户和楼顶怎样一层一层叠起来。熟悉的街道也能给想象提供一个起点。"
+          ]
+        }
+      ],
+      "reflection": "看着小屋顶和大楼，你觉得照片里的城市给你什么感觉？可以说一个词，也可以做一个你想用来表示这种感觉的动作。"
+    },
+    "takeaway": "画想象中的城市时，真实的房子、路面和身边的人，都能帮我们看懂哪里高、哪里近。",
+    "parentNote": "两张图是按米德访谈选取的实景与飞行参照。一起看图就足够。可以请孩子先用眼睛沿楼墙往上走，再回到小屋顶，听听孩子说出的感受。"
+  },
+  "visualFeatures": [
+    {
+      "key": "composition",
+      "label": "低视点与尺度参照",
+      "description": "科拉布从低处拍摄双塔，教堂的低矮轮廓让塔身的连续竖线显得更长。米德说，他在电影城市构想里拉高了纽约街道与双塔所代表的竖向尺度。"
+    },
+    {
+      "key": "space",
+      "label": "街道上方的层次",
+      "description": "先读地面、人行尺度与建筑底部，再把视线移向穿过建筑之间的交通空间。米德还为既有片场建筑画过立面设定，让近处的街道和远处的高层可以读成同一座城。"
+    },
+    {
+      "key": "form",
+      "label": "以用途解释轮廓",
+      "description": "米德回忆，Spinner 前部的分开造型与驾驶者向下观察落点的需要有关。鹞式照片说明观众为何能用熟悉的飞行姿态理解一辆在空中停留的虚构车辆。"
+    },
+    {
+      "key": "lighting",
+      "label": "用高光交代曲面",
+      "description": "在学院电影博物馆所示水粉概念图中，持续的亮边和被遮挡的暗部帮助物体从复杂环境中分离。对照原图观察高光连续处，以及轮廓转折处如何变暗。"
+    },
+    {
+      "key": "other",
+      "label": "给物件安排使用场景",
+      "description": "在《Running of the Six DЯGXX》里，赛道和观众席帮助读者判断机械犬的体量。《Future Pebble Beach》则用相连的画面组织多个交通场景。"
+    }
+  ],
+  "context": "米德受训于 Art Center，1959 年进入福特先进设计部门，后来为企业绘制概念插画并进入电影制作。《银翼杀手》于 1982 年上映。米德设计了 Spinner 等电影载具，也为未来街面的形态绘制草图。他在两次采访里解释过鹞式飞机与虚构飞行车的关系，并回忆过老世贸中心双塔怎样帮助他设想更高的纽约式楼体。档案保留他的作品来源，两张实照提供可以直接观察的现实参照。",
+  "people": [
+    {
+      "name": "西德·米德 Syd Mead",
+      "role": "工业设计师与插画家，为《银翼杀手》绘制载具和街景设定。"
+    },
+    {
+      "name": "巴尔塔扎尔·科拉布 Balthazar Korab",
+      "role": "建筑摄影师，拍摄本篇收录的 1976 年双塔实景。"
+    },
+    {
+      "name": "汤姆·特劳尔 Tom Trower",
+      "role": "NASA 飞行研究照片的摄影师。"
+    }
+  ],
+  "works": [
+    {
+      "id": "korab-twin-towers",
+      "title": "纽约老世贸中心双塔与旧圣尼古拉斯教堂实拍",
+      "creator": "巴尔塔扎尔·科拉布",
+      "year": "1976",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Trade_Center,_New_York._Exterior._View_from_below_with_St._Nicholas_Greek_Orthodox_Church_in_foreground_-_LCCN2021636614.jpg",
+      "image": {
+        "src": "/images/entries/2026-12-02-syd-mead-twin-towers.jpg",
+        "alt": "从低处仰望纽约老世贸中心双塔，银灰楼面布满细长竖线，前景是小教堂的深色剪影。",
+        "credit": "巴尔塔扎尔·科拉布 Balthazar Korab 摄，1976 年。美国国会图书馆印刷与摄影部科拉布档案 LC-DIG-ppmsca-71334。使用馆藏全幅缩放，页面卡片和亲子局部按展示范围取景。",
+        "rights": "public_domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Trade_Center,_New_York._Exterior._View_from_below_with_St._Nicholas_Greek_Orthodox_Church_in_foreground_-_LCCN2021636614.jpg",
+        "licenseUrl": "https://wwws.loc.gov/rr/print/res/598_kora.html",
+        "permissionNote": "国会图书馆单件记录无已知出版限制，科拉布档案权利页说明作者所摄照片的限制在 2013 年结束。照片保留 1976 年实景建筑及尺度关系。"
+      }
+    },
+    {
+      "id": "nasa-harrier",
+      "title": "NASA 704 鹞式研究机悬停实拍",
+      "creator": "Tom Trower / NASA Ames Research Center",
+      "year": "1990",
+      "sourceUrl": "https://images-assets.nasa.gov/image/ARC-1990-AC90-0686-2/metadata.json",
+      "image": {
+        "src": "/images/entries/2026-12-02-syd-mead-harrier.jpg",
+        "alt": "从正面看一架悬停在跑道上方的白色研究飞机，起落架垂在机身下，后方有机库和低山。",
+        "credit": "Tom Trower 摄，NASA 艾姆斯研究中心，1990 年 11 月 5 日，ARC-1990-AC90-0686-2。保留档案 JPEG 全幅，按 NASA 教育与信息用途条款署名展示。",
+        "rights": "permission_granted",
+        "sourceUrl": "https://images-assets.nasa.gov/image/ARC-1990-AC90-0686-2/metadata.json",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "permissionNote": "NASA 官方照片，档案明确标为 Tom Trower，未标第三方版权。NASA 媒体规则明确允许署名用于教育及信息网页。机体作为真实航空实物出现，照片按原画幅展示。"
+      }
+    },
+    {
+      "id": "blade-runner-spinner",
+      "title": "《银翼杀手》Spinner 飞行车概念图",
+      "creator": "西德·米德",
+      "year": "1981（概念图，影片 1982）",
+      "sourceUrl": "https://www.cardesignnews.com/designers/qa-with-cdn-lifetime-achievement-award-winner-syd-mead/431141",
+      "image": null
+    },
+    {
+      "id": "running-six",
+      "title": "《Running of the Six DЯGXX》",
+      "creator": "西德·米德",
+      "year": "1987（石版版本）",
+      "sourceUrl": "https://shop.sydmead.com/products/running-of-the-six-d%D1%8Fgxx-vintage-print",
+      "image": null
+    },
+    {
+      "id": "future-pebble",
+      "title": "《Future Pebble Beach》",
+      "creator": "西德·米德",
+      "year": "2000（三联画），2018（合为全景）",
+      "sourceUrl": "https://shop.sydmead.com/products/future-pebble-beach-panoramic-print-unframed",
+      "image": null
+    }
+  ],
+  "comparison": {
+    "target": "真实参照与概念草图的关系",
+    "description": "建筑参照提供尺度，飞行参照提供离地的姿态。米德在草图里进一步决定楼体、地面和车辆相互之间的距离和位置，使观众能从熟悉的线索推想新环境。"
+  },
+  "applications": [
+    "电影场景：从真实城市截取一个视点，保留贴近地面的窗、门或车辆尺度，再重新分配楼体高度。",
+    "交通概念：先明确乘客怎样上车、驾驶者从哪里看出去，再找一件真实工具核对姿势和比例。",
+    "产品叙事：在同一张场景图里加入使用者、地面和另一个可比较的物件，让产品大小和用途在画面里有依据。"
+  ],
+  "experiment": "画一辆未来接驳车，先选身边的一种交通工具和一张真实街景作参照。画一张车的侧视小图，再把它放到同一个街角。用门和行人保持地面尺度，只调整车辆与楼层之间的距离，比较画面是否仍然读得懂。",
+  "nextTopics": [
+    "罗恩·科布的电影工业设计",
+    "低视点如何改变城市尺度",
+    "从实景参考到概念水粉"
+  ],
+  "relatedIds": [
+    "2026-11-30-simon-stalenhag",
+    "2026-11-12-precisionism",
+    "2026-11-29-saul-leiter"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-12-02-syd-mead-twin-towers.jpg",
+    "alt": "从低处仰望纽约老世贸中心双塔，银灰楼面布满细长竖线，前景是小教堂的深色剪影。",
+    "credit": "巴尔塔扎尔·科拉布 Balthazar Korab 摄，1976 年。美国国会图书馆印刷与摄影部科拉布档案 LC-DIG-ppmsca-71334。使用馆藏全幅缩放，页面卡片和亲子局部按展示范围取景。",
+    "rights": "public_domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Trade_Center,_New_York._Exterior._View_from_below_with_St._Nicholas_Greek_Orthodox_Church_in_foreground_-_LCCN2021636614.jpg",
+    "licenseUrl": "https://wwws.loc.gov/rr/print/res/598_kora.html",
+    "permissionNote": "国会图书馆单件记录无已知出版限制，科拉布档案权利页说明作者所摄照片的限制在 2013 年结束。照片保留 1976 年实景建筑及尺度关系。"
+  },
+  "sources": [
+    {
+      "title": "BladeZone's Interview with Syd Mead, Futurist for Blade Runner",
+      "url": "https://media.bladezone.com/contents/film/interviews/syd-mead/interview.html",
+      "publisher": "BladeZone",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对米德自述以老世贸中心双塔及纽约街道比例作为未来城市参照、拉大建筑竖向尺度，并以鹞式飞机比照 Spinner 的飞行构想。"
+    },
+    {
+      "title": "Syd Mead with Shawn Mortensen",
+      "url": "https://www.indexmagazine.com/interviews-syd-mead",
+      "publisher": "Index Magazine",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "独立采访交叉核对米德为《银翼杀手》绘制街景设定、改造片场既有立面及以鹞式飞机解释 Spinner 的飞行概念。"
+    },
+    {
+      "title": "Q&A with CDN Lifetime Achievement Award winner, Syd Mead",
+      "url": "https://www.cardesignnews.com/designers/qa-with-cdn-lifetime-achievement-award-winner-syd-mead/431141",
+      "publisher": "Car Design News",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对米德受训于 Art Center、1959 年加入福特及自行描述的 Spinner 设计任务。采访中将该张 Spinner 概念画标为 1981 年，并列后续电影上映年 1982。"
+    },
+    {
+      "title": "Cyberpunk: Envisioning Possible Futures Through Cinema",
+      "url": "https://www.academymuseum.org/exhibitions/cyberpunk",
+      "publisher": "Academy Museum of Motion Pictures",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对《银翼杀手》为 1982 年电影，展览记录展示米德线稿和水粉概念画。"
+    },
+    {
+      "title": "Syd Mead's Running of the Six DЯGXX 1987 Vintage lithograph",
+      "url": "https://shop.sydmead.com/products/running-of-the-six-d%D1%8Fgxx-vintage-print",
+      "publisher": "The Official Syd Mead Store",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对 1987 年石版版本，以及它与 1983 年活动海报在色调、底材和叠印文字上的区别。"
+    },
+    {
+      "title": "Future Pebble Beach Panoramic Print by Syd Mead",
+      "url": "https://shop.sydmead.com/products/future-pebble-beach-panoramic-print-unframed",
+      "publisher": "The Official Syd Mead Store",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对艺术家自述 2000 年获邀创作三联画，以及官方对 2018 年将其连成全景的版本说明。"
+    },
+    {
+      "title": "World Trade Center, New York, New York. Exterior. View from below with St. Nicholas Greek Orthodox Church in foreground",
+      "url": "https://www.loc.gov/item/2021636614/",
+      "publisher": "Library of Congress",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对 1976 年的照片、巴尔塔扎尔·科拉布、前景旧圣尼古拉斯希腊正教会教堂及数字档号 LC-DIG-ppmsca-71334。"
+    },
+    {
+      "title": "File: World Trade Center, New York. Exterior. View from below with St. Nicholas Greek Orthodox Church in foreground — LCCN2021636614",
+      "url": "https://commons.wikimedia.org/wiki/File:World_Trade_Center,_New_York._Exterior._View_from_below_with_St._Nicholas_Greek_Orthodox_Church_in_foreground_-_LCCN2021636614.jpg",
+      "publisher": "Wikimedia Commons / Library of Congress",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对原图来自同一国会图书馆档号，文件为 3248 × 4856 JPEG。该图作为米德所述建筑的同期实景研究图。"
+    },
+    {
+      "title": "Balthazar Korab Collection — Rights and Restrictions Information",
+      "url": "https://wwws.loc.gov/rr/print/res/598_kora.html",
+      "publisher": "Library of Congress",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对馆方称科拉布所摄照片的限制已于 2013 年解除。该张由科拉布本人拍摄，单件记录明确无已知出版限制。"
+    },
+    {
+      "title": "What Does Copyright Protect?",
+      "url": "https://copyright.gov/help/faq/faq-protect.html",
+      "publisher": "U.S. Copyright Office",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "单独核对美国 1990 年 12 月 1 日以前完工建筑的建筑设计保护范围。选用照片主体为 1976 年已建成实体，未使用建筑图纸或独立雕塑。"
+    },
+    {
+      "title": "ARC-1990-AC90-0686-2 — NASA image metadata",
+      "url": "https://images-assets.nasa.gov/image/ARC-1990-AC90-0686-2/metadata.json",
+      "publisher": "NASA Ames Research Center",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "NASA 原档标注 Tom Trower 摄于 1990 年 11 月 5 日，机型 YAV-8B，NASA 704，状态为试验悬停。作为同系列后来实拍对照。"
+    },
+    {
+      "title": "Flight Research at Ames: 57 Years of Development and Validation of Aeronautical Technology",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/04/nasa-sp1998-3300-flightrschatames.pdf",
+      "publisher": "NASA",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对 NASA SP-1998-3300 图 125 为同一悬停照片及 NASA 704 研究机身份。"
+    },
+    {
+      "title": "NASA Images and Media Usage Guidelines",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "publisher": "NASA",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对来源署名后可用于教育或信息网页的条件。图片仅置于作品研究与亲子理解，不当作宣传标识。"
+    }
+  ],
+  "updatedAt": "2026-12-02T04:48:17+00:00"
+}

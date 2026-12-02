@@ -1,0 +1,316 @@
+{
+  "entryId": "2026-12-02-syd-mead",
+  "date": "2026-12-02",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-12-02/syd-mead",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "2179a05e-ff60-448a-915f-f2e34086e47d",
+    "volume": "026",
+    "capturedAt": "2026-11-11T09:39:25.772Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "handoffReview": "本次固定源聊天可读，但没有更新期号。Vol.026 使用此前保存的可核验完整原文。原作保留来源链接，实图从作者亲自谈到的两类现实参照独立核验。",
+  "taxonomy": {
+    "selected": "product_design",
+    "before": {
+      "product_design": 5,
+      "fashion_craft": 5,
+      "world_painting": 8,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3,
+      "graphic_design": 6
+    },
+    "after": {
+      "product_design": 6,
+      "fashion_craft": 5,
+      "world_painting": 8,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3,
+      "graphic_design": 6
+    }
+  },
+  "sources": [
+    {
+      "title": "BladeZone's Interview with Syd Mead, Futurist for Blade Runner",
+      "url": "https://media.bladezone.com/contents/film/interviews/syd-mead/interview.html",
+      "publisher": "BladeZone",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对米德自述以老世贸中心双塔及纽约街道比例作为未来城市参照、拉大建筑竖向尺度，并以鹞式飞机比照 Spinner 的飞行构想。"
+    },
+    {
+      "title": "Syd Mead with Shawn Mortensen",
+      "url": "https://www.indexmagazine.com/interviews-syd-mead",
+      "publisher": "Index Magazine",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "独立采访交叉核对米德为《银翼杀手》绘制街景设定、改造片场既有立面及以鹞式飞机解释 Spinner 的飞行概念。"
+    },
+    {
+      "title": "Q&A with CDN Lifetime Achievement Award winner, Syd Mead",
+      "url": "https://www.cardesignnews.com/designers/qa-with-cdn-lifetime-achievement-award-winner-syd-mead/431141",
+      "publisher": "Car Design News",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对米德受训于 Art Center、1959 年加入福特及自行描述的 Spinner 设计任务。采访中将该张 Spinner 概念画标为 1981 年，并列后续电影上映年 1982。"
+    },
+    {
+      "title": "Cyberpunk: Envisioning Possible Futures Through Cinema",
+      "url": "https://www.academymuseum.org/exhibitions/cyberpunk",
+      "publisher": "Academy Museum of Motion Pictures",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对《银翼杀手》为 1982 年电影，展览记录展示米德线稿和水粉概念画。"
+    },
+    {
+      "title": "Syd Mead's Running of the Six DЯGXX 1987 Vintage lithograph",
+      "url": "https://shop.sydmead.com/products/running-of-the-six-d%D1%8Fgxx-vintage-print",
+      "publisher": "The Official Syd Mead Store",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对 1987 年石版版本，以及它与 1983 年活动海报在色调、底材和叠印文字上的区别。"
+    },
+    {
+      "title": "Future Pebble Beach Panoramic Print by Syd Mead",
+      "url": "https://shop.sydmead.com/products/future-pebble-beach-panoramic-print-unframed",
+      "publisher": "The Official Syd Mead Store",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对艺术家自述 2000 年获邀创作三联画，以及官方对 2018 年将其连成全景的版本说明。"
+    },
+    {
+      "title": "World Trade Center, New York, New York. Exterior. View from below with St. Nicholas Greek Orthodox Church in foreground",
+      "url": "https://www.loc.gov/item/2021636614/",
+      "publisher": "Library of Congress",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对 1976 年的照片、巴尔塔扎尔·科拉布、前景旧圣尼古拉斯希腊正教会教堂及数字档号 LC-DIG-ppmsca-71334。"
+    },
+    {
+      "title": "File: World Trade Center, New York. Exterior. View from below with St. Nicholas Greek Orthodox Church in foreground — LCCN2021636614",
+      "url": "https://commons.wikimedia.org/wiki/File:World_Trade_Center,_New_York._Exterior._View_from_below_with_St._Nicholas_Greek_Orthodox_Church_in_foreground_-_LCCN2021636614.jpg",
+      "publisher": "Wikimedia Commons / Library of Congress",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对原图来自同一国会图书馆档号，文件为 3248 × 4856 JPEG。该图作为米德所述建筑的同期实景研究图。"
+    },
+    {
+      "title": "Balthazar Korab Collection — Rights and Restrictions Information",
+      "url": "https://wwws.loc.gov/rr/print/res/598_kora.html",
+      "publisher": "Library of Congress",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对馆方称科拉布所摄照片的限制已于 2013 年解除。该张由科拉布本人拍摄，单件记录明确无已知出版限制。"
+    },
+    {
+      "title": "What Does Copyright Protect?",
+      "url": "https://copyright.gov/help/faq/faq-protect.html",
+      "publisher": "U.S. Copyright Office",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "单独核对美国 1990 年 12 月 1 日以前完工建筑的建筑设计保护范围。选用照片主体为 1976 年已建成实体，未使用建筑图纸或独立雕塑。"
+    },
+    {
+      "title": "ARC-1990-AC90-0686-2 — NASA image metadata",
+      "url": "https://images-assets.nasa.gov/image/ARC-1990-AC90-0686-2/metadata.json",
+      "publisher": "NASA Ames Research Center",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "NASA 原档标注 Tom Trower 摄于 1990 年 11 月 5 日，机型 YAV-8B，NASA 704，状态为试验悬停。作为同系列后来实拍对照。"
+    },
+    {
+      "title": "Flight Research at Ames: 57 Years of Development and Validation of Aeronautical Technology",
+      "url": "https://www.nasa.gov/wp-content/uploads/2025/04/nasa-sp1998-3300-flightrschatames.pdf",
+      "publisher": "NASA",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对 NASA SP-1998-3300 图 125 为同一悬停照片及 NASA 704 研究机身份。"
+    },
+    {
+      "title": "NASA Images and Media Usage Guidelines",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "publisher": "NASA",
+      "verifiedAt": "2026-12-02",
+      "verificationNote": "核对来源署名后可用于教育或信息网页的条件。图片仅置于作品研究与亲子理解，不当作宣传标识。"
+    }
+  ],
+  "images": [
+    {
+      "filename": "2026-12-02-syd-mead-twin-towers.jpg",
+      "width": 1860,
+      "height": 2781,
+      "originalWidth": 3248,
+      "originalHeight": 4856,
+      "object": "老纽约世贸中心双塔与原圣尼古拉斯教堂，1976 年科拉布实摄影；LCCN2021636614 / LC-DIG-ppmsca-71334。",
+      "photographer": "Balthazar Korab",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:World_Trade_Center,_New_York._Exterior._View_from_below_with_St._Nicholas_Greek_Orthodox_Church_in_foreground_-_LCCN2021636614.jpg",
+      "archiveUrl": "https://www.loc.gov/item/2021636614/",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/World_Trade_Center%2C_New_York._Exterior._View_from_below_with_St._Nicholas_Greek_Orthodox_Church_in_foreground_-_LCCN2021636614.jpg",
+      "license": "Public domain / 无已知出版限制",
+      "licenseUrl": "https://wwws.loc.gov/rr/print/res/598_kora.html",
+      "rightsScope": "国会图书馆单件记录无已知出版限制，科拉布档案权利页说明作者所摄照片的限制在 2013 年结束。照片保留 1976 年实景建筑及尺度关系。",
+      "subjectRights": "另核美国版权局规定，本照片所见 1976 年已建成楼体不属于 1990 年 12 月 1 日以后适用的建筑设计保护范围；本照片无广场独立雕塑作为主体。",
+      "identityCheck": "美国国会图书馆与 Commons 数字档号和题名相符；米德自述参考照片中所摄双塔及纽约街道。本照片为档案编辑选用的同期参照，未声称米德使用这一张底片。",
+      "credit": "巴尔塔扎尔·科拉布 Balthazar Korab 摄，1976 年。美国国会图书馆印刷与摄影部科拉布档案 LC-DIG-ppmsca-71334。使用馆藏全幅缩放，页面卡片和亲子局部按展示范围取景。",
+      "changes": "全幅等比下采样并重新编码供网页使用，无增补、着色或重塑。亲子局部为前端视窗，封面按卡片比例取景。全尺寸来源文件另存候选目录。",
+      "originalSha256": "01301cce9fb7686abdbb993d6bbdbc1e453c772ba5defddc16d3a500c0483046",
+      "sha256": "0f6c256f87f30f6f3bae5d954d9d46c33d25128ffe1dc3d85c073d1be7d30078",
+      "detail": {
+        "workId": "korab-twin-towers",
+        "imageWidth": 1860,
+        "imageHeight": 2781,
+        "x": 360,
+        "y": 1820,
+        "width": 1500,
+        "height": 940,
+        "alt": "小教堂的深蓝屋顶和钟楼剪影叠在两栋银灰色高楼的细竖线前。",
+        "caption": "从同一张老照片放大教堂屋顶和楼墙。两栋高楼之间还留着一条蓝色天空。"
+      }
+    },
+    {
+      "filename": "2026-12-02-syd-mead-harrier.jpg",
+      "width": 1501,
+      "height": 1876,
+      "object": "1990 年 NASA 704 YAV-8B Harrier 研究飞机悬停，NASA ID ARC-1990-AC90-0686-2。",
+      "photographer": "Tom Trower",
+      "sourceUrl": "https://images-assets.nasa.gov/image/ARC-1990-AC90-0686-2/metadata.json",
+      "downloadUrl": "https://images-assets.nasa.gov/image/ARC-1990-AC90-0686-2/ARC-1990-AC90-0686-2~orig.jpg",
+      "license": "NASA Images and Media Usage Guidelines｜教育与信息网页使用",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "rightsScope": "NASA 官方照片，档案明确标为 Tom Trower，未标第三方版权。NASA 媒体规则明确允许署名用于教育及信息网页。机体作为真实航空实物出现，照片按原画幅展示。",
+      "credit": "Tom Trower 摄，NASA 艾姆斯研究中心，1990 年 11 月 5 日，ARC-1990-AC90-0686-2。保留档案 JPEG 全幅，按 NASA 教育与信息用途条款署名展示。",
+      "identityCheck": "NASA 编目明确该机为 YAV-8B，NASA 704。它是米德所谈鹞式系列的后期研究机型，用于解释真实悬停视觉，为现实对照。",
+      "changes": "按 NASA 原始 JPEG 字节保存，不裁切、不放大。",
+      "originalSha256": "a65c6ad5050876fe1bb50c00b16bb97f224e00999db7fcc4b3214bf50ac7c41b",
+      "sha256": "a65c6ad5050876fe1bb50c00b16bb97f224e00999db7fcc4b3214bf50ac7c41b"
+    }
+  ],
+  "linkedOnly": [
+    {
+      "object": "《银翼杀手》Spinner 飞行车概念图",
+      "sourceUrl": "https://www.cardesignnews.com/designers/qa-with-cdn-lifetime-achievement-award-winner-syd-mead/431141",
+      "reason": "可核对作品身份或版本，未获得原图转载许可。"
+    },
+    {
+      "object": "《Running of the Six DЯGXX》",
+      "sourceUrl": "https://shop.sydmead.com/products/running-of-the-six-d%D1%8Fgxx-vintage-print",
+      "reason": "可核对作品身份或版本，未获得原图转载许可。"
+    },
+    {
+      "object": "《Future Pebble Beach》",
+      "sourceUrl": "https://shop.sydmead.com/products/future-pebble-beach-panoramic-print-unframed",
+      "reason": "可核对作品身份或版本，未获得原图转载许可。"
+    }
+  ],
+  "newFiles": [
+    "src/data/entries/2026-12-02-syd-mead.json",
+    "public/images/entries/2026-12-02-syd-mead-twin-towers.jpg",
+    "public/images/entries/2026-12-02-syd-mead-harrier.jpg",
+    "docs/evidence/2026-12-02-syd-mead.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-12-02-syd-mead.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "unitTests": 23,
+    "endToEndTests": 26,
+    "visualReview": {
+      "checks": [
+        {
+          "edition": "adult",
+          "width": 390,
+          "actualSizes": {
+            "korab-twin-towers": [
+              1860,
+              2781
+            ],
+            "nasa-harrier": [
+              1501,
+              1876
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 390,
+          "actualSizes": {
+            "korab-twin-towers": [
+              1860,
+              2781
+            ],
+            "nasa-harrier": [
+              1501,
+              1876
+            ]
+          }
+        },
+        {
+          "edition": "adult",
+          "width": 1440,
+          "actualSizes": {
+            "korab-twin-towers": [
+              1860,
+              2781
+            ],
+            "nasa-harrier": [
+              1501,
+              1876
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 1440,
+          "actualSizes": {
+            "korab-twin-towers": [
+              1860,
+              2781
+            ],
+            "nasa-harrier": [
+              1501,
+              1876
+            ]
+          }
+        }
+      ],
+      "screenshotsActuallyViewed": [
+        "390-adult-print.png",
+        "1440-adult-print.png",
+        "390-adult-photo.png",
+        "1440-adult-photo.png",
+        "390-family-detail.png",
+        "1440-family-detail.png",
+        "390-family-full.png",
+        "1440-family-full.png",
+        "390-family-print.png",
+        "1440-family-print.png"
+      ]
+    }
+  }
+}
