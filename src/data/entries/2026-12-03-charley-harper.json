@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-03-charley-harper",
+  "date": "2026-12-03",
+  "status": "published",
+  "title": "查理·哈珀｜用最少的几何形状，画出最生动的自然世界",
+  "subtitle": "从红翅黑鹂的实拍与自然史版画，读懂哈珀如何用轮廓、色块与重叠画出成群的鸟。",
+  "topicType": "artist",
+  "category": "graphic_design",
+  "period": "20 世纪中后期至 21 世纪初",
+  "regions": [
+    "美国"
+  ],
+  "tags": [
+    "自然插画",
+    "丝网版画",
+    "几何构成",
+    "动物观察",
+    "色块",
+    "剪影"
+  ],
+  "summary": "查理·哈珀把鸟的喙、尾羽、体态和最有辨识度的色斑压缩成清晰的轮廓，再用方向与重叠组织群像。红翅黑鹂的公版实拍和 1829 年手工着色版画提供了同一物种的对照，哈珀原作附有馆藏和机构链接。",
+  "style_summary": "查理·哈珀｜用最少的几何形状，画出最生动的自然世界-尖角剪影，清晰色块，保留物种特征，重叠组织群像，细线与平涂对比",
+  "children": {
+    "ageRange": "5-7",
+    "title": "跟查理·哈珀看红翅黑鹂的黑羽和红肩",
+    "summary": "看一只真鸟的照片和一张老版画，认识红翅黑鹂，也看看画鸟时可以留下哪些形状和颜色。",
+    "looking": "先看两张完整的图。照片里的鸟抓着竖直的草茎，张着嘴。老版画里有斜伸的枝条，画面右上方有一只张开翅膀的鸟。",
+    "featuredWorkIds": [
+      "fws-red-winged-blackbird",
+      "havell-red-winged-starling"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "哈珀画过这种鸟",
+          "paragraphs": [
+            "查理·哈珀是画插画的人。插画可以帮我们看懂书里的动物。哈珀画鸟时会翻图鉴。图鉴里有鸟的照片和图画，可以帮他认出不同的鸟。",
+            "照片里的鸟叫红翅黑鹂。它的大部分羽毛是黑色的，翅膀上端有鲜亮的一块红。老版画里的鸟也是这个种类。有的停在枝头，有的张着翅膀飞。"
+          ]
+        },
+        {
+          "title": "看靠近肩膀的那块红色",
+          "detail": {
+            "workId": "fws-red-winged-blackbird",
+            "imageWidth": 1535,
+            "imageHeight": 2302,
+            "x": 405,
+            "y": 205,
+            "width": 790,
+            "height": 680,
+            "alt": "红翅黑鹂的尖嘴抬起，左边黑色翅膀的上端有一块橙红色，下面露出一条浅黄边。",
+            "caption": "同一张照片的局部。肩斑位于翅膀靠近身体的一端，橙红下方还有一条浅黄边。"
+          },
+          "paragraphs": [
+            "看放大的照片。鸟嘴又尖又细。靠近肩膀的地方，橙红色贴着一条浅黄边。再往下，长羽毛一根叠着一根，颜色也慢慢变深。",
+            "回到整张照片，翅膀向下垂，肩膀上的亮色还很醒目。再看整张版画，右上角那只鸟伸开双翼，翅膀根部的红色就从两边露了出来。"
+          ]
+        },
+        {
+          "title": "把羽毛画成几块颜色",
+          "paragraphs": [
+            "哈珀画这种鸟时，把黑羽收成一块块尖尖的形状，只用小小的红和黄画肩斑。许多黑形紧挨着，亮色在它们中间一块接一块，看上去像一群鸟挤在一起。",
+            "下次在窗边看见一只鸟，可以先看看它站着是什么形状。等它飞起来，再看看翅膀张开时哪里变宽了。一个姿势就能让同一只鸟看起来很不一样。"
+          ]
+        }
+      ],
+      "reflection": "照片里的鸟和版画里飞过枝头的鸟，哪一种姿势让你想跟着动一动？你可以用手做给身边的人看。"
+    },
+    "takeaway": "鸟的姿势会变，翅膀上的颜色和嘴的形状仍然能帮我们认出它。",
+    "parentNote": "两张配图是红翅黑鹂的物种参照。耐心看完两幅图和肩斑局部，就是一次完整共读。愿意继续看的家庭，可以打开档案里的奥杜邦协会链接欣赏哈珀的原作。"
+  },
+  "visualFeatures": [
+    {
+      "key": "form",
+      "label": "物种身份留在尖角和肩斑上",
+      "description": "照片中，尖嘴、朝两侧落下的翼羽与橙红肩斑可以分别辨认。哈珀 1960 年的作品把羽片整合成黑色剪影，仍让尖喙、向外伸出的尾部和红黄斑块彼此可读。"
+    },
+    {
+      "key": "color",
+      "label": "红黄相贴，形成反复出现的焦点",
+      "description": "哈珀画中，红色肩斑旁有一段薄而亮的黄边。色块反复出现在聚拢的黑色形体里，让视线在黑形与亮绿背景之间来回移动。活鸟照片提供肩斑位置及颜色分层的对照。"
+    },
+    {
+      "key": "composition",
+      "label": "从个体姿势到重叠的群像",
+      "description": "哈维尔版画用分岔的花枝把停歇与飞行的姿势分开。哈珀把许多鸟挤进画心，让喙或尾沿外缘向不同方向伸出，以外轮廓和反复的肩斑提示群体内部的关系。"
+    },
+    {
+      "key": "linework",
+      "label": "细线分出环境与鸟群",
+      "description": "哈珀画里有细线斜穿绿色和黑色区域，有的在块面之间继续延伸。把线与剪影并置，可以用很少的笔画提示草丛，让清晰的鸟形继续占据主导。"
+    }
+  ],
+  "context": "查理·哈珀（1922–2007）在美国从事绘画、插画与版画，曾为 Ford Times 绘制鸟类插图。他用“极简写实”描述自己的方法。齐尔曼艺术博物馆的展览以色彩与形状的提炼说明这一方法。哈珀在自述中提到，他借助野外图鉴辨别习性与形态，在制作时把部分大形剪成纸片，小形和线条则用颜料处理。1970 至 1980 年代，他为美国国家公园绘制了十幅插画。国家公园管理局的哈珀斯费里中心将这些插画制成海报，介绍不同地区的生态。",
+  "people": [
+    {
+      "name": "查理·哈珀 Charley Harper",
+      "role": "美国插画家与版画家，以简化的轮廓和色块表现野生动物与栖息地。"
+    },
+    {
+      "name": "小罗伯特·哈维尔 Robert Havell, Jr.",
+      "role": "本篇自然史对照版画的制作者，依据奥杜邦原稿刻制与出版。"
+    },
+    {
+      "name": "约翰·詹姆斯·奥杜邦 John James Audubon",
+      "role": "《The Birds of America》鸟类原稿的绘制者。"
+    }
+  ],
+  "works": [
+    {
+      "id": "fws-red-winged-blackbird",
+      "title": "红翅黑鹂实拍（Turnbull 国家野生动物保护区）",
+      "creator": "Steve Degenhardt / USFWS",
+      "year": "2024",
+      "sourceUrl": "https://www.fws.gov/media/red-winged-blackbird-13",
+      "image": {
+        "src": "/images/entries/2026-12-03-charley-harper-red-winged-blackbird.jpg",
+        "alt": "一只红翅黑鹂抓着直立草茎，张开尖嘴，黑羽间露出橙红和浅黄的肩斑。",
+        "credit": "史蒂夫·德根哈特（Steve Degenhardt）摄／美国鱼类及野生动物管理局。2024 年 6 月 2 日。原始照片全幅保存，局部为同图放大取景。",
+        "rights": "public_domain",
+        "sourceUrl": "https://www.fws.gov/media/red-winged-blackbird-13",
+        "licenseUrl": "https://www.fws.gov/disclaimer",
+        "permissionNote": "管理局照片记录标明拍摄人、物种、拍摄日期与 Public Domain，原档与发布图使用相同文件。"
+      }
+    },
+    {
+      "id": "havell-red-winged-starling",
+      "title": "《Red-winged Starling》，《The Birds of America》图版 67",
+      "creator": "小罗伯特·哈维尔（据约翰·詹姆斯·奥杜邦原稿）",
+      "year": "1829",
+      "sourceUrl": "https://www.nga.gov/artworks/32208-red-winged-starling",
+      "image": {
+        "src": "/images/entries/2026-12-03-charley-harper-havell-plate-lxvii.jpg",
+        "alt": "旧版画上，深色的红翅黑鹂从带淡粉花朵的枝条上方掠过，另外几只停在斜伸的枝上。",
+        "credit": "小罗伯特·哈维尔（Robert Havell, Jr.），据约翰·詹姆斯·奥杜邦原稿。美国国家美术馆藏，沃尔特·B. 詹姆斯夫人赠，1945.8.67。馆藏数字图像全幅保存，封面卡片按版式取景。",
+        "rights": "public_domain",
+        "sourceUrl": "https://www.nga.gov/artworks/32208-red-winged-starling",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "permissionNote": "历史手工着色版画与馆方发布的这件数字图像均为公版，美国国家美术馆按其 Open Access 条款以 CC0 提供图像。"
+      }
+    },
+    {
+      "id": "harper-red-winged-blackbirds",
+      "title": "《Red-Winged Blackbirds》",
+      "creator": "查理·哈珀",
+      "year": "1960",
+      "sourceUrl": "https://www.audubon.org/content/counting-wings",
+      "image": null
+    },
+    {
+      "id": "harper-birds-of-a-feather",
+      "title": "《Birds of a Feather》",
+      "creator": "查理·哈珀",
+      "year": "1974",
+      "sourceUrl": "https://collection.cincinnatiartmuseum.org/objects/13154/birds-of-a-feather",
+      "image": null
+    },
+    {
+      "id": "harper-coral-reef",
+      "title": "《Coral Reef》国家公园系列海报",
+      "creator": "查理·哈珀",
+      "year": "1970–1980 年代（系列制作期）",
+      "sourceUrl": "https://bookstore.gpo.gov/products/coral-reef",
+      "image": null
+    }
+  ],
+  "comparison": {
+    "target": "同一物种的实拍、自然史版画和哈珀的群像",
+    "description": "照片使肩斑与羽片的实际位置清晰可见。哈维尔版把飞行与停栖姿势排列在同一画面，保留羽纹与枝条。哈珀用多只黑形的互相遮挡和红黄肩斑的重复，突出飞鸟的方向与集群密度。这两张配图为本篇编辑对照。"
+  },
+  "applications": [
+    "自然观察手册可先从物种资料核对体形、喙型与醒目标记，再决定哪条线应在小尺寸下保留。",
+    "插画群像可以用朝向和间距表现聚集或散开，在重叠处至少保留辨认对象所需的一个颜色或边缘。",
+    "分色印刷或双色图标可以先画黑形，再试一种强调色，检查颜色是否落在有辨识作用的位置。"
+  ],
+  "experiment": "挑同一种鸟的两张清晰照片，分别画停歇和飞行两个小剪影。先在各自体形上留下最醒目的一个色斑，再把两个姿势复制、旋转并部分重叠。把画缩小到名片宽，观察喙、尾或翼斑哪个仍足以支持辨认，再调整其中一处。一起检验形体、方向和色斑能否各自提供信息。",
+  "nextTopics": [
+    "自然史版画如何安排同种鸟的不同姿势",
+    "丝网版画的分色与套印",
+    "绘本里如何用轮廓组织动物群像"
+  ],
+  "relatedIds": [
+    "2026-10-09-ukiyo-e",
+    "2026-11-19-lotte-reiniger",
+    "2026-10-28-color-field"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-12-03-charley-harper-havell-plate-lxvii.jpg",
+    "alt": "旧版画上，深色的红翅黑鹂从带淡粉花朵的枝条上方掠过，另外几只停在斜伸的枝上。",
+    "credit": "小罗伯特·哈维尔（Robert Havell, Jr.），据约翰·詹姆斯·奥杜邦原稿。美国国家美术馆藏，沃尔特·B. 詹姆斯夫人赠，1945.8.67。馆藏数字图像全幅保存，封面卡片按版式取景。",
+    "rights": "public_domain",
+    "sourceUrl": "https://www.nga.gov/artworks/32208-red-winged-starling",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "permissionNote": "历史手工着色版画与馆方发布的这件数字图像均为公版，美国国家美术馆按其 Open Access 条款以 CC0 提供图像。"
+  },
+  "sources": [
+    {
+      "title": "The Artist’s Story",
+      "url": "https://charleyharperprints.com/charley-harper/his-story-in-his-own-words/",
+      "publisher": "The Charley Harper Gallery",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对哈珀自述用野外图鉴找线索，简化并夸大形状。他描述大形用剪纸安排，细形和线条用颜料绘制，丝网印刷每色独立套印。"
+    },
+    {
+      "title": "Birdwatching: Charley Harper",
+      "url": "https://zam.umaine.edu/birdwatching-charley-harper/",
+      "publisher": "Zillman Art Museum, University of Maine",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对 1960 年《Red-Winged Blackbirds》丝网版画、哈珀与 Ford Times 的合作和 minimal realism 一词。展览也说明《Flamingo》如何利用圆形和三角形。"
+    },
+    {
+      "title": "Counting the Wings",
+      "url": "https://www.audubon.org/content/counting-wings",
+      "publisher": "National Audubon Society",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对图集中题注为 1960 年的哈珀《Red-winged blackbirds》，实际查看亮绿色底上的重叠黑形及反复出现的红黄肩斑。"
+    },
+    {
+      "title": "Birds of a Feather",
+      "url": "https://collection.cincinnatiartmuseum.org/objects/13154/birds-of-a-feather",
+      "publisher": "Cincinnati Art Museum",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对作品名、1974 年、彩色丝网版画与馆藏号 2003.175。"
+    },
+    {
+      "title": "Charley Harper’s Posters of the National Parks",
+      "url": "https://www.nps.gov/subjects/hfc/charley-harper-posters.htm",
+      "publisher": "National Park Service",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对哈珀为美国国家公园管理局绘制的十张海报及合作时期。"
+    },
+    {
+      "title": "The Coral Reef",
+      "url": "https://bookstore.gpo.gov/products/coral-reef",
+      "publisher": "U.S. Government Publishing Office",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对这张国家公园系列海报的作者和加勒比珊瑚礁主题。"
+    },
+    {
+      "title": "Red-winged Blackbird Identification",
+      "url": "https://www.allaboutbirds.org/guide/red-winged_blackbird/id/",
+      "publisher": "Cornell Lab of Ornithology",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对红翅黑鹂的尖喙，成年雄鸟黑羽与红黄肩斑，以及雌鸟偏褐、带纵纹的差异。"
+    },
+    {
+      "title": "Red-Winged Blackbird",
+      "url": "https://www.fws.gov/media/red-winged-blackbird-13",
+      "publisher": "U.S. Fish & Wildlife Service",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对野生红翅黑鹂（Agelaius phoeniceus）、Turnbull 国家野生动物保护区、2024 年 6 月 2 日、Steve Degenhardt/USFWS 署名和单图公版标注，下载 1535 × 2302 原始 JPEG 实看。"
+    },
+    {
+      "title": "Disclaimer and Copyright Information",
+      "url": "https://www.fws.gov/disclaimer",
+      "publisher": "U.S. Fish & Wildlife Service",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对政府网站公版图像条款，并以照片单件的 Public Domain 标注确认本文件。"
+    },
+    {
+      "title": "Red-winged Starling",
+      "url": "https://www.nga.gov/artworks/32208-red-winged-starling",
+      "publisher": "National Gallery of Art, Washington",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对 1829 年第 LXVII 版、馆藏号 1945.8.67、小罗伯特·哈维尔据奥杜邦原稿制作的手工着色雕版与细点腐蚀版画，以及单件媒体公版标注。下载并实看全幅影像。"
+    },
+    {
+      "title": "Terms and Notices",
+      "url": "https://www.nga.gov/terms-and-notices",
+      "publisher": "National Gallery of Art, Washington",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对标为 Open Access 的公版馆藏图像依 CC0 公开提供。"
+    }
+  ],
+  "updatedAt": "2026-12-03T04:39:08+00:00"
+}

@@ -1,0 +1,303 @@
+{
+  "entryId": "2026-12-03-charley-harper",
+  "date": "2026-12-03",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-12-03/charley-harper",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "ddde68a6-f6e2-41df-b4a7-fe565bd208bc",
+    "volume": "024",
+    "capturedAt": "2026-11-11T09:39:25.772Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "handoffReview": "固定聊天仍停在 Vol.038。本期使用此前保存的 Vol.024 完整原文和可核验身份。归档中较早受阻候选依旧保留。本篇实图是依哈珀自述的图鉴观察方法选取的同物种对照，分别为实拍和自然史版画，未指认为哈珀的底本。",
+  "taxonomy": {
+    "selected": "graphic_design",
+    "before": {
+      "product_design": 6,
+      "fashion_craft": 5,
+      "world_painting": 8,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3,
+      "graphic_design": 6
+    },
+    "after": {
+      "product_design": 6,
+      "fashion_craft": 5,
+      "world_painting": 8,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3,
+      "graphic_design": 7
+    }
+  },
+  "sources": [
+    {
+      "title": "The Artist’s Story",
+      "url": "https://charleyharperprints.com/charley-harper/his-story-in-his-own-words/",
+      "publisher": "The Charley Harper Gallery",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对哈珀自述用野外图鉴找线索，简化并夸大形状。他描述大形用剪纸安排，细形和线条用颜料绘制，丝网印刷每色独立套印。"
+    },
+    {
+      "title": "Birdwatching: Charley Harper",
+      "url": "https://zam.umaine.edu/birdwatching-charley-harper/",
+      "publisher": "Zillman Art Museum, University of Maine",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对 1960 年《Red-Winged Blackbirds》丝网版画、哈珀与 Ford Times 的合作和 minimal realism 一词。展览也说明《Flamingo》如何利用圆形和三角形。"
+    },
+    {
+      "title": "Counting the Wings",
+      "url": "https://www.audubon.org/content/counting-wings",
+      "publisher": "National Audubon Society",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对图集中题注为 1960 年的哈珀《Red-winged blackbirds》，实际查看亮绿色底上的重叠黑形及反复出现的红黄肩斑。"
+    },
+    {
+      "title": "Birds of a Feather",
+      "url": "https://collection.cincinnatiartmuseum.org/objects/13154/birds-of-a-feather",
+      "publisher": "Cincinnati Art Museum",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对作品名、1974 年、彩色丝网版画与馆藏号 2003.175。"
+    },
+    {
+      "title": "Charley Harper’s Posters of the National Parks",
+      "url": "https://www.nps.gov/subjects/hfc/charley-harper-posters.htm",
+      "publisher": "National Park Service",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对哈珀为美国国家公园管理局绘制的十张海报及合作时期。"
+    },
+    {
+      "title": "The Coral Reef",
+      "url": "https://bookstore.gpo.gov/products/coral-reef",
+      "publisher": "U.S. Government Publishing Office",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对这张国家公园系列海报的作者和加勒比珊瑚礁主题。"
+    },
+    {
+      "title": "Red-winged Blackbird Identification",
+      "url": "https://www.allaboutbirds.org/guide/red-winged_blackbird/id/",
+      "publisher": "Cornell Lab of Ornithology",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对红翅黑鹂的尖喙，成年雄鸟黑羽与红黄肩斑，以及雌鸟偏褐、带纵纹的差异。"
+    },
+    {
+      "title": "Red-Winged Blackbird",
+      "url": "https://www.fws.gov/media/red-winged-blackbird-13",
+      "publisher": "U.S. Fish & Wildlife Service",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对野生红翅黑鹂（Agelaius phoeniceus）、Turnbull 国家野生动物保护区、2024 年 6 月 2 日、Steve Degenhardt/USFWS 署名和单图公版标注，下载 1535 × 2302 原始 JPEG 实看。"
+    },
+    {
+      "title": "Disclaimer and Copyright Information",
+      "url": "https://www.fws.gov/disclaimer",
+      "publisher": "U.S. Fish & Wildlife Service",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对政府网站公版图像条款，并以照片单件的 Public Domain 标注确认本文件。"
+    },
+    {
+      "title": "Red-winged Starling",
+      "url": "https://www.nga.gov/artworks/32208-red-winged-starling",
+      "publisher": "National Gallery of Art, Washington",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对 1829 年第 LXVII 版、馆藏号 1945.8.67、小罗伯特·哈维尔据奥杜邦原稿制作的手工着色雕版与细点腐蚀版画，以及单件媒体公版标注。下载并实看全幅影像。"
+    },
+    {
+      "title": "Terms and Notices",
+      "url": "https://www.nga.gov/terms-and-notices",
+      "publisher": "National Gallery of Art, Washington",
+      "verifiedAt": "2026-12-03",
+      "verificationNote": "核对标为 Open Access 的公版馆藏图像依 CC0 公开提供。"
+    }
+  ],
+  "images": [
+    {
+      "filename": "2026-12-03-charley-harper-red-winged-blackbird.jpg",
+      "width": 1535,
+      "height": 2302,
+      "originalWidth": 1535,
+      "originalHeight": 2302,
+      "object": "Turnbull National Wildlife Refuge 的红翅黑鹂（Agelaius phoeniceus）实拍，2024 年 6 月 2 日。",
+      "photographer": "Steve Degenhardt / USFWS",
+      "sourceUrl": "https://www.fws.gov/media/red-winged-blackbird-13",
+      "downloadUrl": "https://www.fws.gov/sites/default/files/images/2024-07/2024-06-02-steve-degenhardt-rw-blackbird.jpg",
+      "license": "Public Domain（单件标注）",
+      "licenseUrl": "https://www.fws.gov/disclaimer",
+      "rightsScope": "管理局照片记录标明拍摄人、物种、拍摄日期与 Public Domain，原档与发布图使用相同文件。",
+      "credit": "史蒂夫·德根哈特（Steve Degenhardt）摄／美国鱼类及野生动物管理局。2024 年 6 月 2 日。原始照片全幅保存，局部为同图放大取景。",
+      "identityCheck": "管理局记录核对物种与拍摄人，康奈尔鸟类实验室鸟种识别页核对成年雄鸟的黑羽、红黄肩斑与尖喙。哈珀 1960 作品画的是同一种鸟。",
+      "changes": "本地文件与管理局原始 JPEG 字节一致。亲子局部由前端视窗取景。",
+      "detail": {
+        "workId": "fws-red-winged-blackbird",
+        "imageWidth": 1535,
+        "imageHeight": 2302,
+        "x": 405,
+        "y": 205,
+        "width": 790,
+        "height": 680,
+        "alt": "红翅黑鹂的尖嘴抬起，左边黑色翅膀的上端有一块橙红色，下面露出一条浅黄边。",
+        "caption": "同一张照片的局部。肩斑位于翅膀靠近身体的一端，橙红下方还有一条浅黄边。"
+      },
+      "originalSha256": "adacbffa9ce29aa5bc1e0befe2275d7316b1b9e66a50b6d7c6f2339474624687",
+      "sha256": "adacbffa9ce29aa5bc1e0befe2275d7316b1b9e66a50b6d7c6f2339474624687"
+    },
+    {
+      "filename": "2026-12-03-charley-harper-havell-plate-lxvii.jpg",
+      "width": 2790,
+      "height": 3445,
+      "originalWidth": 2790,
+      "originalHeight": 3445,
+      "object": "1829 年《Red-winged Starling》，《The Birds of America》图版 LXVII，美国国家美术馆藏 1945.8.67。",
+      "creator": "Robert Havell, Jr., after John James Audubon",
+      "sourceUrl": "https://www.nga.gov/artworks/32208-red-winged-starling",
+      "downloadUrl": "https://api.nga.gov/iiif/6090fc54-4b6c-4734-b68a-3bc21442252a/full/full/0/default.jpg?attachment_filename=red-winged_starling_1945.8.67.jpg",
+      "license": "Public Domain / CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "policyUrl": "https://www.nga.gov/terms-and-notices",
+      "rightsScope": "历史手工着色版画与馆方发布的这件数字图像均为公版，美国国家美术馆按其 Open Access 条款以 CC0 提供图像。",
+      "credit": "小罗伯特·哈维尔（Robert Havell, Jr.），据约翰·詹姆斯·奥杜邦原稿。美国国家美术馆藏，沃尔特·B. 詹姆斯夫人赠，1945.8.67。馆藏数字图像全幅保存，封面卡片按版式取景。",
+      "identityCheck": "美国国家美术馆馆号、年代、图版号和作者关系可对应到所下图，已实看图版边缘题字。馆藏历史题名与现今鸟名不同，馆方编目和当代物种记录共同支持红翅黑鹂身份。",
+      "changes": "本地 JPEG 与机构下载文件字节一致。封面卡片显示时按版式取景。",
+      "originalSha256": "5ea19365fdc03b0ccec5b3a51a53fc696698d19b1318273c4a7d14e138f380c2",
+      "sha256": "5ea19365fdc03b0ccec5b3a51a53fc696698d19b1318273c4a7d14e138f380c2"
+    }
+  ],
+  "linkedOnly": [
+    {
+      "object": "《Red-Winged Blackbirds》",
+      "sourceUrl": "https://www.audubon.org/content/counting-wings",
+      "reason": "核验作品或系列身份，未核得此原作图可转载的许可。"
+    },
+    {
+      "object": "《Birds of a Feather》",
+      "sourceUrl": "https://collection.cincinnatiartmuseum.org/objects/13154/birds-of-a-feather",
+      "reason": "核验作品或系列身份，未核得此原作图可转载的许可。"
+    },
+    {
+      "object": "《Coral Reef》国家公园系列海报",
+      "sourceUrl": "https://bookstore.gpo.gov/products/coral-reef",
+      "reason": "核验作品或系列身份，未核得此原作图可转载的许可。"
+    }
+  ],
+  "newFiles": [
+    "src/data/entries/2026-12-03-charley-harper.json",
+    "public/images/entries/2026-12-03-charley-harper-red-winged-blackbird.jpg",
+    "public/images/entries/2026-12-03-charley-harper-havell-plate-lxvii.jpg",
+    "docs/evidence/2026-12-03-charley-harper.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-12-03-charley-harper.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "unitTests": 23,
+    "endToEndTests": 26,
+    "visualReview": {
+      "checks": [
+        {
+          "edition": "adult",
+          "width": 390,
+          "actualSizes": {
+            "fws-red-winged-blackbird": [
+              1535,
+              2302
+            ],
+            "havell-red-winged-starling": [
+              2790,
+              3445
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 390,
+          "actualSizes": {
+            "fws-red-winged-blackbird": [
+              1535,
+              2302
+            ],
+            "havell-red-winged-starling": [
+              2790,
+              3445
+            ]
+          }
+        },
+        {
+          "edition": "adult",
+          "width": 1440,
+          "actualSizes": {
+            "fws-red-winged-blackbird": [
+              1535,
+              2302
+            ],
+            "havell-red-winged-starling": [
+              2790,
+              3445
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 1440,
+          "actualSizes": {
+            "fws-red-winged-blackbird": [
+              1535,
+              2302
+            ],
+            "havell-red-winged-starling": [
+              2790,
+              3445
+            ]
+          }
+        }
+      ],
+      "screenshotsActuallyViewed": [
+        "390-adult-print.png",
+        "1440-adult-print.png",
+        "390-adult-photo.png",
+        "1440-adult-photo.png",
+        "390-family-detail.png",
+        "1440-family-detail.png",
+        "390-family-full.png",
+        "1440-family-full.png",
+        "390-family-print.png",
+        "1440-family-print.png"
+      ]
+    }
+  }
+}
