@@ -1,0 +1,276 @@
+{
+  "entryId": "2026-12-04-polish-poster-school",
+  "date": "2026-12-04",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-12-04/polish-poster-school",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "b1224c7f-9916-457b-ba5c-4aba21c6a4f2",
+    "volume": "028",
+    "capturedAt": "2026-11-11T09:39:25.772Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "handoffReview": "源聊天无新期号。Vol.028 采用历史归档的完整消息恢复。较早的 Vol.007 仍缺明确可用的图像证据，Vol.008 缺完整原文和身份，保留各自既有挂起记录。",
+  "taxonomy": {
+    "selected": "graphic_design",
+    "before": {
+      "product_design": 6,
+      "fashion_craft": 5,
+      "graphic_design": 7,
+      "world_painting": 8,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3
+    },
+    "after": {
+      "product_design": 6,
+      "fashion_craft": 5,
+      "graphic_design": 8,
+      "world_painting": 8,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3
+    }
+  },
+  "sources": [
+    {
+      "title": "Polish Posters 1945–89",
+      "url": "https://www.moma.org/calendar/exhibitions/955",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对战后波兰海报涵盖电影、戏剧、歌剧与展览等，展览纳入《Nie!》。"
+    },
+    {
+      "title": "Kolekcja plakatu polskiego XX wieku",
+      "url": "https://plakat.mnw.art.pl/kolekcja/kolekcja-plakatu-polskiego/",
+      "publisher": "Muzeum Plakatu w Wilanowie / Muzeum Narodowe w Warszawie",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对华沙美术学院 1952 年设两个海报教学单位，及馆方对特雷普科夫斯基的压缩形式和符号运用的叙述。"
+    },
+    {
+      "title": "Richard Koszarski Polish Poster Collection",
+      "url": "https://www.oscars.org/margaret-herrick-library/collections/graphic-arts-collection/richard-koszarski-polish-poster",
+      "publisher": "Academy of Motion Picture Arts and Sciences, Margaret Herrick Library",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "交叉核对战后国营电影发行方 Film Polski 邀请平面艺术家制作电影海报，及馆藏涉及特雷普科夫斯基、托马谢夫斯基和莱尼察。"
+    },
+    {
+      "title": "Tadeusz Trepkowski",
+      "url": "https://culture.pl/en/artist/tadeusz-trepkowski",
+      "publisher": "Adam Mickiewicz Institute / Culture.pl",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对作者生卒年、作品《Nie!》创作于 1952 年，以及他兼做电影、戏剧和社会议题海报。"
+    },
+    {
+      "title": "Nie! (No!)",
+      "url": "https://www.moma.org/collection/works/7792",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对作者、1952 年作品年代及馆藏 626.1990 为石版印刷。展览解说将构图与二战造成的毁坏联系起来。此记录仅用于作品身份与历史背景。"
+    },
+    {
+      "title": "No!",
+      "url": "https://digital.lib.buffalo.edu/items/show/438",
+      "publisher": "University at Buffalo Libraries, Polish Collection",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对档号 LIB-009-03、图源版本为馆藏 1978 年海报图录中的忠实复制，以及具体文件标为 NO COPYRIGHT – UNITED STATES。直接下载 JPEG 并查看全幅。"
+    },
+    {
+      "title": "No Copyright - United States",
+      "url": "https://rightsstatements.org/page/NoC-US/1.0/",
+      "publisher": "RightsStatements.org",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对布法罗大学图档所链接的 NoC-US 1.0 法域范围。"
+    },
+    {
+      "title": "File:Tadeusz Trepkowski Nie! (2).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tadeusz_Trepkowski_Nie!_(2).jpg",
+      "publisher": "Wikimedia Commons",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "另一份 1958 年图录扫描记录，交叉核对同一作品设计及其原属国公版标记。本站采用布法罗大学的文件。"
+    },
+    {
+      "title": "Ostatni etap | Produkcja: P.P. Film Polski",
+      "url": "https://cyfrowe.mnw.art.pl/pl/zbiory/1071808",
+      "publisher": "Muzeum Narodowe w Warszawie",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对 1948 年电影海报、馆藏 Pl.3341/2 MNW、Film Polski 发行信息和断茎康乃馨的策展解读。馆页旧域名当前可转至馆方新域名并返回原记录。"
+    },
+    {
+      "title": "Wozzeck (Poster for Warsaw production of the 1914-22 opera by Alban Berg)",
+      "url": "https://www.moma.org/collection/works/7203",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对扬·莱尼察为华沙歌剧演出制作 1964 年海报及馆藏号 485.1987，另有权利人标记。"
+    },
+    {
+      "title": "Juliusz Cezar (Poster for a Warsaw performance of the Shakespeare play)",
+      "url": "https://www.moma.org/collection/works/125425",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对 1971 年石版海报、作者托马谢夫斯基、莎士比亚话剧在华沙演出的用途及馆藏号 389.2014。"
+    },
+    {
+      "title": "Wiezien (The Prisoner) (Poster for Warsaw production of the 1944 opera by Luigi Dallapiccola [1904-1975])",
+      "url": "https://www.moma.org/collection/works/122665",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对切斯莱维奇、1962 年、华沙歌剧制作的用途和馆藏展览身份。"
+    }
+  ],
+  "images": [
+    {
+      "filename": "2026-12-04-polish-poster-school-nie.jpg",
+      "width": 1500,
+      "height": 2249,
+      "originalWidth": 1500,
+      "originalHeight": 2249,
+      "object": "Tadeusz Trepkowski《Nie!》，原设计 1952 年。布法罗大学 Polish Peace Posters，LIB-009-03；档案图以 1978 年 Polski Plakat 图录为来源。",
+      "creator": "Tadeusz Trepkowski",
+      "sourceUrl": "https://digital.lib.buffalo.edu/items/show/438",
+      "downloadUrl": "https://digital.lib.buffalo.edu/files/original/b6817774b66d721d20870ba92a1f0459.jpg",
+      "license": "No Copyright – United States（布法罗大学单件标记）",
+      "licenseUrl": "https://rightsstatements.org/page/NoC-US/1.0/",
+      "rightsScope": "布法罗大学针对 LIB-009-03 数字扫描标注 No Copyright – United States 1.0。另以 Commons 上同一设计的另一图录扫描核对原属国公版标记及作者 1954 年去世记录。",
+      "credit": "塔德乌什·特雷普科夫斯基（Tadeusz Trepkowski）设计，1952 年。布法罗大学图书馆波兰馆藏 LIB-009-03，扫描自 1978 年《Polski Plakat》图录。扫描全幅保存，局部为页面取景。",
+      "identityCheck": "作者、题名、1952 年作品年代经 MoMA 626.1990 与 Culture.pl 交叉核对。实看布法罗大学 1500 × 2249 JPEG 的蓝底、黑形、建筑与右下白字。使用的是馆方图录扫描。",
+      "changes": "保留 1500 × 2249 全幅与原色，仅重新编码 JPEG 以减少传输体积。原始下载留档。封面卡片按页面比例取景，亲子局部由前端视窗显示。",
+      "originalSha256": "b2b8662f8c7dea4bd56ddfc4bf3d4a42e1694827d0491754f62eaa3ca9b08ce8",
+      "sha256": "9fe073ccc81cbd7db57e7ee2d5b1f475dab069f3bbfb7c412fabc30bce0f014e",
+      "detail": {
+        "workId": "trepkowski-nie",
+        "imageWidth": 1500,
+        "imageHeight": 2249,
+        "x": 300,
+        "y": 825,
+        "width": 760,
+        "height": 875,
+        "alt": "黑色轮廓内部的红褐色残墙，顶端有一截浅粉色墙面，墙上有几个空窗，左侧可见蓝色背景。",
+        "caption": "放大红褐色残墙。参差的墙顶和深色空窗，都在大黑形里面。"
+      }
+    }
+  ],
+  "linkedOnly": [
+    {
+      "object": "《最后阶段》（Ostatni etap）电影海报",
+      "sourceUrl": "https://cyfrowe.mnw.art.pl/pl/zbiory/1071808",
+      "reason": "保留馆藏作品入口。该图未纳入本期公开托管文件。"
+    },
+    {
+      "object": "《沃采克》（Wozzeck）歌剧海报",
+      "sourceUrl": "https://www.moma.org/collection/works/7203",
+      "reason": "保留馆藏作品入口。该图未纳入本期公开托管文件。"
+    },
+    {
+      "object": "《尤利乌斯·凯撒》（Juliusz Cezar）话剧海报",
+      "sourceUrl": "https://www.moma.org/collection/works/125425",
+      "reason": "保留馆藏作品入口。该图未纳入本期公开托管文件。"
+    },
+    {
+      "object": "《囚徒》（Więzień）歌剧海报",
+      "sourceUrl": "https://www.moma.org/collection/works/122665",
+      "reason": "保留馆藏作品入口。该图未纳入本期公开托管文件。"
+    }
+  ],
+  "newFiles": [
+    "src/data/entries/2026-12-04-polish-poster-school.json",
+    "public/images/entries/2026-12-04-polish-poster-school-nie.jpg",
+    "docs/evidence/2026-12-04-polish-poster-school.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-12-04-polish-poster-school.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "unitTests": 23,
+    "endToEndTests": 26,
+    "visualReview": {
+      "checks": [
+        {
+          "edition": "adult",
+          "width": 390,
+          "actualSizes": {
+            "trepkowski-nie": [
+              1500,
+              2249
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 390,
+          "actualSizes": {
+            "trepkowski-nie": [
+              1500,
+              2249
+            ]
+          }
+        },
+        {
+          "edition": "adult",
+          "width": 1440,
+          "actualSizes": {
+            "trepkowski-nie": [
+              1500,
+              2249
+            ]
+          }
+        },
+        {
+          "edition": "family",
+          "width": 1440,
+          "actualSizes": {
+            "trepkowski-nie": [
+              1500,
+              2249
+            ]
+          }
+        }
+      ],
+      "screenshotsActuallyViewed": [
+        "390-adult-cover.png",
+        "1440-adult-cover.png",
+        "390-adult-poster.png",
+        "1440-adult-poster.png",
+        "390-family-detail.png",
+        "1440-family-detail.png",
+        "390-family-full.png",
+        "1440-family-full.png"
+      ]
+    }
+  }
+}

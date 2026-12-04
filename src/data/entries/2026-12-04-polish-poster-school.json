@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-04-polish-poster-school",
+  "date": "2026-12-04",
+  "status": "published",
+  "title": "波兰海报学派｜不展示电影情节，而是画出它的灵魂",
+  "subtitle": "从特雷普科夫斯基的《Nie!》和《最后阶段》，看一个视觉隐喻怎样浓缩题材。",
+  "topicType": "movement",
+  "category": "graphic_design",
+  "period": "20 世纪 40 年代后期至 80 年代",
+  "regions": [
+    "波兰"
+  ],
+  "tags": [
+    "海报设计",
+    "电影海报",
+    "视觉隐喻",
+    "版式",
+    "战后波兰",
+    "剪影"
+  ],
+  "summary": "战后波兰的海报设计师常用少量醒目的形状解释电影、戏剧与公共议题。本篇从 1952 年的反战海报《Nie!》看图形、色彩与文字如何合成一个立场，再用同一设计师的电影海报《最后阶段》及几张舞台海报考察这一方法的变化。",
+  "style_summary": "波兰海报学派｜不展示电影情节，而是画出它的灵魂-单一视觉隐喻，斜向剪影，颜色对照，图中图，压缩文案，远近阅读",
+  "children": {
+    "ageRange": "5-7",
+    "title": "波兰海报学派｜一座小房子和一句大大的“不！”",
+    "summary": "和波兰海报设计师特雷普科夫斯基一起，看大形状、小房子和几个字怎样合起来说一句话。",
+    "looking": "先看整张海报。蓝色铺满纸面，中间的大黑形斜斜地朝下，右下角的白字很亮。NIE 在波兰语里是“不”的意思。",
+    "featuredWorkIds": [
+      "trepkowski-nie"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "海报要让路过的人也能看懂",
+          "paragraphs": [
+            "海报是一张贴出来给大家看的大图。有人用它介绍一部电影，也有人用它说一件重要的事。特雷普科夫斯基是波兰的海报设计师。这一张海报在说，他反对战争。",
+            "从远处看，蓝底上最大的形状是一枚斜着向下的黑色炸弹剪影。剪影只有一个清楚的外形，里面可以留下很大的地方。"
+          ]
+        },
+        {
+          "title": "走近看黑形里的房子",
+          "detail": {
+            "workId": "trepkowski-nie",
+            "imageWidth": 1500,
+            "imageHeight": 2249,
+            "x": 300,
+            "y": 825,
+            "width": 760,
+            "height": 875,
+            "alt": "黑色轮廓内部的红褐色残墙，顶端有一截浅粉色墙面，墙上有几个空窗，左侧可见蓝色背景。",
+            "caption": "放大红褐色残墙。参差的墙顶和深色空窗，都在大黑形里面。"
+          },
+          "paragraphs": [
+            "看放大的地方，红褐色的房子在黑形里面。它的墙顶缺了一块，窗子黑黑的。墙上有浅粉色，也有很深的褐色。明暗让它像一堵真的墙。",
+            "再回看整张海报。黑形斜下来，正好罩住房子。房子和黑形叠在一起，让人从一个画面看懂战争会毁坏人们居住的地方。"
+          ]
+        },
+        {
+          "title": "亮白的字把话说完",
+          "paragraphs": [
+            "右下角的白字很大，旁边还有一个感叹号。从蓝底和黑形上看过去，这个字一眼就能看到。图告诉我们发生了什么，大字告诉我们海报对这件事的态度。",
+            "路过图书馆或电影院时，也能看到图和字一起说话。远远地先看大形状，走近了再看小地方，同一张海报会慢慢多告诉你一些。"
+          ]
+        }
+      ],
+      "reflection": "看到房子和大大的“不”放在一起，你有什么感觉？可以用一个词、一个声音或一个动作告诉身边的人。"
+    },
+    "takeaway": "海报可以用一个清楚的大形状引我们走近，再靠小细节和几个字把话说清楚。",
+    "parentNote": "这张反战海报画的是建筑残墙，画面没有人物。可以把重点放在设计师怎样选择图形、安排大小和放置文字。听孩子说自己的感觉，一起看看画面就足够。"
+  },
+  "visualFeatures": [
+    {
+      "key": "composition",
+      "label": "大形状建立一次远距离阅读",
+      "description": "《Nie!》的黑色外轮廓从右上朝左下斜落。蓝色大片留在两侧，拉开边界。远看先读朝向，靠近才看清黑形内部的残墙。"
+    },
+    {
+      "key": "color",
+      "label": "同一黑形里保留有温度的砖色",
+      "description": "蓝和近黑形成整张海报的大色域。残墙用红褐色、浅粉和暗窗交代质感，周围几处浅色粒状痕迹把视线带到墙边。右下白字又把视线收回来。"
+    },
+    {
+      "key": "typography",
+      "label": "一个词把图像的立场说出来",
+      "description": "白色的 NIE! 只在右下占一小片位置，但字号大，笔画清楚，字行横向站稳。它与斜下的黑形相遇，使丢失的房屋和反战态度能够依次读到。"
+    },
+    {
+      "key": "form",
+      "label": "用一个物件转述电影的重量",
+      "description": "同一设计师为《最后阶段》画了一枝断茎的康乃馨，并放在有编号的条纹囚服前。华沙国家博物馆以盛放的花和折断的茎解释生命突然中断。单一物件能承接题材，也赋予画面可辨的形状。"
+    },
+    {
+      "key": "linework",
+      "label": "重复的曲线能让静止画面像有声音",
+      "description": "莱尼察为歌剧《沃采克》作的海报把一圈圈橙红、深红和亮粉色带围在张开的嘴周围。靠得很近的曲线把视线越推越紧，给舞台作品提供一种视觉声响。"
+    }
+  ],
+  "context": "二战后，国营电影发行机构 Film Polski 委托艺术家为上映电影设计海报。塔德乌什·特雷普科夫斯基在 1948 年为万达·雅库博夫斯卡的《最后阶段》制作电影海报，1952 年又创作反战海报《Nie!》。华沙美术学院同年设立分别由约瑟夫·姆罗什恰克与亨利克·托马谢夫斯基主持的两个海报教学单位。随后，设计者在电影、歌剧与戏剧的委托中扩展了用具象物件传递主题、情绪与声音的方式。2009 年纽约现代艺术博物馆从馆藏选出战后波兰海报，呈现这段传统的跨度。",
+  "people": [
+    {
+      "name": "塔德乌什·特雷普科夫斯基 Tadeusz Trepkowski",
+      "role": "波兰海报设计的早期代表，设计《最后阶段》和《Nie!》。"
+    },
+    {
+      "name": "亨利克·托马谢夫斯基 Henryk Tomaszewski",
+      "role": "海报设计师，1952 年起主持华沙美术学院的海报教学单位之一。"
+    },
+    {
+      "name": "扬·莱尼察 Jan Lenica",
+      "role": "设计华沙版贝尔格歌剧《沃采克》的海报。"
+    }
+  ],
+  "works": [
+    {
+      "id": "trepkowski-nie",
+      "title": "《Nie!》（不！）反战海报",
+      "creator": "塔德乌什·特雷普科夫斯基",
+      "year": "1952",
+      "sourceUrl": "https://digital.lib.buffalo.edu/items/show/438",
+      "image": {
+        "src": "/images/entries/2026-12-04-polish-poster-school-nie.jpg",
+        "alt": "蓝底海报上，一块巨大的黑色斜形内压着红褐色的残墙，右下角印有白色的 NIE!。",
+        "credit": "塔德乌什·特雷普科夫斯基（Tadeusz Trepkowski）设计，1952 年。布法罗大学图书馆波兰馆藏 LIB-009-03，扫描自 1978 年《Polski Plakat》图录。扫描全幅保存，局部为页面取景。",
+        "rights": "public_domain",
+        "sourceUrl": "https://digital.lib.buffalo.edu/items/show/438",
+        "licenseUrl": "https://rightsstatements.org/page/NoC-US/1.0/",
+        "permissionNote": "布法罗大学针对 LIB-009-03 数字扫描标注 No Copyright – United States 1.0。另以 Commons 上同一设计的另一图录扫描核对原属国公版标记及作者 1954 年去世记录。"
+      }
+    },
+    {
+      "id": "trepkowski-last-stage",
+      "title": "《最后阶段》（Ostatni etap）电影海报",
+      "creator": "塔德乌什·特雷普科夫斯基",
+      "year": "1948",
+      "sourceUrl": "https://cyfrowe.mnw.art.pl/pl/zbiory/1071808",
+      "image": null
+    },
+    {
+      "id": "lenica-wozzeck",
+      "title": "《沃采克》（Wozzeck）歌剧海报",
+      "creator": "扬·莱尼察",
+      "year": "1964",
+      "sourceUrl": "https://www.moma.org/collection/works/7203",
+      "image": null
+    },
+    {
+      "id": "tomaszewski-caesar",
+      "title": "《尤利乌斯·凯撒》（Juliusz Cezar）话剧海报",
+      "creator": "亨利克·托马谢夫斯基",
+      "year": "1971",
+      "sourceUrl": "https://www.moma.org/collection/works/125425",
+      "image": null
+    },
+    {
+      "id": "cieslewicz-prisoner",
+      "title": "《囚徒》（Więzień）歌剧海报",
+      "creator": "罗曼·切斯莱维奇",
+      "year": "1962",
+      "sourceUrl": "https://www.moma.org/collection/works/122665",
+      "image": null
+    }
+  ],
+  "comparison": {
+    "target": "《Nie!》与《最后阶段》",
+    "description": "两张海报都让一个小形状嵌进更大的视觉背景。《Nie!》以黑色剪影包住残墙，白色文字表明立场。《最后阶段》以囚服条纹与编号建立环境，让断茎的花承接影片的主题。前者让观众迅速读出态度，后者让观众在懂得背景后重新理解花。"
+  },
+  "applications": [
+    "电影或戏剧海报可以先选一个与题材有具体联系的物件，以破损、位置或比例变化让它承载情绪。",
+    "户外海报可以设计两次阅读。远处只需要看清轮廓和标题，走近再以细节补充关系。",
+    "文化活动海报可以将时间、地点集中到一处，留足图像面积，让标题与主图各自清楚。"
+  ],
+  "experiment": "选一部熟悉的电影，写一句它最打动你的地方。找一个与这句话有关的物件，画出黑白轮廓，再把另一种形状或纹理放进轮廓里。只加片名，分别以手机缩略图和纸面全尺寸查看。记下远看先看到的东西和走近后才读出的关系，调整一次形状或文字位置。",
+  "nextTopics": [
+    "华沙海报双年展的开端",
+    "扬·莱尼察怎样画出歌剧的声音",
+    "捷克斯洛伐克电影海报中的摄影拼贴"
+  ],
+  "relatedIds": [
+    "2026-10-06-bauhaus",
+    "2026-11-27-new-wave-typography",
+    "2026-11-13-futurist-typography"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-12-04-polish-poster-school-nie.jpg",
+    "alt": "蓝底海报上，一块巨大的黑色斜形内压着红褐色的残墙，右下角印有白色的 NIE!。",
+    "credit": "塔德乌什·特雷普科夫斯基（Tadeusz Trepkowski）设计，1952 年。布法罗大学图书馆波兰馆藏 LIB-009-03，扫描自 1978 年《Polski Plakat》图录。扫描全幅保存，局部为页面取景。",
+    "rights": "public_domain",
+    "sourceUrl": "https://digital.lib.buffalo.edu/items/show/438",
+    "licenseUrl": "https://rightsstatements.org/page/NoC-US/1.0/",
+    "permissionNote": "布法罗大学针对 LIB-009-03 数字扫描标注 No Copyright – United States 1.0。另以 Commons 上同一设计的另一图录扫描核对原属国公版标记及作者 1954 年去世记录。"
+  },
+  "sources": [
+    {
+      "title": "Polish Posters 1945–89",
+      "url": "https://www.moma.org/calendar/exhibitions/955",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对战后波兰海报涵盖电影、戏剧、歌剧与展览等，展览纳入《Nie!》。"
+    },
+    {
+      "title": "Kolekcja plakatu polskiego XX wieku",
+      "url": "https://plakat.mnw.art.pl/kolekcja/kolekcja-plakatu-polskiego/",
+      "publisher": "Muzeum Plakatu w Wilanowie / Muzeum Narodowe w Warszawie",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对华沙美术学院 1952 年设两个海报教学单位，及馆方对特雷普科夫斯基的压缩形式和符号运用的叙述。"
+    },
+    {
+      "title": "Richard Koszarski Polish Poster Collection",
+      "url": "https://www.oscars.org/margaret-herrick-library/collections/graphic-arts-collection/richard-koszarski-polish-poster",
+      "publisher": "Academy of Motion Picture Arts and Sciences, Margaret Herrick Library",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "交叉核对战后国营电影发行方 Film Polski 邀请平面艺术家制作电影海报，及馆藏涉及特雷普科夫斯基、托马谢夫斯基和莱尼察。"
+    },
+    {
+      "title": "Tadeusz Trepkowski",
+      "url": "https://culture.pl/en/artist/tadeusz-trepkowski",
+      "publisher": "Adam Mickiewicz Institute / Culture.pl",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对作者生卒年、作品《Nie!》创作于 1952 年，以及他兼做电影、戏剧和社会议题海报。"
+    },
+    {
+      "title": "Nie! (No!)",
+      "url": "https://www.moma.org/collection/works/7792",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对作者、1952 年作品年代及馆藏 626.1990 为石版印刷。展览解说将构图与二战造成的毁坏联系起来。此记录仅用于作品身份与历史背景。"
+    },
+    {
+      "title": "No!",
+      "url": "https://digital.lib.buffalo.edu/items/show/438",
+      "publisher": "University at Buffalo Libraries, Polish Collection",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对档号 LIB-009-03、图源版本为馆藏 1978 年海报图录中的忠实复制，以及具体文件标为 NO COPYRIGHT – UNITED STATES。直接下载 JPEG 并查看全幅。"
+    },
+    {
+      "title": "No Copyright - United States",
+      "url": "https://rightsstatements.org/page/NoC-US/1.0/",
+      "publisher": "RightsStatements.org",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对布法罗大学图档所链接的 NoC-US 1.0 法域范围。"
+    },
+    {
+      "title": "File:Tadeusz Trepkowski Nie! (2).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tadeusz_Trepkowski_Nie!_(2).jpg",
+      "publisher": "Wikimedia Commons",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "另一份 1958 年图录扫描记录，交叉核对同一作品设计及其原属国公版标记。本站采用布法罗大学的文件。"
+    },
+    {
+      "title": "Ostatni etap | Produkcja: P.P. Film Polski",
+      "url": "https://cyfrowe.mnw.art.pl/pl/zbiory/1071808",
+      "publisher": "Muzeum Narodowe w Warszawie",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对 1948 年电影海报、馆藏 Pl.3341/2 MNW、Film Polski 发行信息和断茎康乃馨的策展解读。馆页旧域名当前可转至馆方新域名并返回原记录。"
+    },
+    {
+      "title": "Wozzeck (Poster for Warsaw production of the 1914-22 opera by Alban Berg)",
+      "url": "https://www.moma.org/collection/works/7203",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对扬·莱尼察为华沙歌剧演出制作 1964 年海报及馆藏号 485.1987，另有权利人标记。"
+    },
+    {
+      "title": "Juliusz Cezar (Poster for a Warsaw performance of the Shakespeare play)",
+      "url": "https://www.moma.org/collection/works/125425",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对 1971 年石版海报、作者托马谢夫斯基、莎士比亚话剧在华沙演出的用途及馆藏号 389.2014。"
+    },
+    {
+      "title": "Wiezien (The Prisoner) (Poster for Warsaw production of the 1944 opera by Luigi Dallapiccola [1904-1975])",
+      "url": "https://www.moma.org/collection/works/122665",
+      "publisher": "The Museum of Modern Art",
+      "verifiedAt": "2026-12-04",
+      "verificationNote": "核对切斯莱维奇、1962 年、华沙歌剧制作的用途和馆藏展览身份。"
+    }
+  ],
+  "updatedAt": "2026-12-04T04:40:43+00:00"
+}
