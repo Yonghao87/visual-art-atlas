@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-07-helen-frankenthaler",
+  "date": "2026-12-07",
+  "status": "published",
+  "title": "海伦·弗兰肯塔勒｜让颜料像水一样渗透画布",
+  "subtitle": "从《山与海》到《Winter Map》，观察颜色怎样在画布上形成边界。",
+  "topicType": "artist",
+  "category": "world_painting",
+  "period": "20 世纪 50 年代起",
+  "regions": [
+    "美国"
+  ],
+  "tags": [
+    "海伦·弗兰肯塔勒",
+    "浸染",
+    "色域绘画",
+    "抽象绘画",
+    "边缘",
+    "画布"
+  ],
+  "summary": "弗兰肯塔勒将稀释颜料倒在未打底的平铺画布上，让画布的吸收参与塑造颜色。透过她的工作室肖像和《Winter Map》，可以理解材料如何影响色面，再用《山与海》和《Flood》的馆藏说明比较不同阶段的处理。",
+  "style_summary": "海伦·弗兰肯塔勒｜让颜料像水一样渗透画布-稀释颜料浸入画布，流动色面，透明度变化，软硬边相邻，布底参与构图",
+  "children": {
+    "ageRange": "5-7",
+    "title": "跟海伦·弗兰肯塔勒看颜色怎样走进画布",
+    "summary": "先认一认工作室里的画家，再看《Winter Map》上慢慢变浅的绿色边。颜色可以在布上留下深深浅浅的印子。",
+    "looking": "先看两张完整的图。黑白照片里的人是画家海伦。彩色的那张画叫《Winter Map》，可以读作《冬日地图》。中间是黄绿色，外面围着一片灰蓝和两道颜色深浅不同的边。",
+    "featuredWorkIds": [
+      "frankenthaler-studio",
+      "winter-map"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "画布可以铺在地上",
+          "paragraphs": [
+            "看看工作室的照片。海伦身后挂着几把宽刷子，旁边的架上放着许多罐子。画家可以拿刷子画，也可以让稀稀的颜料自己沿着布散开。",
+            "海伦做过这样一种尝试。她把画布铺在地上，把调稀的颜色倒到布上。布有很细的线，一根根交错。颜色会走进线和线之间，这就叫浸染。"
+          ]
+        },
+        {
+          "title": "沿着绿色的边慢慢看",
+          "paragraphs": [
+            "在《冬日地图》上，把目光放到中央绿色的左下角。那里伸出一个圆圆的角，最外面偏黄，往里一点才是绿。顺着边走，有的地方向外鼓起来，有的地方又凹进去。",
+            "现在再看整张画。绿色的边弯来弯去，灰蓝色外面的边却大多接近直线。弯弯的一块放在方方的颜色中间，眼睛可以先沿着它绕一圈，再停在一圈浅色上。"
+          ]
+        },
+        {
+          "title": "颜色留在布上的样子",
+          "paragraphs": [
+            "这幅画有地图的名字。黄绿的形状也可以让人想到水边，或只是让你觉得像一块正在展开的颜色。",
+            "以后洗手时，可以留意水碰到干棉布的位置。湿的地方会深一点，边上慢慢变浅。棉布吸水的样子，能帮我们想象画布怎样接住稀稀的颜料。"
+          ]
+        }
+      ],
+      "reflection": "沿着画里绿色的边走了一圈，你有什么感觉？可以说一个词，也可以让手在空中做个动作。"
+    },
+    "takeaway": "看一块颜色时，可以从最深的地方看到边上，再回到整张画，看看它和旁边的颜色怎样相遇。",
+    "parentNote": "先欣赏工作室肖像和整幅画，再用文字指到绿色左下边缘。《Winter Map》是布面丙烯，具体用笔和倾倒步骤以馆方可核对的资料为准。全图尺寸适合看色面关系，页面使用馆方原图完整展示。"
+  },
+  "context": "弗兰肯塔勒（1928–2011）活跃于战后美国抽象绘画。1952 年的《山与海》以未打底画布、稀释油彩和炭笔展开她的浸染实验。馆方资料将平铺画布的处理与她看过的波洛克绘画相联系。1960 年代初她开始采用丙烯，颜料的干燥和渗入特性改变了色面的清晰程度。1965 年《Winter Map》只有约半米见方，1967 年《Flood》则超过三米宽，两者把流动和框定色面的关系带到不同尺度。",
+  "visualFeatures": [
+    {
+      "key": "material",
+      "label": "画布吸收如何参与造型",
+      "description": "未打底画布会让稀释的颜料进入织物，《山与海》的裸布也成为画面的一部分。相较于以不透明色覆盖底面，吸收和流动能在一次落色过程中留下深浅。"
+    },
+    {
+      "key": "linework",
+      "label": "柔软边缘旁仍可以有清楚界线",
+      "description": "《Winter Map》中央形体外围有淡黄过渡，灰蓝色块与近似方形的浅色边带相接。画面允许细微渐变和较直接的色面划分一起出现。"
+    },
+    {
+      "key": "color",
+      "label": "邻色改变中央色面的明度",
+      "description": "灰蓝包着偏黄的绿，深蓝又包着整幅作品的浅边。冷暖与明暗对照从内向外改变，画面读法随观看顺序移动。"
+    },
+    {
+      "key": "composition",
+      "label": "保留空隙与颜色的重量",
+      "description": "《山与海》的颜色块间有可见的布底，线与颜色各有移动的空间。《Flood》则用成片颜色建立纵向层次。色彩面积及留白共同调节视觉重量。"
+    },
+    {
+      "key": "texture",
+      "label": "材料记录与屏幕所见各有依据",
+      "description": "惠特尼美术馆在《Flood》的作品说明中明确描述可见的布纹。本站所用《Winter Map》图像可读到整体边界和色差，具体纤维与上色先后要参照原作及技术研究。"
+    }
+  ],
+  "people": [
+    {
+      "name": "海伦·弗兰肯塔勒 Helen Frankenthaler",
+      "role": "美国抽象画家，探索颜料浸染、色面与画布的关系。"
+    },
+    {
+      "name": "林恩·吉尔伯特 Lynn Gilbert",
+      "role": "拍摄本篇 1978 年的工作室肖像。"
+    }
+  ],
+  "works": [
+    {
+      "id": "winter-map",
+      "title": "《Winter Map》（冬日地图）",
+      "creator": "海伦·弗兰肯塔勒",
+      "year": "1965",
+      "sourceUrl": "https://contemporaryartsociety.org/objects/winter-map-1965",
+      "image": {
+        "src": "/images/entries/2026-10-28-color-field-winter-map.jpg",
+        "alt": "不规则的黄绿色形状占据画心，周围依次围着灰蓝色、浅色边带和深蓝外缘，右下有签名。",
+        "credit": "Helen Frankenthaler，《Winter Map》，1965，The Hunterian, University of Glasgow，GLAHA:43532。© Estate of Helen Frankenthaler / ARS, NY and DACS, London 2026。图像由 The Hunterian 提供。按 CAS 作品页的教育用途复制许可完整展示。",
+        "rights": "permission_granted",
+        "sourceUrl": "https://contemporaryartsociety.org/objects/winter-map-1965",
+        "permissionNote": "CAS 单件页面写明个人及教育用途可复制，并禁止商业复制、出租及出借。本档案用于非商业美育。沿用同一完整馆方文件，保留作品版权和图像来源署名。"
+      }
+    },
+    {
+      "id": "frankenthaler-studio",
+      "title": "海伦·弗兰肯塔勒在工作室的肖像",
+      "creator": "林恩·吉尔伯特",
+      "year": "1978",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C2%A9lynngilbert_Helen_Frankenthaler_1978.jpg",
+      "image": {
+        "src": "/images/entries/2026-12-07-helen-frankenthaler-studio.jpg",
+        "alt": "黑白照片中，弗兰肯塔勒站在工作室的水槽旁，身后挂着宽刷子，右侧架子上放着一排排容器。",
+        "credit": "林恩·吉尔伯特（Lynn Gilbert）摄，1978 年。Wikimedia Commons，CC BY-SA 4.0。原文件全幅保存，站点卡片按版式取景；显示中的裁切保留同一许可。",
+        "rights": "cc_licensed",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C2%A9lynngilbert_Helen_Frankenthaler_1978.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "permissionNote": "摄影师以自己的作品发布此扫描，署名与文件元数据一致，按 CC BY-SA 4.0 转载。照片主体为画家及工作室用具。"
+      }
+    },
+    {
+      "id": "mountains-and-sea",
+      "title": "《Mountains and Sea》（山与海）",
+      "creator": "海伦·弗兰肯塔勒",
+      "year": "1952",
+      "sourceUrl": "https://www.frankenthalerfoundation.org/art/mountains-and-sea-by-helen-frankenthaler",
+      "image": null
+    },
+    {
+      "id": "the-bay",
+      "title": "《The Bay》（海湾）",
+      "creator": "海伦·弗兰肯塔勒",
+      "year": "1963",
+      "sourceUrl": "https://dia.org/collection/bay/45380",
+      "image": null
+    },
+    {
+      "id": "flood",
+      "title": "《Flood》（洪水）",
+      "creator": "海伦·弗兰肯塔勒",
+      "year": "1967",
+      "sourceUrl": "https://whitney.org/collection/works/2879",
+      "image": null
+    }
+  ],
+  "comparison": {
+    "target": "《山与海》与《Winter Map》",
+    "description": "《山与海》让炭线、浅薄油彩和可见的布底一起组织大尺幅画面。《Winter Map》把不规则中心放进较齐整的色带，边界之间的区别在小尺幅中就能看清。"
+  },
+  "applications": [
+    "绘画试样可比较不同吸收程度的纸面或织物，记录同一颜色落下后边缘如何改变。",
+    "版面底图可把不规则色面放在清楚的矩形区域里，用边缘差异引导视线。",
+    "展示与教学可先看全幅的面积关系，再凭有依据的技术资料解释材质与步骤。"
+  ],
+  "experiment": "在防水托盘上放一块素棉布和一小片防水纸。各滴同样多的水性可洗颜料，等待边缘变化。记录哪里停住、哪里继续扩散。另用同一颜色在干棉布和微湿棉布上各做一次，比较不同吸收条件对边缘的影响。",
+  "nextTopics": [
+    "莫里斯·路易斯如何利用重力形成色带",
+    "画布底层怎样影响颜料吸收",
+    "弗兰肯塔勒的木刻层次"
+  ],
+  "relatedIds": [
+    "2026-10-28-color-field",
+    "2026-10-08-impressionism",
+    "2026-10-07-digital-painting"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-12-07-helen-frankenthaler-studio.jpg",
+    "alt": "黑白照片中，弗兰肯塔勒站在工作室的水槽旁，身后挂着宽刷子，右侧架子上放着一排排容器。",
+    "credit": "林恩·吉尔伯特（Lynn Gilbert）摄，1978 年。Wikimedia Commons，CC BY-SA 4.0。原文件全幅保存，站点卡片按版式取景；显示中的裁切保留同一许可。",
+    "rights": "cc_licensed",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C2%A9lynngilbert_Helen_Frankenthaler_1978.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "permissionNote": "摄影师以自己的作品发布此扫描，署名与文件元数据一致，按 CC BY-SA 4.0 转载。照片主体为画家及工作室用具。"
+  },
+  "sources": [
+    {
+      "title": "Helen Frankenthaler",
+      "url": "https://whitney.org/artists/452",
+      "publisher": "Whitney Museum of American Art",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "使用馆方艺术家条目，交叉核对 1952 年将稀释油彩倒到平铺未打底画布的浸染方法，以及 1960 年代初将丙烯加入材料实验。"
+    },
+    {
+      "title": "Mountains and Sea, Helen Frankenthaler",
+      "url": "https://www.nga.gov/node/856101",
+      "publisher": "National Gallery of Art",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对作品年代、画面大色面与炭笔痕迹的关系，及题材线索与 1952 年加拿大新斯科舍旅行的关联。"
+    },
+    {
+      "title": "Mountains and Sea, 1952",
+      "url": "https://www.frankenthalerfoundation.org/art/mountains-and-sea-by-helen-frankenthaler",
+      "publisher": "Helen Frankenthaler Foundation",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对该画为布面油彩与炭笔，1952 年，基金会所藏并长期借展至华盛顿国家美术馆。"
+    },
+    {
+      "title": "Winter Map (1965)",
+      "url": "https://contemporaryartsociety.org/objects/winter-map-1965",
+      "publisher": "Contemporary Art Society / The Hunterian",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对 1965 年布面丙烯、45.7 × 45.7 厘米、GLAHA:43532 和 1968 年赠藏信息，并复核单件页教育用途复制许可、作品与图片署名。"
+    },
+    {
+      "title": "Gallery 1 Large Print Labels",
+      "url": "https://www.gla.ac.uk/media/Media_933913_smxx.pdf#page=25",
+      "publisher": "The Hunterian, University of Glasgow",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "第 25 页核对《Winter Map》馆号和材质。馆签解释画家如何对平铺、未打底画布滴淋稀释颜料，也解释画面和风景联想。区分作家方法与此画的具体材料记录。"
+    },
+    {
+      "title": "Copyright Policy",
+      "url": "https://contemporaryartsociety.org/copyright-policy",
+      "publisher": "Contemporary Art Society",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "CAS 说明不持有网站所有作品与图像的权利，须查单件版权和图像署名行；本篇依据《Winter Map》单件的教育复制说明。"
+    },
+    {
+      "title": "File:©lynngilbert Helen Frankenthaler 1978.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%C2%A9lynngilbert_Helen_Frankenthaler_1978.jpg",
+      "publisher": "Lynn Gilbert / Wikimedia Commons",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "摄影师自行发布的工作室肖像，标为 1978 年 1 月 4 日，原文件 600 × 886，CC BY-SA 4.0。检查原图和文件元数据。"
+    },
+    {
+      "title": "Attribution-ShareAlike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对署名、许可链接、改动标注及同方式共享条款。"
+    },
+    {
+      "title": "The Bay",
+      "url": "https://dia.org/collection/bay/45380",
+      "publisher": "Detroit Institute of Arts",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对 1963 年布面丙烯《The Bay》及馆方实际作品页面。"
+    },
+    {
+      "title": "Flood",
+      "url": "https://whitney.org/collection/works/2879",
+      "publisher": "Whitney Museum of American Art",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对 1967 年布面丙烯、馆号 68.12、315.6 × 356.9 厘米及馆方对平铺画布、稀释颜料和显露布纹的材料说明。"
+    }
+  ],
+  "updatedAt": "2026-12-07T04:39:20+00:00"
+}

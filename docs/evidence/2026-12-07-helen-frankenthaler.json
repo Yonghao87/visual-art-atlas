@@ -1,0 +1,239 @@
+{
+  "entryId": "2026-12-07-helen-frankenthaler",
+  "date": "2026-12-07",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-12-07/frankenthaler",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "c504fce8-76fd-4793-9cc6-526ff9a25f6a",
+    "volume": "031",
+    "capturedAt": "2026-11-11T09:39:25.772Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "handoffReview": "源聊天未出现 Vol.038 之后的完整档案。Vol.008 原文与身份已恢复并归档，因同主题指向已部署的 Vol.028。Vol.007 仍暂缓。本篇恢复 Vol.031 的可用作品图片并补充工作室照片。",
+  "taxonomy": {
+    "selected": "world_painting",
+    "before": {
+      "product_design": 6,
+      "fashion_craft": 5,
+      "graphic_design": 8,
+      "world_painting": 8,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3
+    },
+    "after": {
+      "product_design": 6,
+      "fashion_craft": 5,
+      "graphic_design": 8,
+      "world_painting": 9,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3
+    }
+  },
+  "sources": [
+    {
+      "title": "Helen Frankenthaler",
+      "url": "https://whitney.org/artists/452",
+      "publisher": "Whitney Museum of American Art",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "使用馆方艺术家条目，交叉核对 1952 年将稀释油彩倒到平铺未打底画布的浸染方法，以及 1960 年代初将丙烯加入材料实验。"
+    },
+    {
+      "title": "Mountains and Sea, Helen Frankenthaler",
+      "url": "https://www.nga.gov/node/856101",
+      "publisher": "National Gallery of Art",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对作品年代、画面大色面与炭笔痕迹的关系，及题材线索与 1952 年加拿大新斯科舍旅行的关联。"
+    },
+    {
+      "title": "Mountains and Sea, 1952",
+      "url": "https://www.frankenthalerfoundation.org/art/mountains-and-sea-by-helen-frankenthaler",
+      "publisher": "Helen Frankenthaler Foundation",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对该画为布面油彩与炭笔，1952 年，基金会所藏并长期借展至华盛顿国家美术馆。"
+    },
+    {
+      "title": "Winter Map (1965)",
+      "url": "https://contemporaryartsociety.org/objects/winter-map-1965",
+      "publisher": "Contemporary Art Society / The Hunterian",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对 1965 年布面丙烯、45.7 × 45.7 厘米、GLAHA:43532 和 1968 年赠藏信息，并复核单件页教育用途复制许可、作品与图片署名。"
+    },
+    {
+      "title": "Gallery 1 Large Print Labels",
+      "url": "https://www.gla.ac.uk/media/Media_933913_smxx.pdf#page=25",
+      "publisher": "The Hunterian, University of Glasgow",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "第 25 页核对《Winter Map》馆号和材质。馆签解释画家如何对平铺、未打底画布滴淋稀释颜料，也解释画面和风景联想。区分作家方法与此画的具体材料记录。"
+    },
+    {
+      "title": "Copyright Policy",
+      "url": "https://contemporaryartsociety.org/copyright-policy",
+      "publisher": "Contemporary Art Society",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "CAS 说明不持有网站所有作品与图像的权利，须查单件版权和图像署名行；本篇依据《Winter Map》单件的教育复制说明。"
+    },
+    {
+      "title": "File:©lynngilbert Helen Frankenthaler 1978.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%C2%A9lynngilbert_Helen_Frankenthaler_1978.jpg",
+      "publisher": "Lynn Gilbert / Wikimedia Commons",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "摄影师自行发布的工作室肖像，标为 1978 年 1 月 4 日，原文件 600 × 886，CC BY-SA 4.0。检查原图和文件元数据。"
+    },
+    {
+      "title": "Attribution-ShareAlike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publisher": "Creative Commons",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对署名、许可链接、改动标注及同方式共享条款。"
+    },
+    {
+      "title": "The Bay",
+      "url": "https://dia.org/collection/bay/45380",
+      "publisher": "Detroit Institute of Arts",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对 1963 年布面丙烯《The Bay》及馆方实际作品页面。"
+    },
+    {
+      "title": "Flood",
+      "url": "https://whitney.org/collection/works/2879",
+      "publisher": "Whitney Museum of American Art",
+      "verifiedAt": "2026-12-07",
+      "verificationNote": "核对 1967 年布面丙烯、馆号 68.12、315.6 × 356.9 厘米及馆方对平铺画布、稀释颜料和显露布纹的材料说明。"
+    }
+  ],
+  "images": [
+    {
+      "repositoryPath": "public/images/entries/2026-10-28-color-field-winter-map.jpg",
+      "object": "Helen Frankenthaler, Winter Map, 1965, Acrylic on canvas, GLAHA:43532",
+      "width": 800,
+      "height": 797,
+      "sourceUrl": "https://contemporaryartsociety.org/objects/winter-map-1965",
+      "downloadUrl": "https://contemporaryartsociety.org/sites/default/files/styles/original/public/object-images/frankenthaler-helen-winter-map-hunterian-1968.jpg?itok=54ZzyajZ",
+      "rights": "permission_granted",
+      "rightsScope": "CAS 单件页面写明个人及教育用途可复制，并禁止商业复制、出租及出借。本档案用于非商业美育。沿用同一完整馆方文件，保留作品版权和图像来源署名。",
+      "credit": "Helen Frankenthaler，《Winter Map》，1965，The Hunterian, University of Glasgow，GLAHA:43532。© Estate of Helen Frankenthaler / ARS, NY and DACS, London 2026。图像由 The Hunterian 提供。按 CAS 作品页的教育用途复制许可完整展示。",
+      "rightsPolicyUrl": "https://contemporaryartsociety.org/copyright-policy",
+      "changes": "复用本库此前已收录的教育用途全幅文件，今日下载单件页图档核对两份 SHA-256 相同。出版页面完整展示。原图可读，保持 800 × 797，不另设局部。",
+      "sha256": "97136854396df70e01c3e2f4eb485ea6c4fe8b089c57cb11bf380ce81860d475",
+      "visuallyInspected": true
+    },
+    {
+      "repositoryPath": "public/images/entries/2026-12-07-helen-frankenthaler-studio.jpg",
+      "object": "Helen Frankenthaler in her studio, Lynn Gilbert, 1978-01-04",
+      "width": 600,
+      "height": 886,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C2%A9lynngilbert_Helen_Frankenthaler_1978.jpg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/%C2%A9lynngilbert_Helen_Frankenthaler_1978.jpg",
+      "rights": "cc_licensed",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsScope": "摄影师以自己的作品发布此扫描，署名与文件元数据一致，按 CC BY-SA 4.0 转载。照片主体为画家及工作室用具。",
+      "credit": "林恩·吉尔伯特（Lynn Gilbert）摄，1978 年。Wikimedia Commons，CC BY-SA 4.0。原文件全幅保存，站点卡片按版式取景；显示中的裁切保留同一许可。",
+      "changes": "使用摄影师发布的 600 × 886 历史扫描，肉眼可辨画家和用具；保留原文件，不增像素、不另设局部。详情图片保持全幅。",
+      "sha256": "7d11bd62fa859d784ed2dfb65ae8a484f9dbee9a9997c7e934419f427dbcfdde",
+      "visuallyInspected": true
+    }
+  ],
+  "linkedOnly": [
+    {
+      "object": "《Mountains and Sea》（山与海）",
+      "sourceUrl": "https://www.frankenthalerfoundation.org/art/mountains-and-sea-by-helen-frankenthaler",
+      "reason": "作品原图保留机构入口"
+    },
+    {
+      "object": "《The Bay》（海湾）",
+      "sourceUrl": "https://dia.org/collection/bay/45380",
+      "reason": "作品原图保留机构入口"
+    },
+    {
+      "object": "《Flood》（洪水）",
+      "sourceUrl": "https://whitney.org/collection/works/2879",
+      "reason": "作品原图保留机构入口"
+    }
+  ],
+  "newFiles": [
+    "src/data/entries/2026-12-07-helen-frankenthaler.json",
+    "public/images/entries/2026-12-07-helen-frankenthaler-studio.jpg",
+    "docs/evidence/2026-12-07-helen-frankenthaler.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-12-07-helen-frankenthaler.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "visualReview": [
+      {
+        "edition": "adult",
+        "width": 390,
+        "screenshots": [
+          "390-adult-winter-map.png",
+          "390-adult-frankenthaler-studio.png",
+          "390-adult-cover.png"
+        ]
+      },
+      {
+        "edition": "family",
+        "width": 390,
+        "screenshots": [
+          "390-family-winter-map.png",
+          "390-family-frankenthaler-studio.png",
+          "390-family-lesson.png"
+        ]
+      },
+      {
+        "edition": "adult",
+        "width": 1440,
+        "screenshots": [
+          "1440-adult-winter-map.png",
+          "1440-adult-frankenthaler-studio.png",
+          "1440-adult-cover.png"
+        ]
+      },
+      {
+        "edition": "family",
+        "width": 1440,
+        "screenshots": [
+          "1440-family-winter-map.png",
+          "1440-family-frankenthaler-studio.png",
+          "1440-family-lesson.png"
+        ]
+      }
+    ]
+  }
+}
