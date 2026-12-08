@@ -1,0 +1,236 @@
+{
+  "entryId": "2026-12-08-mary-blair",
+  "date": "2026-12-08",
+  "status": "verified-for-publication",
+  "candidateDirectory": "/private/tmp/visual-art-atlas-daily/2026-12-08/mary-blair",
+  "topicHandoff": {
+    "sourceConversationId": "6ac86c83-d910-83ec-99ee-a9f968934e76",
+    "sourceMessageId": "f1390f8a-1cc1-45bc-8ba9-f6bbef7c7d1e",
+    "volume": "007",
+    "capturedAt": "2026-10-26T01:15:01.825Z",
+    "sourceChatUrl": "https://chatgpt.com/c/6ac86c83-d910-83ec-99ee-a9f968934e76"
+  },
+  "handoffReview": "固定源聊天未出现 Vol.038 之后的完整新篇。Vol.007 原文和身份已归档。布莱尔原作仍为链接参考，恢复出版依据为证据明确、与动画制作有历史关联的同场景原著图版。",
+  "taxonomy": {
+    "selected": "graphic_design",
+    "before": {
+      "product_design": 6,
+      "fashion_craft": 5,
+      "graphic_design": 8,
+      "world_painting": 9,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3
+    },
+    "after": {
+      "product_design": 6,
+      "fashion_craft": 5,
+      "graphic_design": 9,
+      "world_painting": 9,
+      "eastern_art": 4,
+      "digital_art": 2,
+      "architecture": 3
+    }
+  },
+  "sources": [
+    {
+      "title": "A Look Back at Alice in Wonderland, the Walt Disney Classic",
+      "url": "https://fans.disneylandparis.com/en/a-look-back-at-alice-in-wonderland-the-walt-disney-classic/",
+      "publisher": "Disneyland Paris News",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对 1951 年改编、制作早期曾贴近坦尼尔原著插图，后由布莱尔塑造影片的视觉面貌。并未指定本篇选用的彩图版本为工作室底本。"
+    },
+    {
+      "title": "Painting Dreams with Mary Blair",
+      "url": "https://www.waltdisney.org/blog/painting-dreams-mary-blair",
+      "publisher": "Walt Disney Family Museum",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对布莱尔 1940 年受聘、1941 年参与中南美洲考察及其为《仙履奇缘》《爱丽丝梦游仙境》做视觉开发。"
+    },
+    {
+      "title": "5 Storytelling Moments with Mary Blair",
+      "url": "https://www.waltdisney.org/blog/5-storytelling-moments-mary-blair",
+      "publisher": "Walt Disney Family Museum",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对概念画在故事、角色与场景之间的作用，并核对爱丽丝落入兔洞概念画及其 © Disney 署名。"
+    },
+    {
+      "title": "Mary Blair’s Wonderland: Imagining Disney’s Alice",
+      "url": "https://hilbertmuseum.org/mary-blairs-wonderland/",
+      "publisher": "Hilbert Museum of California Art, Chapman University",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对由玛丽·普拉特策展的展览说明，以及布莱尔以大胆色彩和简化形状构思场景、最终动画的人物与背景继承不同。"
+    },
+    {
+      "title": "Disney’s Mary Blair: A Genius of Color and Style",
+      "url": "https://d27xrzeiyowx7g.cloudfront.net/wp-content/uploads/2024/03/Hilbert-Museum-Supplement-3.11.24.pdf#page=5",
+      "publisher": "Hilbert Museum of California Art, Chapman University",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "实看 PDF 第 5 页左下所刊希尔伯特藏布莱尔茶会概念画。核对图注为《爱丽丝梦游仙境》的 1951 年概念画、板上水粉，并观察弯曲粉桌、暗背景、红橙椅背与浅色蒸汽。该图只保留出处。"
+    },
+    {
+      "title": "Look Closer: The Art of Cinderella",
+      "url": "https://www.waltdisney.org/blog/look-closer-art-cinderella",
+      "publisher": "Walt Disney Family Museum",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对影片 1950 年上映、布莱尔负责色彩与造型，以及馆方对柔和色彩和曲线造型的解读。"
+    },
+    {
+      "title": "“it’s a small world” Concept Art by Disney Legend Mary Blair",
+      "url": "https://d23.com/gallery/small-world-concept-art-disney-legend-mary-blair-gallery/",
+      "publisher": "D23 / Disney",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对官方发布的布莱尔项目概念图，与动画概念画分开标识。"
+    },
+    {
+      "title": "The nursery “Alice”",
+      "url": "https://ufdc.ufl.edu/UF00076726/00001/1j",
+      "publisher": "George A. Smathers Libraries, University of Florida",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对 Baldwin 馆藏 UF00076726/00001，编目为 1890，原插图由坦尼尔创作、版由埃德蒙·埃文斯制印。该馆不主张此册版权，标注推定公版。"
+    },
+    {
+      "title": "The Nursery “Alice”",
+      "url": "https://www.gutenberg.org/ebooks/55040",
+      "publisher": "Project Gutenberg",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对电子书 55040 标记美国公版，图源来自佛罗里达大学与 Internet Archive 的儿童图书馆资料。"
+    },
+    {
+      "title": "The Nursery “Alice” · Chapter X, The Mad Tea-Party",
+      "url": "https://www.gutenberg.org/cache/epub/55040/pg55040-images.html#Page_37",
+      "publisher": "Project Gutenberg",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对第十章茶会彩图与整幅下载的绑定。电子底本扉页印 1889，另记 1890 馆藏编目，避免混称作品版次。"
+    }
+  ],
+  "images": [
+    {
+      "repositoryPath": "public/images/entries/2026-12-08-mary-blair-tenniel-tea-party.jpg",
+      "object": "John Tenniel, The Mad Tea-Party, Macmillan People’s Edition, chapter X. Project Gutenberg 55040, image i_051.jpg.",
+      "width": 1068,
+      "height": 800,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/55040/pg55040-images.html#Page_37",
+      "downloadUrl": "https://www.gutenberg.org/cache/epub/55040/images/i_051.jpg",
+      "rights": "public_domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "rightsScope": "Project Gutenberg 55040 标注美国公版，佛罗里达大学历史儿童文学馆的书目也将该册标为推定公版。展示的是坦尼尔为同一故事所作的历史彩图。",
+      "credit": "约翰·坦尼尔（John Tenniel）绘，埃德蒙·埃文斯（Edmund Evans）制印。《The Nursery “Alice”》第十章插图，Macmillan 版。数字图源为 Project Gutenberg 55040。全幅照录，亲子局部由页面放大取景。",
+      "identityCheck": "对照扉页、正文及出版方图档，实际查看原图。迪士尼制作回顾明确指出团队早期与坦尼尔插图的关系，该选图为同场景历史参照；无证据指明团队使用本册版本。",
+      "changes": "发布文件与下载文件字节一致。仅由前端显示整图和局部，不另生成或放大原文件。",
+      "resolutionException": "原档长边 1068 像素，纸纹、杯口和明暗在手机与桌面实读清楚，局部范围覆盖可辨画面，无上采样。",
+      "sha256": "5bcc16fce50a091fca5356d458dbb79363258a0df45e9b225fb0224f392e77e3",
+      "originalSha256": "5bcc16fce50a091fca5356d458dbb79363258a0df45e9b225fb0224f392e77e3",
+      "detail": {
+        "workId": "tenniel-mad-tea-party",
+        "imageWidth": 1068,
+        "imageHeight": 800,
+        "x": 44,
+        "y": 375,
+        "width": 600,
+        "height": 226,
+        "alt": "爱丽丝伸出的手、银灰茶壶和一排橙褐色杯碟。近处的浅色桌布垂到画面下方。",
+        "caption": "同一张插图的局部。亮桌布把杯碟连在一起，杯口用椭圆线画出，深线给杯身添上阴影。"
+      },
+      "visuallyInspected": true
+    }
+  ],
+  "linkedOnly": [
+    {
+      "object": "《爱丽丝梦游仙境》茶会概念画（希尔伯特藏）",
+      "sourceUrl": "https://d27xrzeiyowx7g.cloudfront.net/wp-content/uploads/2024/03/Hilbert-Museum-Supplement-3.11.24.pdf#page=5",
+      "reason": "保留机构公开的作品出处及原画查看入口。"
+    },
+    {
+      "object": "《仙履奇缘》概念画（博物馆展示）",
+      "sourceUrl": "https://www.waltdisney.org/blog/look-closer-art-cinderella",
+      "reason": "保留机构公开的作品出处及原画查看入口。"
+    },
+    {
+      "object": "《小小世界》概念设计（官方图集）",
+      "sourceUrl": "https://d23.com/gallery/small-world-concept-art-disney-legend-mary-blair-gallery/",
+      "reason": "保留机构公开的作品出处及原画查看入口。"
+    }
+  ],
+  "newFiles": [
+    "src/data/entries/2026-12-08-mary-blair.json",
+    "public/images/entries/2026-12-08-mary-blair-tenniel-tea-party.jpg",
+    "docs/evidence/2026-12-08-mary-blair.json"
+  ],
+  "validation": {
+    "status": "passed",
+    "commands": [
+      {
+        "command": "npm run validate:daily -- src/data/entries/2026-12-08-mary-blair.json",
+        "exitCode": 0,
+        "log": "check-1.log"
+      },
+      {
+        "command": "npm run validate:content",
+        "exitCode": 0,
+        "log": "check-2.log"
+      },
+      {
+        "command": "npm run check",
+        "exitCode": 0,
+        "log": "check-3.log"
+      },
+      {
+        "command": "npm test",
+        "exitCode": 0,
+        "log": "check-4.log"
+      },
+      {
+        "command": "npm run build",
+        "exitCode": 0,
+        "log": "check-5.log"
+      },
+      {
+        "command": "npm run test:e2e",
+        "exitCode": 0,
+        "log": "check-6.log"
+      },
+      {
+        "command": "git diff --check",
+        "exitCode": 0,
+        "log": "check-7.log"
+      }
+    ],
+    "visualReview": [
+      {
+        "edition": "adult",
+        "width": 390,
+        "screenshots": [
+          "390-adult-tenniel-mad-tea-party.png",
+          "390-adult-cover.png"
+        ]
+      },
+      {
+        "edition": "family",
+        "width": 390,
+        "screenshots": [
+          "390-family-tenniel-mad-tea-party.png",
+          "390-family-detail.png",
+          "390-family-lesson.png"
+        ]
+      },
+      {
+        "edition": "adult",
+        "width": 1440,
+        "screenshots": [
+          "1440-adult-tenniel-mad-tea-party.png",
+          "1440-adult-cover.png"
+        ]
+      },
+      {
+        "edition": "family",
+        "width": 1440,
+        "screenshots": [
+          "1440-family-tenniel-mad-tea-party.png",
+          "1440-family-detail.png",
+          "1440-family-lesson.png"
+        ]
+      }
+    ]
+  }
+}

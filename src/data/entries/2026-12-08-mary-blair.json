@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08-mary-blair",
+  "date": "2026-12-08",
+  "status": "published",
+  "title": "玛丽·布莱尔｜用色彩讲故事的动画概念艺术",
+  "subtitle": "对照坦尼尔笔下的茶会与布莱尔的动画概念画，看配色怎样改变同一个场景。",
+  "topicType": "artist",
+  "category": "graphic_design",
+  "period": "20 世纪 40–70 年代，含 19 世纪原著参照",
+  "regions": [
+    "美国",
+    "英国"
+  ],
+  "tags": [
+    "动画美术",
+    "插画",
+    "概念设计",
+    "色彩",
+    "场景设计",
+    "绘本"
+  ],
+  "summary": "玛丽·布莱尔用大胆配色和简化形状构思动画场景。《爱丽丝梦游仙境》的茶会适合对照这个方法：坦尼尔画出人物、杯碟与浅色桌布，布莱尔用弯曲的粉桌、暗背景和蒸汽线重新分配视线。本站展示公版原著彩图，布莱尔原作可通过馆方资料查看。",
+  "style_summary": "玛丽·布莱尔｜用色彩讲故事的动画概念艺术-高对比配色，几何色块，弯曲轮廓，剪影分层，色彩引导叙事",
+  "context": "玛丽·布莱尔（1911–1978）于 1940 年受聘于迪士尼，1941 年参与中南美洲考察。她为《仙履奇缘》和《爱丽丝梦游仙境》等影片做视觉开发，也参与后来《小小世界》的设计。迪士尼官方制作回顾指出，《爱丽丝梦游仙境》早期设计曾接近约翰·坦尼尔的原著插图，布莱尔的构思随后塑造了影片的色彩和场景气质。希尔伯特博物馆指出，团队在最终人设上仍使用其惯用的较圆润造型，概念画可以通过色彩、环境与气氛影响成片。",
+  "children": {
+    "ageRange": "5-7",
+    "title": "跟玛丽·布莱尔看爱丽丝的茶桌怎样变了颜色",
+    "summary": "玛丽·布莱尔为动画画过茶会。我们先看约翰·坦尼尔画在书里的茶会，再听听同一幕到了布莱尔笔下，颜色和形状是怎样变的。",
+    "looking": "先看整张书本插图。爱丽丝坐在左边的绿椅上，另一头有人戴着高帽。白色桌布把画面下半部连在一起，杯子和碟子排在上面。",
+    "featuredWorkIds": [
+      "tenniel-mad-tea-party"
+    ],
+    "lesson": {
+      "sections": [
+        {
+          "title": "同一个茶会可以有好几种画法",
+          "paragraphs": [
+            "约翰·坦尼尔为爱丽丝的故事画过插图。过了许多年，动画团队把这个故事搬进电影。玛丽·布莱尔画了概念画。概念画是在动画完成前，先试一试人物待在哪里、画面可以是什么颜色的图。"
+          ]
+        },
+        {
+          "title": "让眼睛沿着茶桌走一走",
+          "detail": {
+            "workId": "tenniel-mad-tea-party",
+            "imageWidth": 1068,
+            "imageHeight": 800,
+            "x": 44,
+            "y": 375,
+            "width": 600,
+            "height": 226,
+            "alt": "爱丽丝伸出的手、银灰茶壶和一排橙褐色杯碟。近处的浅色桌布垂到画面下方。",
+            "caption": "同一张插图的局部。亮桌布把杯碟连在一起，杯口用椭圆线画出，深线给杯身添上阴影。"
+          },
+          "paragraphs": [
+            "看这一小块。爱丽丝的手伸向桌面，旁边有茶壶和杯碟。杯口像压扁的小圆，杯身底下颜色较深。凉凉的银灰和暖暖的橙褐色在浅桌布上看得很清楚。",
+            "再看整张图，浅色桌面从爱丽丝这边一直通到帽匠那边。我们的眼睛顺着杯子和桌边走，就能把隔在两头的人看进同一幕。"
+          ]
+        },
+        {
+          "title": "粉色桌子和会转弯的蒸汽",
+          "paragraphs": [
+            "布莱尔的茶会概念画里，桌子是弯弯的粉色。后面的颜色很深，亮桌子就跳了出来。一条浅浅的蒸汽绕到人物上方，把桌上的茶壶和空中的线连起来。同一个茶会，换了颜色和线条，就能有另一种感觉。",
+            "平常在家看一只杯子，可以留意把它放在浅桌布或深桌布上时，哪一边会先吸引你的目光。"
+          ]
+        }
+      ],
+      "reflection": "如果把书里的浅色桌布换成一种你喜欢的颜色，这场茶会会给你什么感觉？可以说一个词，也可以用手势表示。"
+    },
+    "takeaway": "画面里的颜色能让眼睛先看见一处地方，也能让我们感到这是什么样的一刻。",
+    "parentNote": "配图是坦尼尔的书本插图。布莱尔的粉色茶桌可从作品来源中的希尔伯特博物馆展刊查看。可以先共读配图和文字，也可以一起打开馆方原画对照。"
+  },
+  "visualFeatures": [
+    {
+      "key": "color",
+      "label": "让场景的主色先被看见",
+      "description": "希尔伯特展刊里的水粉原作以粉桌从深蓝、绿背景中跳出，红橙椅背在桌后加强焦点。坦尼尔图版的浅桌布也把目光引到桌面，但它保留了更多分散在杯碟和衣着上的小色差。"
+    },
+    {
+      "key": "composition",
+      "label": "桌面轮廓能决定场景的读法",
+      "description": "坦尼尔安排了一道横跨画幅的桌边，人物顺着桌面分布。布莱尔在所选概念稿中把桌面弯成弧形，从画面两侧往里围，室外茶会显出更明显的中心。"
+    },
+    {
+      "key": "linework",
+      "label": "线条可以把动作带进静止图像",
+      "description": "坦尼尔用细线交代杯身、织物和阴影。布莱尔用大色面塑造器物，再让浅色的蒸汽越过人物和桌面，形成清楚的走向。"
+    },
+    {
+      "key": "form",
+      "label": "把熟悉器物压成易读形状",
+      "description": "布莱尔把桌椅和杯壶概括成相撞的弧线、尖角和小块亮色，让同一题材的轮廓在缩小后仍容易辨认。"
+    },
+    {
+      "key": "space",
+      "label": "以明暗分出舞台前后",
+      "description": "深色树干处在背景，亮礼盒散在靠前的位置。深背景、粉茶桌和近处绿、红礼盒使角色所在的位置读得出来。"
+    }
+  ],
+  "people": [
+    {
+      "name": "玛丽·布莱尔 Mary Blair",
+      "role": "动画概念画家、色彩设计师与插画家。"
+    },
+    {
+      "name": "约翰·坦尼尔 John Tenniel",
+      "role": "为刘易斯·卡罗尔的爱丽丝故事创作插图的英国艺术家。"
+    },
+    {
+      "name": "刘易斯·卡罗尔 Lewis Carroll",
+      "role": "原著作者，并为低龄读者改编《The Nursery “Alice”》。"
+    }
+  ],
+  "works": [
+    {
+      "id": "tenniel-mad-tea-party",
+      "title": "《The Mad Tea-Party》彩色插图",
+      "creator": "约翰·坦尼尔（绘）、埃德蒙·埃文斯（制印）",
+      "year": "1889 年版扉页标年，馆藏编目 1890",
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/55040/pg55040-images.html#Page_37",
+      "image": {
+        "src": "/images/entries/2026-12-08-mary-blair-tenniel-tea-party.jpg",
+        "alt": "坦尼尔彩图中，爱丽丝坐在左侧绿椅，三月兔和睡鼠坐在桌后，右边是戴高帽的帽匠，浅色桌布上排着杯碟。",
+        "sourceUrl": "https://www.gutenberg.org/cache/epub/55040/pg55040-images.html#Page_37",
+        "credit": "约翰·坦尼尔（John Tenniel）绘，埃德蒙·埃文斯（Edmund Evans）制印。《The Nursery “Alice”》第十章插图，Macmillan 版。数字图源为 Project Gutenberg 55040。全幅照录，亲子局部由页面放大取景。",
+        "rights": "public_domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "permissionNote": "Project Gutenberg 55040 标注美国公版，佛罗里达大学历史儿童文学馆的书目也将该册标为推定公版。展示的是坦尼尔为同一故事所作的历史彩图。"
+      }
+    },
+    {
+      "id": "blair-tea-party",
+      "title": "《爱丽丝梦游仙境》茶会概念画（希尔伯特藏）",
+      "creator": "玛丽·布莱尔",
+      "year": "1951（展刊题注）",
+      "sourceUrl": "https://d27xrzeiyowx7g.cloudfront.net/wp-content/uploads/2024/03/Hilbert-Museum-Supplement-3.11.24.pdf#page=5",
+      "image": null
+    },
+    {
+      "id": "blair-cinderella",
+      "title": "《仙履奇缘》概念画（博物馆展示）",
+      "creator": "玛丽·布莱尔",
+      "year": "1950（上映年）",
+      "sourceUrl": "https://www.waltdisney.org/blog/look-closer-art-cinderella",
+      "image": null
+    },
+    {
+      "id": "blair-small-world",
+      "title": "《小小世界》概念设计（官方图集）",
+      "creator": "玛丽·布莱尔",
+      "year": "1964（纽约世界博览会项目）",
+      "sourceUrl": "https://d23.com/gallery/small-world-concept-art-disney-legend-mary-blair-gallery/",
+      "image": null
+    }
+  ],
+  "comparison": {
+    "target": "同一场茶会，从书页到动画概念画",
+    "description": "相同的人物和器物提供比较的起点。坦尼尔通过桌缘、人物表情与细部组织阅读。布莱尔让一块大的粉色、弯曲桌面与绕行的蒸汽一同传递场景气氛。两张图属于不同设计阶段与版本。"
+  },
+  "applications": [
+    "场景配色可先画一张缩略稿，选一个主色给人物活动的地方，再决定背景需要多深。",
+    "绘本构图可保留一个贯穿画面的边缘，例如桌边或小路，让视线从一个人物移动到另一个人物。",
+    "概念设计可围绕同一场景做数张色稿，比较颜色和大形怎样改变观看顺序。"
+  ],
+  "experiment": "选一个熟悉的室内场景，画两张相同轮廓的小色稿。第一张把活动区域画得比背景浅，第二张交换明暗。各加一条能把两件物品连在一起的线。缩小查看，记录眼睛先落在哪里，以及哪种安排更接近自己想讲的故事。",
+  "nextTopics": [
+    "艾文德·厄尔的动画背景设计",
+    "概念色稿与成片之间的变化",
+    "绘本插图的视线安排"
+  ],
+  "relatedIds": [
+    "2026-11-19-lotte-reiniger",
+    "2026-12-03-charley-harper",
+    "2026-12-02-syd-mead"
+  ],
+  "cover": {
+    "src": "/images/entries/2026-12-08-mary-blair-tenniel-tea-party.jpg",
+    "alt": "坦尼尔彩图中，爱丽丝坐在左侧绿椅，三月兔和睡鼠坐在桌后，右边是戴高帽的帽匠，浅色桌布上排着杯碟。",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/55040/pg55040-images.html#Page_37",
+    "credit": "约翰·坦尼尔（John Tenniel）绘，埃德蒙·埃文斯（Edmund Evans）制印。《The Nursery “Alice”》第十章插图，Macmillan 版。数字图源为 Project Gutenberg 55040。全幅照录，亲子局部由页面放大取景。",
+    "rights": "public_domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "permissionNote": "Project Gutenberg 55040 标注美国公版，佛罗里达大学历史儿童文学馆的书目也将该册标为推定公版。展示的是坦尼尔为同一故事所作的历史彩图。"
+  },
+  "sources": [
+    {
+      "title": "A Look Back at Alice in Wonderland, the Walt Disney Classic",
+      "url": "https://fans.disneylandparis.com/en/a-look-back-at-alice-in-wonderland-the-walt-disney-classic/",
+      "publisher": "Disneyland Paris News",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对 1951 年改编、制作早期曾贴近坦尼尔原著插图，后由布莱尔塑造影片的视觉面貌。并未指定本篇选用的彩图版本为工作室底本。"
+    },
+    {
+      "title": "Painting Dreams with Mary Blair",
+      "url": "https://www.waltdisney.org/blog/painting-dreams-mary-blair",
+      "publisher": "Walt Disney Family Museum",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对布莱尔 1940 年受聘、1941 年参与中南美洲考察及其为《仙履奇缘》《爱丽丝梦游仙境》做视觉开发。"
+    },
+    {
+      "title": "5 Storytelling Moments with Mary Blair",
+      "url": "https://www.waltdisney.org/blog/5-storytelling-moments-mary-blair",
+      "publisher": "Walt Disney Family Museum",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对概念画在故事、角色与场景之间的作用，并核对爱丽丝落入兔洞概念画及其 © Disney 署名。"
+    },
+    {
+      "title": "Mary Blair’s Wonderland: Imagining Disney’s Alice",
+      "url": "https://hilbertmuseum.org/mary-blairs-wonderland/",
+      "publisher": "Hilbert Museum of California Art, Chapman University",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对由玛丽·普拉特策展的展览说明，以及布莱尔以大胆色彩和简化形状构思场景、最终动画的人物与背景继承不同。"
+    },
+    {
+      "title": "Disney’s Mary Blair: A Genius of Color and Style",
+      "url": "https://d27xrzeiyowx7g.cloudfront.net/wp-content/uploads/2024/03/Hilbert-Museum-Supplement-3.11.24.pdf#page=5",
+      "publisher": "Hilbert Museum of California Art, Chapman University",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "实看 PDF 第 5 页左下所刊希尔伯特藏布莱尔茶会概念画。核对图注为《爱丽丝梦游仙境》的 1951 年概念画、板上水粉，并观察弯曲粉桌、暗背景、红橙椅背与浅色蒸汽。该图只保留出处。"
+    },
+    {
+      "title": "Look Closer: The Art of Cinderella",
+      "url": "https://www.waltdisney.org/blog/look-closer-art-cinderella",
+      "publisher": "Walt Disney Family Museum",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对影片 1950 年上映、布莱尔负责色彩与造型，以及馆方对柔和色彩和曲线造型的解读。"
+    },
+    {
+      "title": "“it’s a small world” Concept Art by Disney Legend Mary Blair",
+      "url": "https://d23.com/gallery/small-world-concept-art-disney-legend-mary-blair-gallery/",
+      "publisher": "D23 / Disney",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对官方发布的布莱尔项目概念图，与动画概念画分开标识。"
+    },
+    {
+      "title": "The nursery “Alice”",
+      "url": "https://ufdc.ufl.edu/UF00076726/00001/1j",
+      "publisher": "George A. Smathers Libraries, University of Florida",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对 Baldwin 馆藏 UF00076726/00001，编目为 1890，原插图由坦尼尔创作、版由埃德蒙·埃文斯制印。该馆不主张此册版权，标注推定公版。"
+    },
+    {
+      "title": "The Nursery “Alice”",
+      "url": "https://www.gutenberg.org/ebooks/55040",
+      "publisher": "Project Gutenberg",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对电子书 55040 标记美国公版，图源来自佛罗里达大学与 Internet Archive 的儿童图书馆资料。"
+    },
+    {
+      "title": "The Nursery “Alice” · Chapter X, The Mad Tea-Party",
+      "url": "https://www.gutenberg.org/cache/epub/55040/pg55040-images.html#Page_37",
+      "publisher": "Project Gutenberg",
+      "verifiedAt": "2026-12-08",
+      "verificationNote": "核对第十章茶会彩图与整幅下载的绑定。电子底本扉页印 1889，另记 1890 馆藏编目，避免混称作品版次。"
+    }
+  ],
+  "updatedAt": "2026-12-08T04:33:08+00:00"
+}
